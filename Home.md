@@ -8,6 +8,6 @@ Welcome to the SunoikisisDC-2019-2020 wiki!
 ***
 ## SunoikisisDC 2019-2020 Courses (Fall 2019 and Spring/Summer 2020)
 
-* Fall 2019: Sunoikisis DCH (chaired by Valeria Vitale & Gabriel Bodard)
-* Spring 2020: Sunoikisis Digital Classics (chaired by Gabriel Bodard and …)
-* Summer 2020: Sunoikisis Digital Classics (chaired by Monica Berti)
+* [Fall 2019: Sunoikisis Digital Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/fall-2019-sunioikisis-dch) (chaired by Valeria Vitale & Gabriel Bodard)
+* [Spring 2020: Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/spring-2020-sunioikisis-dc) (tba) (chaired by Gabriel Bodard & Dimitar Illiev)
+* [Summer 2020: Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/summer-2020-sunioikisis-dc) (tba) (chaired by Monica Berti)
