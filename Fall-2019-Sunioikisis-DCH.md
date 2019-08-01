@@ -2,14 +2,29 @@
 
 ### Convened by Valeria Vitale & Gabriel Bodard (Institute of Classical Studies)
 
-All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 16:00-17:15 UK time**
+All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 16:00-17:15 UK time** *
 
-1. Oct 3: [Digital Images and Photography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-1-Images) (Rossitza Atanassova, Eugenio Falcioni)
-1. Oct 10: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale)
-1. Oct 17: [Decolonization of Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-3-Decolonization) (Usama Gad, Zena Kamash, Patricia Murietta Flores)
-1. Oct 24: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (Martina Polig, Valeria Vitale)
-1. Oct 31: [Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers) (Johan Åhlfeldt, Tom Elliott, Valeria Vitale)
-1. Nov 7: [Linked Open Data](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-6-Linked-Open-Data) (Gabriel Bodard, Paula Granados García, Matteo Romanello)
-1. Nov 14: [Legal and Ethical Considerations](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-7-Legal-and-Ethical) (Gabriel Bodard, Richard Nevell, Andrea Wallace)
-1. Nov 21: [GIS and Geovisualization](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-8-Geovisualization) (Chiara Palladino, Rebecca Seifried)
-1. Nov 28: [Crowdsourcing Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-9-Crowdsourcing) (John Pearce, Mia Ridge)
+(* Except Oct 10, time TBA)
+
+1. Thurs Oct 3: [Digital Images and Photography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-1-Images) (Rossitza Atanassova, Eugenio Falcioni)
+1. *Thurs Oct 10: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale)
+1. Thurs Oct 17: [Decolonization of Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-3-Decolonization) (Usama Gad, Zena Kamash, Patricia Murietta Flores)
+1. Thurs Oct 24: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (Martina Polig, Valeria Vitale)
+1. Thurs Oct 31: [Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers) (Johan Åhlfeldt, Tom Elliott, Valeria Vitale)
+1. Thurs Nov 7: [Linked Open Data](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-6-Linked-Open-Data) (Gabriel Bodard, Paula Granados García, Matteo Romanello)
+1. Thurs Nov 14: [Legal and Ethical Considerations](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-7-Legal-and-Ethical) (Gabriel Bodard, Richard Nevell, Andrea Wallace)
+1. Thurs Nov 21: [GIS and Geovisualization](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-8-Geovisualization) (Chiara Palladino, Rebecca Seifried)
+1. Thurs Nov 28: [Crowdsourcing Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-9-Crowdsourcing) (John Pearce, Mia Ridge)
+
+***
+
+Individual session pages and bibliographies will be added shortly. For general, introductory readings see the list below:
+
+* "Though much is taken, much abides": Recovering antiquity through innovative digital methodologies, edited by Gabriel Bodard & Simon Mahony, Digital Medievalist 4 (2008). Available: https://journal.digitalmedievalist.org/4/volume/4/issue/0/
+* Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure, edited by Gregory Crane & Melissa Terras. Digital Humanities Quarterly 3.1 (2009). Available: http://www.digitalhumanities.org/dhq/vol/3/1/
+* Digital Research in the Study of Classical Antiquity, edited by Gabriel Bodard & Simon Mahony. Ashgate 2010. Some chapters available from (see comments): http://www.stoa.org/archives/1136
+* The Digital Classicist 2013, edited by Stuart Dunn & Simona Mahony. BICS Supplement 122. Some chapters available from (see comments): http://blog.stoa.org/archives/1937
+* Current Practice in Linked Open Data for the Ancient World, edited by Thomas Elliott, Sebastian Heath & John Muccigrosso. ISAW Papers 7 (2014). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/
+* Romanello, Matteo & Bodard, Gabriel 2016. Digital Classics Outside the Echo-Chamber. London: Ubiquity Press. DOI: https://doi.org/10.5334/bat
+* Digital Approaches and the Ancient World, edited by Gabriel Bodard, Yanne Broux & Ségolène Tarte. BICS 59-2 (2016). Available: http://onlinelibrary.wiley.com/doi/10.1111/bics.2016.59.issue-2/issuetoc
+* Digital Classics and Ancient History, edited by Rada Varga. Studia Universitatis Babeș-Bolyai Digitalia 63.2 (2018). Available: http://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/issue/view/5
