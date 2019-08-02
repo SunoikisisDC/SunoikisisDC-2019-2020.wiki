@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Cultural Heritage, Fall 2019
 ## Session 2. 3D Imaging and Photogrammetry
 
-Thursday Oct 10, 16:00 UK = 17:00 CET
+Thursday Oct 10, 17:00 UK = 18:00 CET * (time provisional)
 
 Convenors: Gabriel Bodard (ICS), Emma Payne (King's College London), Valeria Vitale (ICS)
 
