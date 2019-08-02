@@ -20,6 +20,7 @@ Slides: tba
 ### Further reading
 
 * tba
+* _Open Archaeology: Topical Issue on Challenging Digital Archaeology_ 1,1 (2015). Available: https://www.degruyter.com/view/j/opar.2014.1.issue-1/issue-files/opar.2014.1.issue-1.xml
 
 ### Essay title
 
