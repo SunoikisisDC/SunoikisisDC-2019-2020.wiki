@@ -19,7 +19,9 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* G. Bodard & J. Garcés, "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland, _Text Editing, Print, and the Digital World_ (Ashgate Press, 2009), pp. 84-98. Available: http://www.stoa.org/wordpress/wp-content/uploads/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
+* G. Petri (2014). "The Public Domain vs. the Museum: The Limits of Copyright and Reproductions of Two-dimensional Works of Art." _Journal of Conservation and Museum Studies_ 12(1), Art. 8. Available: http://doi.org/10.5334/jcms.1021217
+* A. Wallace & R. Deazley, “Introduction” and “Exhibition Methodology” (27 pp.), Display At Your Own Risk: An experimental exhibition of digital cultural heritage, 2016. https://displayatyourownrisk.org/publications/ 
 
 ### Essay title
 
