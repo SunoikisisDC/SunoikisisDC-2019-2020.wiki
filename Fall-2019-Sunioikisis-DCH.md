@@ -28,4 +28,4 @@ Individual session pages and bibliographies will be added shortly. For general, 
 * _Digital Classics Outside the Echo-Chamber_ (2016). Edited by Matteo Romanello & Gabriel Bodard. London: Ubiquity Press. DOI: https://doi.org/10.5334/bat
 * _Digital Approaches and the Ancient World_, edited by Gabriel Bodard, Yanne Broux & Ségolène Tarte. _BICS_ 59-2 (2016). Available: http://onlinelibrary.wiley.com/doi/10.1111/bics.2016.59.issue-2/issuetoc
 * _Digital Classics and Ancient History_, edited by Rada Varga. _Studia Universitatis Babeș-Bolyai Digitalia_ 63.2 (2018). Available: http://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/issue/view/5
-* _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. Available https://www.degruyter.com/view/product/502894
+* _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. Available: https://www.degruyter.com/view/product/502894
