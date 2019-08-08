@@ -3,7 +3,7 @@
 
 Thursday Oct 17, 16:00 UK = 17:00 CET
 
-Convenors: Usama Gad (Aim Shams & Institute of Classical Studies), Zena Kamash (Royal Holloway University of London), Patricia Murietta Flores (Lancaster University)
+Convenors: Usama Gad (Aim Shams & Institute of Classical Studies), Zena Kamash (Royal Holloway University of London), Patricia Murrieta Flores (Lancaster University)
 
 YouTube link: tba
 
