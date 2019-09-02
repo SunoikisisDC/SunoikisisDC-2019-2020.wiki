@@ -19,7 +19,8 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* Alberto Campagnolo & Alejandro Giacometti, 2016. "Cultural Heritage Destruction: Experiments with Parchment and Multispectral Imaging." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.h
+* Ségolène Tarte, 2016. "Of Features and Models: A Reflexive Account of Interdisciplinarity across Image Processing, Papyrology, and Trauma Surgery." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.g
 
 ### Essay title
 
