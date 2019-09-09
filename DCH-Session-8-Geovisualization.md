@@ -11,6 +11,12 @@ Slides: tba
 
 ### Session outline
 
+This session will feature: 
+* A general introduction to GIS history and development, its methods (with particular regard to the Cultural Heritage), spatial data formats and encodings. 
+* Applications of GIS in Cultural Heritage (particularly ancient and premodern).
+* GIS for the study of cultural and archaeological landscapes: presentation of specific case studies.
+* Overview of the exercise.
+
 …
 
 ### Seminar readings
@@ -30,5 +36,7 @@ Slides: tba
 * tba
 
 ### Exercise
+
+For students who have taken the previous seminar on Recogito, we encourage to use the data produced from the related exercise or project. Students who are only watching this session will be provided with some dataset examples.
 
 * tba
