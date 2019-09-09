@@ -21,6 +21,7 @@ This session will feature:
 
 ### Seminar readings
 
+* "A Gentle Introduction to GIS", QGIS.org. Available: https://docs.qgis.org/2.14/en/docs/gentle_gis_introduction/
 * tba (two open access articles/chapters please)
 
 ### Further reading
