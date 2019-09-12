@@ -3,7 +3,7 @@
 
 Thursday Nov 21, 16:00 UK = 17:00 CET
 
-Convenors: Chiara Palladino (Furman University), Rebecca Seifried (Institute for Mediterranean Studies, Crete)
+Convenors: Chiara Palladino (Furman University), Rebecca Seifried (UMass Amherst)
 
 YouTube link: tba
 
