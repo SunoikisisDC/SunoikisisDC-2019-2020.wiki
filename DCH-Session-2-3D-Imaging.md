@@ -25,6 +25,11 @@ Slides: tba
 * Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://doi.org/10.5334/ai.1705
 * Mona Hess & Stuart Robson, 2013. “Re-engineering Watt: a case study and best practice recommendations for 3D colour laser scans and 3D printing in museum artefact documentation.” Archetype Publications. Available: http://discovery.ucl.ac.uk/1411525/1/23-Lacona-IX-Hess.pdf
 * David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
+* H. Geismar, 2018. _Museum Object Lessons for the Digital Age_. UCL Press.
+* S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
+* A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
+* K. Sengoku-Haga, 2017. "Polykleitos and his followers at work: how the Doryphoros was used." In J. M. Daehner et al. _Artistry in Bronze: the Greeks and their Legacy_. LA: Getty Conservation Institute. Available: http://www.getty.edu/publications/artistryinbronze/the-artist/10-haga-et-al/
+* Historic England, 2017. _Photogrammetric Applications for Cultural Heritage_. Historic England. Available: https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/
 
 ### Essay title
 
