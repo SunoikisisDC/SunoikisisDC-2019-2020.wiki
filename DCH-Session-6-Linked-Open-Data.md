@@ -24,6 +24,7 @@ Slides: tba
 * Bodard, G., Cayless, H., Depauw, M., Isaksen, L., Lawrence, F., & Rahtz, S. (2017). Standards for networking ancient person data: digital approaches to problems in prosopographical space. Available: https://journals.ub.uni-heidelberg.de/index.php/dco/article/viewFile/37975/35966
 * Hugh A. Cayless (2019). "Sustaining Linked Ancient World Data." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Available: https://doi.org/10.1515/9783110599572-004
 * Noble, Keir, *Against Linked Open Data* (2017). Available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7
+* Daniel Pett, Ethan Gruber, Andrew Meadows, & David Wigg-Wolf (2014). "Semantic Web Technologies Applied to Numismatic Collections." _Archaeology in the Digital Era: Papers from the 40th Annual Conference of Computer Applications and Quantitative Methods in Archaeology (CAA), Southampton, 26-29 March 2012_.
 * Matteo Romanello & Michele Pasin (2017). "Using Linked Open Data to Bootstrap a Knowledge Base of Classical Texts." _2nd Workshop on Humanities in the Semantic Web (WHiSe 2017)_. Available: http://ceur-ws.org/Vol-2014/paper-01.pdf
 
 ### Essay title
