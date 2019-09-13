@@ -11,7 +11,11 @@ Slides: tba
 
 ### Session outline
 
-…
+This session will discuss a range of issues related to the publication, dissemination and reuse of cultural heritage materials.
+
+1. Copyright and open licensing questions, including the importance of credit for contributions to digital work (GB)
+2. Legal and ethical (sometimes in conflict) issues related to voluntary and decentralised projects such as Wikipedia (RN)
+3. Use and reuse of digital surrogates of cultural heritage objects from a postcolonial perspective (AW)
 
 ### Seminar readings
 
