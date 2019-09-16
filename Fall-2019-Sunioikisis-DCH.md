@@ -9,7 +9,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thurs Oct 3: [Digital Images and Photography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-1-Images) (Rossitza Atanassova, Eugenio Falcioni)
 1. *Thurs Oct 10: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale)
 1. Thurs Oct 17: [Decolonization of Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-3-Decolonization) (Usama Gad, Zena Kamash, Patricia Murrieta Flores)
-1. Thurs Oct 24: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (Martina Polig, Valeria Vitale)
+1. Thurs Oct 24: [3D Modelling for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-4-3D-Modelling) (Chiara Piccoli, Martina Polig, Valeria Vitale)
 1. Thurs Oct 31: [Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers) (Johan Åhlfeldt, Tom Elliott, Valeria Vitale)
 1. Thurs Nov 7: [Linked Open Data](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-6-Linked-Open-Data) (Gabriel Bodard, Paula Granados García, Matteo Romanello)
 1. Thurs Nov 14: [Legal and Ethical Considerations](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-7-Legal-and-Ethical) (Gabriel Bodard, Richard Nevell, Andrea Wallace)
