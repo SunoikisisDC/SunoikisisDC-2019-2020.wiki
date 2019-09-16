@@ -5,7 +5,7 @@ Thursday Oct 3, 16:00 UK = 17:00 CET
 
 Convenors: Rossitza Atanassova, Eugenio Falcioni (British Library)
 
-YouTube link: tba
+YouTube link: https://youtu.be/zLb6LzC0rIc
 
 Slides: tba
 
