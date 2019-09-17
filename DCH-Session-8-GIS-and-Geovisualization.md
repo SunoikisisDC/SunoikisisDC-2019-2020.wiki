@@ -26,7 +26,7 @@ This session will feature:
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+* Jamieson C. Donati et al., "A Regional Approach to Ancient Urban Studies in Greece Through Multi-Settlement Geophysical Survey", in Journal of Field Archaeology, 42, 2017 - Issue 5. Available: https://www.tandfonline.com/doi/full/10.1080/00934690.2017.1365565.
 
 ### Further reading
 
