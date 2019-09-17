@@ -21,8 +21,7 @@ This session will feature:
 
 ### Preparatory reading
 
-* "A Gentle Introduction to GIS", QGIS.org. Available: https://docs.qgis.org/2.14/en/docs/gentle_gis_introduction/ (esp. sections: …; …)
-[or is this preferable?] https://docs.qgis.org/3.4/en/docs/gentle_gis_introduction/index.html
+* "A Gentle Introduction to GIS", QGIS.org. Available: https://docs.qgis.org/3.4/en/docs/gentle_gis_introduction/index.html 
 
 ### Seminar readings
 
