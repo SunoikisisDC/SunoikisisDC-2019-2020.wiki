@@ -21,7 +21,8 @@ This session will feature:
 
 ### Preparatory reading
 
-* "A Gentle Introduction to GIS", QGIS.org. Available: https://docs.qgis.org/3.4/en/docs/gentle_gis_introduction/index.html 
+* "A Gentle Introduction to GIS", QGIS.org. Available: https://docs.qgis.org/3.4/en/docs/gentle_gis_introduction/index.html (In particular: "Introducing GIS", "Vector Data", "Raster Data", and "Coordinate Reference Systems")
+* "Getting Started with QGIS. Available: https://docs.qgis.org/3.4/en/docs/user_manual/introduction/getting_started.html
 
 ### Seminar readings
 
@@ -29,6 +30,7 @@ This session will feature:
 
 ### Further reading
 
+* R. Knippers, "Introduction to Map Projection and Coordinate Systems", Available: https://kartoweb.itc.nl/geometrics/Introduction/introduction.html
 * David J. Bodenhamer, John Corrigan, and Trevor M. Harris (eds.), 'The Spatial Humanities: GIS and the Future of Humanities Scholarship', Indiana University Press 2010.
 * Donaldson, C., Gregory, I. N., & Taylor, J. E. (2017). Locating the beautiful, picturesque, sublime and majestic: spatially analysing the application of aesthetic terminology in descriptions of the English Lake District. Journal of Historical Geography, 56, 43-60. Available: https://www.sciencedirect.com/science/article/pii/S0305748817300178
 * P. Murrieta-Flores, C. Donaldson and I. Gregory, “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature,” Digital Humanities Quarterly, 11 (2017). Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
