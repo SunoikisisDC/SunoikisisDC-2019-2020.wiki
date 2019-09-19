@@ -10,7 +10,7 @@ YouTube link: tba
 Slides: tba
 
 ### Session outline
-**Introduction to 3D imaging for cultural heritage
+**Introduction to 3D imaging for cultural heritage**
 * From photography to 3D models
 * Copying ancient artefacts and the illusion of objectivity
 
@@ -27,7 +27,9 @@ Slides: tba
 **Case study**
 * Digitising plaster casts of classical statues
 
+
 **From digital to material: 3D printing as a craft**
+
 
 **Photogrammetry tutorial**
 
