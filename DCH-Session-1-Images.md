@@ -11,11 +11,42 @@ Slides: tba
 
 ### Session outline
 
-…
+**A brief historical introduction to cultural heritage photography**
+* From the first pioneering attempts to the imaging services within museums, libraries and archives.
+* How does a camera work?
+
+**Introduction to the digital image**
+* Basic technical aspects: focal length, depth of field, exposure control, lenses, lighting, sensor sizes, resolution/pixels, colour bit depth, dpi, file formats.
+* Colour management, monitor calibration.
+* Scanners and digital cameras (pros and cons).
+* Types of digital camera.
+* Additional equipment for cultural heritage photography (Cradles, copy stands and other tools)
+
+**Imaging of cultural heritage**
+* Different types of cultural items to be imaged: books, manuscripts, maps, painting, epigraph, 3d object, glass plates etc.
+* Preparing and handling originals for imaging.
+* Digitisation of fragile and damaged items.
+* Two different imaging workflows: digitisation projects and commercial photographic requests.
+* Images quality control.
+* Images storage.
+
+**Metadata for digital images**
+*What are metadata and why they are important
+* Different types of metadata
+* The importance of standards
+* Ways of storing image metadata
+* Licensing information
+
+**Image enhancement/manipulation**
+* Introduction to image editing.
+* Should the imaging enhance the content of a cultural item or should reproduce the original as it is?
+* Potential for abuse/misleading.
+* Photographic techniques for visual enhancement of a cultural item: Raking illumination, Specular illumination, Transmitted illumination, Infrared photography, Ultraviolet photography.
+* Image manipulation using free software (Gimp), Adobe Creative Suite and Capture one (software demo).
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+* tba
 
 ### Further reading
 
