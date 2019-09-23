@@ -51,6 +51,7 @@ Slides: tba
 ### Further reading
 
 * Alberto Campagnolo & Alejandro Giacometti, 2016. "Cultural Heritage Destruction: Experiments with Parchment and Multispectral Imaging." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.h
+* Daniela Comelli et al. 2018. "Dual wavelength excitation for the time-resolved photoluminescence imaging of painted ancient Egyptian objects." _Heritage Science_ 4:21. Available: https://doi.org/10.1186/s40494-016-0090-5
 * Catherine Grout et al. 2000. _Creating Digital Resources for the Visual Arts: Standards and Good Practice._ Visual Arts Data Service/Oxbow Books.
 * Lindsay MacDonanld (ed.), 2006. _Digital Heritage: Applying digital imaging to cultural heritage_. Butterworth-Heinemann.
 * Andrew Prescott & Lorna Hughes, 2018. "Why Do We Digitize? The Case for Slow Digitization." _Archive Journal_ (September 2018). Available: https://www.archivejournal.net/essays/why-do-we-digitize-the-case-for-slow-digitization/
