@@ -51,7 +51,11 @@ Slides: tba
 ### Further reading
 
 * Alberto Campagnolo & Alejandro Giacometti, 2016. "Cultural Heritage Destruction: Experiments with Parchment and Multispectral Imaging." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.h
+* Catherine Grout et al. 2000. _Creating Digital Resources for the Visual Arts: Standards and Good Practice._ Visual Arts Data Service/Oxbow Books.
+* Lindsay MacDonanld (ed.), 2006. _Digital Heritage: Applying digital imaging to cultural heritage_. Butterworth-Heinemann.
+* Andrew Prescott & Lorna Hughes, 2018. "Why Do We Digitize? The Case for Slow Digitization." _Archive Journal_ (September 2018). Available: https://www.archivejournal.net/essays/why-do-we-digitize-the-case-for-slow-digitization/
 * Ségolène Tarte, 2016. "Of Features and Models: A Reflexive Account of Interdisciplinarity across Image Processing, Papyrology, and Trauma Surgery." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.g
+* Melissa Terras, 2006. _Image to Interpretation: An intelligent system to aid historians in reading the Vindolanda texts_. Oxford University Press.
 
 ### Essay title
 
