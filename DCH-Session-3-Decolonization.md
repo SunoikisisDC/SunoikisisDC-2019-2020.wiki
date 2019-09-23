@@ -21,6 +21,8 @@ Slides: tba
 
 * tba
 * _Open Archaeology: Topical Issue on Challenging Digital Archaeology_ 1,1 (2015). Available: https://www.degruyter.com/view/j/opar.2014.1.issue-1/issue-files/opar.2014.1.issue-1.xml
+* Mark, D. M., & Turk, A. G. (2003, September). Landscape categories in Yindjibarndi: Ontology, environment, and language. In International Conference on Spatial Information Theory (pp. 28-45). Springer, Berlin, Heidelberg. Available: https://static.aminer.org/pdf/PDF/000/116/801/landscape_categories_in_yindjibarndi_ontology_environment_and_language.pdf
+* Press, M. (2019). How to See Palestine Whole. Hyperallergic. Available at: https://hyperallergic.com/514154/how-to-see-palestine-whole/
 
 ### Essay title
 
