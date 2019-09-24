@@ -54,9 +54,10 @@ Slides: tba
 * Daniela Comelli et al. 2018. "Dual wavelength excitation for the time-resolved photoluminescence imaging of painted ancient Egyptian objects." _Heritage Science_ 4:21. Available: https://doi.org/10.1186/s40494-016-0090-5
 * Catherine Grout et al. 2000. _Creating Digital Resources for the Visual Arts: Standards and Good Practice._ Visual Arts Data Service/Oxbow Books.
 * Lindsay MacDonanld (ed.), 2006. _Digital Heritage: Applying digital imaging to cultural heritage_. Butterworth-Heinemann.
-* Andrew Prescott & Lorna Hughes, 2018. "Why Do We Digitize? The Case for Slow Digitization." _Archive Journal_ (September 2018). Available: https://www.archivejournal.net/essays/why-do-we-digitize-the-case-for-slow-digitization/
+* Andrew Prescott, 2018. "Searching for Dr. Johnson: The Digitisation of the Burney Newspaper Collection." Brandtzæg, Goring & Watson (eds.) _Travelling Chronicles: News and Newspapers from the Early Modern Period to the Eighteenth Century_. Brill: Leiden, pp. 49-71. Available: http://dx.doi.org/10.1163/9789004362871_004
 * Ségolène Tarte, 2016. "Of Features and Models: A Reflexive Account of Interdisciplinarity across Image Processing, Papyrology, and Trauma Surgery." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.g
 * Melissa Terras, 2006. _Image to Interpretation: An intelligent system to aid historians in reading the Vindolanda texts_. Oxford University Press.
+<!--* Andrew Prescott & Lorna Hughes, 2018. "Why Do We Digitize? The Case for Slow Digitization." _Archive Journal_ (September 2018). Available: https://www.archivejournal.net/essays/why-do-we-digitize-the-case-for-slow-digitization/-->
 
 ### Essay title
 
