@@ -11,7 +11,9 @@ Slides: tba
 
 ### Session outline
 
-…
+* Introduction to Decolonisation of Cultural Heritage
+* Digital methods to give Egyptian/Middle Eastern scholars access to classical resources
+* The colonial impact of digital standards and methodologies
 
 ### Seminar readings
 
