@@ -12,12 +12,22 @@ Slides: tba
 ### Session outline
 
 This session will feature: 
-* A general introduction to GIS history and development, its methods (with particular regard to Cultural Heritage), spatial data formats and encodings. 
-* Applications of GIS in Cultural Heritage (particularly ancient and premodern).
-* Case studies of using GIS to study cultural and archaeological landscapes (three themes: site discovery, tracking damage, and phenomenology).
-* Overview of the exercise.
 
-…
+**1. Introduction to GIS**
+* History and development
+* Methods, particularly with regard to Cultural Heritage
+* Spatial data formats and encodings
+ 
+**2. Applications of GIS in Cultural Heritage**
+* Ancient and premodern contexts
+
+**3. Case studies**
+* Site discovery
+* Tracking damage to cultural heritage sites
+* Phenomenological approaches to studying cultural/archaeological landscapes
+
+**4. Overview of the Exercise**
+
 
 ### Preparatory reading
 
@@ -44,6 +54,6 @@ This session will feature:
 
 ### Exercise
 
-For students who have taken the previous seminar on Recogito, we encourage them to use the data produced from the related exercise or project. Students who are only watching this session will be provided with an example dataset(s).
+For students who have taken the previous seminar on "Digital Gazeteers", we encourage them to use the data produced from the related exercise or project. Students who are only watching this session will be provided with an example dataset(s).
 
-* 
+* "Using GIS to Model and Visualize Movement Between Cultural Heritage Sites"
