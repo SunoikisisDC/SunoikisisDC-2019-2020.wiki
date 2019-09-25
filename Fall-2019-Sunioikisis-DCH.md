@@ -13,7 +13,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thurs Oct 31: [Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers) (Johan Åhlfeldt, Tom Elliott, Valeria Vitale)
 1. Thurs Nov 7: [Linked Open Data](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-6-Linked-Open-Data) (Gabriel Bodard, Paula Granados García, Matteo Romanello)
 1. Thurs Nov 14: [Legal and Ethical Considerations](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-7-Legal-and-Ethical) (Gabriel Bodard, Richard Nevell, Andrea Wallace)
-1. Thurs Nov 21: [GIS and Geovisualization](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-8-Geovisualization) (Chiara Palladino, Rebecca Seifried)
+1. Thurs Nov 21: [GIS and Geovisualization](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-8-GIS-and-Geovisualization) (Chiara Palladino, Rebecca Seifried)
 1. Thurs Nov 28: [Crowdsourcing Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-9-Crowdsourcing) (John Pearce, Mia Ridge)
 
 ***
