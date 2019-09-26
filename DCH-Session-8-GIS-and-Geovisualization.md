@@ -36,16 +36,17 @@ This session will feature:
 
 ### Seminar readings
 
-* Donati, J.C. et al., "A Regional Approach to Ancient Urban Studies in Greece Through Multi-Settlement Geophysical Survey", in Journal of Field Archaeology, 42, 2017 - Issue 5. Available: https://www.tandfonline.com/doi/full/10.1080/00934690.2017.1365565.
+* Donati, J. C. 2015. “Cities and Satellites: Discovering Ancient Urban Landscapes Through Remote Sensing Applications.” In: _Best Practices of GeoInformatic Technologies for the Mapping of Archaeolandscapes_, edited by A. Sarris, 127–136. Oxford: Archaeopress. Available: https://www.archaeopress.com/ArchaeopressShop/Public/displayProductDetail.asp?id={423BA2A6-E642-4BC3-B57C-9E899EE1DAAD}
+* Murrieta-Flores, P., C. Donaldson and I. Gregory. 2017. “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature.” _Digital Humanities Quarterly_ 11. Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
 
 ### Further reading
 
-* Knippers, R. 2009. "Introduction: Geometric Aspects of Mapping". Available: https://kartoweb.itc.nl/geometrics/Introduction/introduction.html
 * Bodenhamer, D.J., J. Corrigan, and T.M. Harris (eds.). 2010. _The Spatial Humanities: GIS and the Future of Humanities Scholarship_. Indiana University Press. [not open access]
 * Donaldson, C., I.N. Gregory, and J.E. Taylor. 2017. "Locating the beautiful, picturesque, sublime and majestic: spatially analysing the application of aesthetic terminology in descriptions of the English Lake District." _Journal of Historical Geography_56:43-60. Available: https://www.sciencedirect.com/science/article/pii/S0305748817300178
-* Murrieta-Flores, P., C. Donaldson and I. Gregory. 2017. “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature.” _Digital Humanities Quarterly_ 11. Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
-* Seifried, R.M. and C.A.M. Gardner. 2019. "Reconstructing historical journeys with least-cost analysis: Colonel William Leake in the Mani Peninsula, Greece." _Journal of Archaeological Science: Reports_ 24:391-411. Available: https://www.sciencedirect.com/science/article/pii/S2352409X18305893 [not open access]
+* Knippers, R. 2009. "Introduction: Geometric Aspects of Mapping". Available: https://kartoweb.itc.nl/geometrics/Introduction/introduction.html
 * Poluschny, A.G. 2010. "Over the Hills and Far Away? Cost Surface Based Models of Prehistoric Settlement Hinterlands." In: Frischer, B., J. Webb Crawford and D. Koller (eds.) _Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009_. Archaeopress, Oxford, pp. 313-319. Available: http://proceedings.caaconference.org/files/2009/38_Posluschny_CAA2009.pdf
+* Rayne, L., J. Bradbury, D. Mattingly, G. Philip, R. Bewley, and A. Wilson. 2017. "From Above and on the Ground: Geospatial Methods for Recording Endangered Archaeology in the Middle East and North Africa." _Geosciences_ 7(4):100. Available: https://doi.org/10.3390/geosciences7040100
+* Seifried, R.M. and C.A.M. Gardner. 2019. "Reconstructing historical journeys with least-cost analysis: Colonel William Leake in the Mani Peninsula, Greece." _Journal of Archaeological Science: Reports_ 24:391-411. Available: https://www.sciencedirect.com/science/article/pii/S2352409X18305893 [not open access]
 * Weiss, C. 2010. "Determining Function of Pompeian Sidewalk Features through GIS Analysis." In: Frischer, B., J. Webb Crawford and D. Koller (eds.) _Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009_. Archaeopress, Oxford, pp. 363-372. Available: http://proceedings.caaconference.org/files/2009/43_Weiss_CAA2009.pdf
 
 ### Essay title
