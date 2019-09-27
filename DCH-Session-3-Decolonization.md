@@ -3,7 +3,7 @@
 
 Thursday Oct 17, 16:00 UK = 17:00 CET
 
-Convenors: Usama Gad (Aim Shams & Institute of Classical Studies), Zena Kamash (Royal Holloway University of London), Patricia Murrieta Flores (Lancaster University)
+Convenors: Usama Gad (Aim Shams University, Egypt & Institute of Classical Studies), Zena Kamash (Royal Holloway University of London), Patricia Murrieta Flores (Lancaster University)
 
 YouTube link: tba
 
@@ -27,6 +27,7 @@ Slides: tba
 * Mark, D. M., & Turk, A. G. (2003, September). Landscape categories in Yindjibarndi: Ontology, environment, and language. In International Conference on Spatial Information Theory (pp. 28-45). Springer, Berlin, Heidelberg. Available: https://static.aminer.org/pdf/PDF/000/116/801/landscape_categories_in_yindjibarndi_ontology_environment_and_language.pdf
 * Michael Press (2018). "The Colonialist Myth of the Frenchman Who "Saved" the Pyramids" in _Hyperallergic_. Available: https://hyperallergic.com/434377/colonialist-myth-frenchman-saved-pyramids/  
 * Michael Press (2019). "How to See Palestine Whole." _Hyperallergic_. Available: https://hyperallergic.com/514154/how-to-see-palestine-whole/
+* Elisa Shoenberger (2019). "What does it mean to decolonize a museum?" _MuseumNext_. Available: https://www.museumnext.com/article/what-does-it-mean-to-decolonize-a-museum/
 
 ### Essay title
 
