@@ -57,4 +57,4 @@ This session will feature:
 
 For students who have taken the previous seminar on "Digital Gazeteers", we encourage them to use the data produced from the related exercise or project. Students who are only watching this session will be provided with an example dataset(s).
 
-* "Using GIS to Model and Visualize Movement Between Cultural Heritage Sites"
+* "Using QGIS to Model and Visualize Movement Between Cultural Heritage Sites"
