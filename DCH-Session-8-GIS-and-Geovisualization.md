@@ -29,7 +29,7 @@ This session will feature:
 **4. Overview of the Exercise**
 
 
-### Preparatory reading
+### Preparatory reading and reference
 
 * "A Gentle Introduction to GIS", QGIS.org. Available: https://docs.qgis.org/3.4/en/docs/gentle_gis_introduction/index.html (In particular: "Introducing GIS", "Vector Data", "Raster Data", and "Coordinate Reference Systems")
 * "Getting Started with QGIS", QGIS.org. Available: https://docs.qgis.org/3.4/en/docs/user_manual/introduction/getting_started.html
