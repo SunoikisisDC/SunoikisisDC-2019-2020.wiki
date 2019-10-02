@@ -36,4 +36,5 @@ Slides: tba
 
 ### Exercise
 
-* tba
+1. Install the appropriate version of the [GIMP](https://www.gimp.org/downloads/) image editing software for your computer's operating system, and ensure that the software is able to run.
+1. tba
