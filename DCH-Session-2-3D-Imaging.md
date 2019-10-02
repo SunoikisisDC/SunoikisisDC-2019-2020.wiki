@@ -41,4 +41,5 @@ Slides: tba
 
 ### Exercise
 
-* tba
+1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) and activate the **demo mode** for now (activating the **trial license** will limit you to 30 days use).
+2. tba
