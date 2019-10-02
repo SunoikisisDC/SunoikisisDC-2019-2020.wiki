@@ -10,28 +10,13 @@ YouTube link: tba
 Slides: tba
 
 ### Session outline
-**Introduction to 3D imaging for cultural heritage**
-* From photography to 3D models
-* Copying ancient artefacts and the illusion of objectivity
 
-**Technical overview**
-* 3D imaging approaches: equipment and software
-* Types of 3D files
-
-**Applications of 3D imaging**
-* Preservation
-* Virtual restoration and unification
-* Augmentation and enhancement
-* Sharing and printing
-
-**Case study**
-* Digitising plaster casts of classical statues
-
-
-**From digital to material: 3D printing as a craft**
-
-
-**Photogrammetry tutorial**
+1. Introduction to 3D imaging for cultural heritage
+1. Technical overview: equipment, software, filetypes
+1. Applications of 3D imaging: Preservation, restoration, enhancement
+1. Engagement, teaching, printing
+1. From digital to material: 3D printing as a craft
+1. Photogrammetry tutorial
 
 ### Seminar readings
 
