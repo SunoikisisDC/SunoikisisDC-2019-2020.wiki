@@ -24,11 +24,13 @@ Slides: tba
 
 ### Further reading
 
+* Andrew Burkett, _Romantic Mediations: Media Theory and British Romanticism. Studies in the Long Nineteenth Century_. (Chapter 1, “Photographing Byron's Hand”). Albany State University of New York, 2016. Available: https://www.sunypress.edu/pdf/63466.pdf
 * Daniela Comelli et al. 2018. "Dual wavelength excitation for the time-resolved photoluminescence imaging of painted ancient Egyptian objects." _Heritage Science_ 4:21. Available: https://doi.org/10.1186/s40494-016-0090-5
 * Catherine Grout et al. 2000. _Creating Digital Resources for the Visual Arts: Standards and Good Practice._ Visual Arts Data Service/Oxbow Books.
 * Lindsay MacDonanld (ed.), 2006. _Digital Heritage: Applying digital imaging to cultural heritage_. Butterworth-Heinemann.
 * Ségolène Tarte, 2016. "Of Features and Models: A Reflexive Account of Interdisciplinarity across Image Processing, Papyrology, and Trauma Surgery." In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.g
 * Melissa Terras, 2006. _Image to Interpretation: An intelligent system to aid historians in reading the Vindolanda texts_. Oxford University Press.
+* Geert J. J. Verhoeven, 2016. "Basics of photography for cultural heritage imaging." In Stylianidis & Remondino (edd.) _3D recording, documentation and management of cultural heritage._ Caithness: Whittles Publishing. Pp. 127-251. Available: https://www.researchgate.net/publication/306264840_Basics_of_photography_for_cultural_heritage_imaging
 
 ### Essay title
 
