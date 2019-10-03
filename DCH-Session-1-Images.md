@@ -7,7 +7,7 @@ Convenors: Rossitza Atanassova, Eugenio Falcioni (British Library)
 
 YouTube link: https://youtu.be/zLb6LzC0rIc
 
-Slides: tba
+Slides: part 1 tba; [part 2 (metadata)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2019%20Cultural%20Heritage%20slides/SunoikisisDC-2019-Fall-1.2.pdf)
 
 ### Session outline
 
