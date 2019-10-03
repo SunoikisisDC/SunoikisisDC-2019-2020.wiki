@@ -16,7 +16,7 @@ This session will give a general introduction to historical gazetteers: collecti
 ### Seminar readings
 
 * Chiara Palladino, 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
-* Randa El Khatib (2019). Laying the Foundation for Community-Driven, Open Cultural Gazetteers. KULA: knowledge creation, dissemination, and preservation studies. 3. 10.5334/kula.53. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
+* Randa El Khatib (2019). "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
 
 ### Further reading
 
