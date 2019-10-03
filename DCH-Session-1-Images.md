@@ -40,4 +40,5 @@ Slides: part 1 tba; [part 2 (metadata)](https://github.com/SunoikisisDC/Sunoikis
 
 1. Install the appropriate version of the [GIMP](https://www.gimp.org/downloads/) image editing software for your computer's operating system, and ensure that the software is able to run.
 1. Choose one or two pages from these manuscripts (or any other manuscript you want, assuming you can find good images) where the text is not completely visible. [Example 1](https://manuscrits-france-angleterre.org/view3if/pl/ark:/81055/vdc_100055990657.0x000001/f25); [Example 2](https://manuscrits-france-angleterre.org/view3if/pl/ark:/81055/vdc_100063224162.0x000001/f9) and download the high resolution images.
-1. Try to enhance visibility and legibility using Gimp (or Photoshop, if you have access to it) using the tools explained during the lesson.
+1. Look at the metadata embedded in the images, and note what information you can find about capture, photographers, hardware and software used, formats, and other decisions made in the digitization and enhancement process up to now.
+1. Try to enhance visibility and legibility using Gimp (or Photoshop, if you have access to it) using the layers, levels and curves features explained during the lesson.
