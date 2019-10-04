@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-…
+In this session we will begin by introducing the concepts behind crowdsourcing, participation and engagement with the public in transcribing, describing or categorising cultural heritage collections, with several concrete examples taken from active projects, including some from the British Library's collections. We will then explore in more depth one case study, the Portable Antiquities Scheme, hosted at the British Museum, and some of the goals and challenges of this project. We will suggest a practical project which will encourage you to ask questions about crowdsourced data, assess editing interfaces, and consider the attraction for the public of active research participation.
 
 ### Seminar readings
 
