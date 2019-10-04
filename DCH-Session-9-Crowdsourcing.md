@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Cultural Heritage, Fall 2019
 ## Session 9. Crowdsourcing Cultural Heritage
 
-Thursday Nov 28 (time tba)
+Thursday Nov 28, 10:00–11:15 GMT = 11:00–12:15 CET
 
 Convenors: John Pearce (King's College London), Mia Ridge (British Library)
 
