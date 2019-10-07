@@ -25,15 +25,16 @@ Slides: tba
 
 ### Further reading
 
-* Anca Timofan et al (2019). "PANTHEON 3D: An Initiative in the Three-Dimensional Digitization of Romanian Cultural Heritage." _Studia Universitatis Babes-Bolyai Digitalia_ 63.2, pp. 65-83. Available: https://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/article/view/52
 * Ryan Baumann, Dorothy Carr Porter and W. Brent Seales (2008), “The Use of MicroCT in the Study of Archaeological Artefacts.” _9th International Art Conference in Jerusalem on Non-destructive Investigation and Analysis_. Available: http://rfbaumann.com/papers/Israel-EDUCE.pdf
-* Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://doi.org/10.5334/ai.1705
-* Mona Hess & Stuart Robson, 2013. “Re-engineering Watt: a case study and best practice recommendations for 3D colour laser scans and 3D printing in museum artefact documentation.” Archetype Publications. Available: http://discovery.ucl.ac.uk/1411525/1/23-Lacona-IX-Hess.pdf
-* David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
-* H. Geismar, 2018. _Museum Object Lessons for the Digital Age_. UCL Press.
-* S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
 * A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
+* Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://doi.org/10.5334/ai.1705
+* H. Geismar, 2018. _Museum Object Lessons for the Digital Age_. UCL Press.
+* Mona Hess & Stuart Robson, 2013. “Re-engineering Watt: a case study and best practice recommendations for 3D colour laser scans and 3D printing in museum artefact documentation.” Archetype Publications. Available: http://discovery.ucl.ac.uk/1411525/1/23-Lacona-IX-Hess.pdf
 * Historic England, 2017. _Photogrammetric Applications for Cultural Heritage_. Historic England. Available: https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/
+* S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
+* David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
+* Anca Timofan et al (2019). "PANTHEON 3D: An Initiative in the Three-Dimensional Digitization of Romanian Cultural Heritage." _Studia Universitatis Babes-Bolyai Digitalia_ 63.2, pp. 65-83. Available: https://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/article/view/52
+* Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120.
 
 ### Essay title
 
