@@ -5,7 +5,7 @@ Thursday Oct 10, 17:00-18:15 BST = 18:00-19:15 CET
 
 Convenors: Gabriel Bodard (ICS), Emma Payne (King's College London), Valeria Vitale (ICS)
 
-YouTube link: tba
+YouTube link: https://youtu.be/e1082YktgHY
 
 Slides: tba
 
