@@ -4,7 +4,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 16:00-17:15 UK time** *
 
-(* Except Oct 10, time TBA)
+(* Except Oct 10, 17:00 UK & Nov 28, 10:00 UK)
 
 1. Thurs Oct 3: [Digital Images and Photography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-1-Images) (Rossitza Atanassova, Eugenio Falcioni)
 1. *Thurs Oct 10: [3D Imaging and Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-2-3D-Imaging) (Gabriel Bodard, Emma Payne, Valeria Vitale)
@@ -14,7 +14,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thurs Nov 7: [Linked Open Data](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-6-Linked-Open-Data) (Gabriel Bodard, Paula Granados García, Matteo Romanello)
 1. Thurs Nov 14: [Legal and Ethical Considerations](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-7-Legal-and-Ethical) (Gabriel Bodard, Richard Nevell, Andrea Wallace)
 1. Thurs Nov 21: [GIS and Geovisualization](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-8-GIS-and-Geovisualization) (Chiara Palladino, Rebecca Seifried)
-1. Thurs Nov 28: [Crowdsourcing Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-9-Crowdsourcing) (John Pearce, Mia Ridge)
+1. *Thurs Nov 28: [Crowdsourcing Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-9-Crowdsourcing) (John Pearce, Mia Ridge)
 
 ***
 
