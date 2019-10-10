@@ -18,6 +18,10 @@ Slides: tba
 1. From digital to material: 3D printing as a craft
 1. Photogrammetry tutorial
 
+### Examples to look at
+
+* The ICS/Hellenic and Roman Library's 3D image collection: https://sketchfab.com/harlehrenberg
+
 ### Seminar readings
 
 * K. Sengoku-Haga, 2017. "Polykleitos and his followers at work: how the Doryphoros was used." In J. M. Daehner et al. _Artistry in Bronze: the Greeks and their Legacy_. LA: Getty Conservation Institute. Available: http://www.getty.edu/publications/artistryinbronze/the-artist/10-haga-et-al/
