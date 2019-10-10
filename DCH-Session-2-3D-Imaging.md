@@ -34,7 +34,7 @@ Slides: tba
 * S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
 * David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
 * Anca Timofan et al (2019). "PANTHEON 3D: An Initiative in the Three-Dimensional Digitization of Romanian Cultural Heritage." _Studia Universitatis Babes-Bolyai Digitalia_ 63.2, pp. 65-83. Available: https://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/article/view/52
-* Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120.
+* Valeria Vitale (2018), "The Monster in Your Pocket." In ed. Bridges/al-Ayad, _Making Monsters: An anthology of classical monsters_. Futurefire.net Publishing. Pp. 107–120. Available: https://sas-space.sas.ac.uk/9287/
 
 ### Essay title
 
@@ -43,4 +43,4 @@ Slides: tba
 ### Exercise
 
 1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) and activate the **demo mode** for now (activating the **trial license** will limit you to 30 days use).
-2. tba
+2. Choose an object as your target, bearing in mind what you learned about the limitations of photogrammetry with certain surfaces and materials. Following the [essential tutorial](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Photogrammetry2019.pdf), take a good number of pictures (at least 40, preferably more) of your target object from various angles. Upload your photos in Metashape and follow the instructions for processing the data and creating a textured 3D model.
