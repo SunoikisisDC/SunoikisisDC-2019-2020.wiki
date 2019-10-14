@@ -49,3 +49,8 @@ Slides: tba
 
 1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) and activate the **demo mode** for now (activating the **trial license** will limit you to 30 days use).
 2. Choose an object as your target, bearing in mind what you learned about the limitations of photogrammetry with certain surfaces and materials. Following the [essential tutorial](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Photogrammetry2019.pdf), take a good number of pictures (at least 40, preferably more) of your target object from various angles. Upload your photos in Metashape and follow the instructions for processing the data and creating a textured 3D model.
+
+### Optional Exercises
+1. Download [this image](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/GIMP%20LAB%201.zip) of the wall in a Roman building in the area near Pompeii. Modify brightness and contrast on different layers, then try to make the image homogeneous enough that the flash reflection disappears.
+2. Download the images in this [zip folder](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/GIMP%20LAB%202.zip). They are all photos of the same wall. Use distorsion to straighten the image, and stitch them together, using the decorative pattern as a guideline. If you can, try to make colour and brightness homogeneous.
+3. Download [this image](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/GIMP%20LAB%203.zip) of a Roman wall. Use the clone stamp tool to make all the non-ancient elements (like the neon lamp and the electric cables) disappear. If you can, try to overlay your edited image on the green machette, paying particular attention to the position of the door's aperture.
