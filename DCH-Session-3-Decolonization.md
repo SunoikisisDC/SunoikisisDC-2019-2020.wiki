@@ -34,6 +34,7 @@ Slides: tba
 * David Shariatmadari (2019). "‘They’re not property’: the people who want their ancestors back from British museums." _The Guardian_. Available: https://www.theguardian.com/culture/2019/apr/23/theyre-not-property-the-people-who-want-their-ancestors-back-from-british-museums
 * Christina Riggs (2019). "How 20th-century colonial politics shaped the story of Tutankhamun's tomb". _The British Academy Blog_. Available: https://www.thebritishacademy.ac.uk/blog/how-20th-century-colonial-politics-shaped-story-tutankhamuns-tomb
 * Seph Rodney (2019). "In Centering West Africa, an Exhibition Tells Another Story of the Medieval Period" _Hyperallergic_. Available: https://hyperallergic.com/488133/caravans-of-gold-fragments-in-time-art-culture-and-exchange-across-medieval-saharan-africa/
+* Tristram Hunt (2019). "Should museums return their colonial artefacts?" _The Guardian_. Available: https://www.theguardian.com/culture/2019/jun/29/should-museums-return-their-colonial-artefacts
 
 ### Essay title
 
