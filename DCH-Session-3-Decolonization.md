@@ -38,4 +38,4 @@ Slides: tba
 
 ### Exercise
 
-* tba
+* Search online for news coverage about repatriation (material and digital), decolonisation of museums and exhibitions, controversial displays of artefacts related specifically to colonial issues. Use the articles and blogposts in "Other resources" as a guide and inspiration. Choose a case study and be prepared to present it briefly to the rest of the class.
