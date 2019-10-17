@@ -7,7 +7,7 @@ Convenors: Usama Gad (Aim Shams University, Egypt & Institute of Classical Studi
 
 YouTube link: https://youtu.be/MiKpHZCO9T0
 
-Slides: tba
+Slides: 1. [Zenas slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2019%20Cultural%20Heritage%20slides/SunoikisisDC-2019-Fall-3.1.pdf); 2. Usama's slides; 3. Paty's slides
 
 ### Session outline
 
