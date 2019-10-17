@@ -26,7 +26,7 @@ Slides: tba
 * Jeremy Huggett (ed.), 2015. _Open Archaeology: Topical Issue on Challenging Digital Archaeology_ 1,1 (2015). Pp. 79–235. Available: https://www.degruyter.com/view/j/opar.2014.1.issue-1/issue-files/opar.2014.1.issue-1.xml
 * Usama Gad (2019). "Decolonizing the Troubled Archive of Egyptian Papyri" in _Everyday in Orientalism_. Available: https://everydayorientalism.wordpress.com/2019/08/05/decolonizing-papyrology/  
 
-###Other resources
+### Other resources
 
 * Michael Press (2018). "The Colonialist Myth of the Frenchman Who "Saved" the Pyramids" in _Hyperallergic_. Available: https://hyperallergic.com/434377/colonialist-myth-frenchman-saved-pyramids/  
 * Michael Press (2019). "How to See Palestine Whole." _Hyperallergic_. Available: https://hyperallergic.com/514154/how-to-see-palestine-whole/
