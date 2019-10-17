@@ -39,3 +39,10 @@ Slides: tba
 ### Exercise
 
 * Search online for news coverage about repatriation (material and digital), decolonisation of museums and exhibitions, controversial displays of artefacts related specifically to colonial issues. Use the articles and blogposts in "Other resources" as a guide and inspiration. Choose a case study and be prepared to present it briefly to the rest of the class.
+* Think in particular about:
+  * the effectiveness of the repatriation (or lack of) presented
+  * the specifically digital features of the resource or project
+  * do the digital tools/methods allow repatriation of a kind not previously possible?
+  * are the digital methods being used as an excuse not to repatriate physically?
+  * do the digital methods inhibit the repatriation or postcolonial representation in any way?
+  * how might you do things differently?
