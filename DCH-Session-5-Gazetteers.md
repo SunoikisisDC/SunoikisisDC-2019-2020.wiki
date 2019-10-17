@@ -5,7 +5,7 @@ Thursday Oct 31, 16:00 UK = 17:00 CET
 
 Convenors: Johan Åhlfeldt (Gothenburg), Tom Elliott (New York University), Valeria Vitale (Institute of Classical Studies)
 
-YouTube link: tba
+YouTube link: https://youtu.be/Jmy64_CeZwI
 
 Slides: tba
 
