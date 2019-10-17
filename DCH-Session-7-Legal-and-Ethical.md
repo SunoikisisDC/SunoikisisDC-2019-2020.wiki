@@ -5,7 +5,7 @@ Thursday Nov 14, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (Institute of Classical Studies), Richard Nevell (Wikimedia UK), Andrea Wallace (University of Exeter)
 
-YouTube link: tba
+YouTube link: https://youtu.be/zjsb6Lrep8A
 
 Slides: tba
 
