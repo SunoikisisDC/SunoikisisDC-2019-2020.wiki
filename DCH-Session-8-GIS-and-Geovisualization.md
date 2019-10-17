@@ -5,7 +5,7 @@ Thursday Nov 21, 16:00 UK = 17:00 CET
 
 Convenors: Chiara Palladino (Furman University), Rebecca Seifried (University of Massachusetts Amherst)
 
-YouTube link: tba
+YouTube link: https://youtu.be/tnToBmv4WIw
 
 Slides: tba
 
