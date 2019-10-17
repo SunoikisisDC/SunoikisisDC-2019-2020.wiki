@@ -18,7 +18,7 @@ Slides: tba
 ### Seminar readings
 
 * Mark, D. M., & Turk, A. G. (2003, September). Landscape categories in Yindjibarndi: Ontology, environment, and language. In International Conference on Spatial Information Theory (pp. 28-45). Springer, Berlin, Heidelberg. Available: https://static.aminer.org/pdf/PDF/000/116/801/landscape_categories_in_yindjibarndi_ontology_environment_and_language.pdf
-* tba (one more open access article/chapter)
+* Exell, K., & Rico, T. (2013). "There is no heritage in Qatar’: Orientalism, colonialism and other problematic histories." World Archaeology, 45(4), 670-685. Available: https://www.tandfonline.com/doi/full/10.1080/00438243.2013.852069
 
 ### Further reading
 
