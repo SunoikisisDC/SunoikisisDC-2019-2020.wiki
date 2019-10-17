@@ -5,7 +5,7 @@ Thursday Nov 7, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (Institute for Classical Studies), Paula Granados García (Open University), Matteo Romanello (École polytechnique fédérale de Lausanne)
 
-YouTube link: tba
+YouTube link: https://youtu.be/J-owEagS3RY
 
 Slides: tba
 
