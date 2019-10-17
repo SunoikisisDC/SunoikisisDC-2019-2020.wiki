@@ -31,6 +31,9 @@ Slides: tba
 * Michael Press (2018). "The Colonialist Myth of the Frenchman Who "Saved" the Pyramids" in _Hyperallergic_. Available: https://hyperallergic.com/434377/colonialist-myth-frenchman-saved-pyramids/  
 * Michael Press (2019). "How to See Palestine Whole." _Hyperallergic_. Available: https://hyperallergic.com/514154/how-to-see-palestine-whole/
 * Elisa Shoenberger (2019). "What does it mean to decolonize a museum?" _MuseumNext_. Available: https://www.museumnext.com/article/what-does-it-mean-to-decolonize-a-museum/
+* David Shariatmadari (2019). "‘They’re not property’: the people who want their ancestors back from British museums." _The Guardian_. Available: https://www.theguardian.com/culture/2019/apr/23/theyre-not-property-the-people-who-want-their-ancestors-back-from-british-museums
+* Christina Riggs (2019). "How 20th-century colonial politics shaped the story of Tutankhamun's tomb". _The British Academy Blog_. Available: https://www.thebritishacademy.ac.uk/blog/how-20th-century-colonial-politics-shaped-story-tutankhamuns-tomb
+* Seph Rodney (2019). "In Centering West Africa, an Exhibition Tells Another Story of the Medieval Period" _Hyperallergic_. Available: https://hyperallergic.com/488133/caravans-of-gold-fragments-in-time-art-culture-and-exchange-across-medieval-saharan-africa/
 
 ### Essay title
 
