@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-…
+This class will discuss the creation of architectural 3D models, and their role as research tools. We will start with a brief introduction, presenting key themes such as transparency of 3D data, the need for standards and best practices, and the issue of preservation. The first part of the class will explore the value of creating 3D models in CAD applications, and what such models enable us to learn and understand about the represented building or monument. The discussion of case studies from the [Virtual Interiors](https://virtualinteriorsproject.nl/) project and the [Amsterdam Time Machine](https://amsterdamtimemachine.nl/category/data/3d-models/) will show applications of 3D technologies beyond the reconstruction process per se, looking at what further knowledge 3D models can generate. Through a discussion of another case study, the 3D model of St. John the Theologian cathedral in Nicosia, we will look at the re-use of existing 3D models in new contexts, and their value as "virtual laboratories" to test hypotheses.
 
 ### Seminar readings
 
