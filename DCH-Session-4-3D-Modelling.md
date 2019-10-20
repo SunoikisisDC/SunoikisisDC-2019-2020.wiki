@@ -32,4 +32,13 @@ This class will discuss the creation of architectural 3D models, and their role 
 
 ### Exercise
 
-* tba
+### Exercise
+Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached. 
+
+#### Preparation
+Download and install [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions), selecting the options **“Educational Use”** and **“Sketchup Make”** which will allow you to download the software for free.
+
+#### Instructions and additional materials
+* [Handout with step-by-step instructions](https://github.com/valeriavitale/Sunoikisis3D/blob/master/3D_handoutGEOsf.pdf)
+* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+* [Textures for the 3D modelling exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
