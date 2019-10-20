@@ -31,8 +31,6 @@ This class will discuss the creation of architectural 3D models, and their role 
 * tba
 
 ### Exercise
-
-### Exercise
 Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached. 
 
 #### Preparation
