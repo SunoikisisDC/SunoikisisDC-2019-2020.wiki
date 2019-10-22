@@ -3,7 +3,7 @@
 
 Thursday Oct 24, 16:00 UK = 17:00 CET
 
-Convenors: Chiara Piccoli (Leiden), Martina Polig (Mainz), Valeria Vitale (ICS)
+Convenors: Chiara Piccoli (Amsterdam), Martina Polig (Mainz), Valeria Vitale (ICS)
 
 YouTube link: https://youtu.be/eEmTyIj38mo
 
