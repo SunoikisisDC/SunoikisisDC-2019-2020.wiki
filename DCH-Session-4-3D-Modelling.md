@@ -35,7 +35,7 @@ This class will discuss the creation of architectural 3D models, and their role 
 Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached. 
 
 #### Preparation
-Download and install [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions), it is the last (third) option at the bottom of the page. Please, do not install any later versions, and ignore any invitation to upgrade.
+Download and install [Sketchup Make 2017](https://help.sketchup.com/en/downloading-older-versions), it is the last (third) option at the bottom of the page. Please, do not install any later versions, and ignore any invitation to upgrade or evaluate. After launching the software, click on the "choose template" button, in the top right area, and select "simple, meters" from the list of options. Then click the "start using Sketchup" button.
 
 #### Instructions and additional materials
 * [Handout with step-by-step instructions](https://github.com/valeriavitale/Sunoikisis3D/blob/master/3D_handoutGEOsf.pdf)
