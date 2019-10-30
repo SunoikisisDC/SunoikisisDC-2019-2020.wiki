@@ -32,4 +32,21 @@ This session will give a general introduction to historical gazetteers: collecti
 
 ### Exercise
 
-* tba
+#### Preparation
+* Create an account on [Recogito](https://recogito.pelagios.org/)
+* If you need more information on the annotation and visualisation process, you can consult the online tutorial at https://github.com/pelagios/pelagios.github.io/wiki
+* When creating tags, bear in mind that only the first tag is relevant in most visualisation options.
+
+#### Option 1
+Upload on Recogito a document of your choice (either in text or image format) with a relevant number of place references. Think of a research question that you want to investigate, or a perspective that you want to highlight using map-based visualisation and tags. Perform the annotation and tagging and present your visualisation choices.
+
+#### Option 2
+Download one of the following ancient accounts (translated in English) of the Second Punic War:
+* [Polybius](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Polybius31-30ENG.txt)
+* [Appian of Alexandria](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Appian%20of%20Alexandria%20the%20Punic%20Wars.txt)
+* [Livy](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Ab%20Urbe%20Condita%2021-30%20ENG.txt) (very long text)
+
+Perform a significant number of annotations, using tags to enrich them. Especially for longer text, like Livy's, you can team up with a number of colleagues and annotate collaboratively different sections of the same document, and/or exploit the value of automatic annotation and bulk mode.
+
+#### Option 3
+Create a small research group with some colleagues and develop together a comparative research question. Upload two or more texts at the same time generating a single document on Recogito (see https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Uploading-modes) and proceed to annotate them. Choose the visualisation "by part" to highlight and analyse the differences in the place references. Feel free to use two or more of the files in Option 2, or any other bundle of your choice. You can compare text and images, if that is relevant to your research question.
