@@ -42,9 +42,9 @@ Upload on Recogito a document of your choice (either in text or image format) wi
 
 #### Option 2
 Download one of the following ancient accounts (translated in English) of the Second Punic War:
-* [Polybius](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Polybius31-30ENG.txt)
-* [Appian of Alexandria](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Appian%20of%20Alexandria%20the%20Punic%20Wars.txt)
-* [Livy](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Ab%20Urbe%20Condita%2021-30%20ENG.txt) (very long text)
+* [Polybius](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Polybius%203%2C1-30.zip)
+* [Appian of Alexandria](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Appian%20of%20Alexandria%20the%20Punic%20Wars.zip)
+* [Livy](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Ab%20Urbe%20Condita%2021-30%20ENG.zip) (very long text)
 
 Perform a significant number of annotations, using tags to enrich them. Especially for longer text, like Livy's, you can team up with a number of colleagues and annotate collaboratively different sections of the same document, and/or exploit the value of automatic annotation and bulk mode.
 
