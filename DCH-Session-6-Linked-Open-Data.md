@@ -11,7 +11,12 @@ Slides: tba
 
 ### Session outline
 
-…
+1. The five stars of Linked Open Data and beyond
+2. LOD theory, values & content negotiation
+3. RDF & ontologies
+4. Case study 1: CuCoO
+5. Case study 2: HuCit
+6. Introduction to Sparql and exercise
 
 ### Seminar readings
 
