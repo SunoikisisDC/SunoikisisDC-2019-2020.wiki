@@ -24,6 +24,7 @@ In this session we will begin by introducing the concepts behind crowdsourcing, 
 * Bland, R. 2008. "The development and future of the Treasure Act and Portable Antiquities Scheme," in S Thomas and P Stone (eds.), _Metal Detecting and Archaeology_, Woodbridge: Boydell Press, 63-85.
 * Dunn, S. And Hedges, M.  2013. "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
 * Gill, D. 2010. "The Portable Antiquities Scheme and the Treasure Act: Protecting the Archaeology of England and Wales?" _Papers of the Institute of Archaeology_ 20, 1-11. Available: http://www.pia-journal.co.uk/3/volume/20/issue/0/ (you may also find the other short papers in this volume of interest)
+* Orlandi, S. 2016. "Ancient Inscriptions between Citizens and Scholars: The Double Soul of the EAGLE Project." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.l
 * Ridge, Mia (2016). Making digital history: The impact of digitality on public participation and scholarly practices in historical research. PhD thesis Open University. Available: http://oro.open.ac.uk/45519/
 * Robbins, K. 2013. "Balancing the scales: exploring the variable effects of collection bias on data collected by the Portable Antiquities Scheme." _Landscapes_ 14.1, 54-72.
 
