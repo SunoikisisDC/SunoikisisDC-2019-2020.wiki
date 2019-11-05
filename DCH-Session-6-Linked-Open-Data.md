@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (Institute for Classical Studies), Paula Granados Garc
 
 YouTube link: https://youtu.be/J-owEagS3RY
 
-Slides: tba
+Slides: <!--https://tinyurl.com/yxjbldun-->
 
 ### Session outline
 
