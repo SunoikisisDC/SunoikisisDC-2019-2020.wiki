@@ -29,9 +29,9 @@ Slides: tba
 * Blaney, Jonathan, "Introduction to the Principles of Linked Open Data." In *The Programming Historian* (2017). Available: https://programminghistorian.org/lessons/intro-to-linked-data
 * Hugh A. Cayless (2019). "Sustaining Linked Ancient World Data." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Available: https://doi.org/10.1515/9783110599572-004
 * Thomas Elliott, Sebastian Heath, John Muccigrosso (edd.), _Current Practice in Linked Open Data for the Ancient World._ ISAW Papers 7 (2014). Available: http://doi.org/2333.1/gxd256w7
-* Noble, Keir, *Against Linked Open Data* (2017). Available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7
 * Stéphane Polis & Vincent Razanajao (2016). "Ancient Egyptian Texts in Context: Towards a conceptual data model (the Thos Data Model - TDM." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 24–41. Available: https://doi.org/10.1111/j.2041-5370.2016.12036.x
 * Matteo Romanello & Michele Pasin (2017). "Using Linked Open Data to Bootstrap a Knowledge Base of Classical Texts." _2nd Workshop on Humanities in the Semantic Web (WHiSe 2017)_. Available: http://ceur-ws.org/Vol-2014/paper-01.pdf
+* Keir Winesmith (2017), "Against Linked Open Data." _Medium_. Available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7
 
 ### Essay title
 
