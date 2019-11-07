@@ -52,7 +52,8 @@ PREFIX epi: &lt;http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
 
 SELECT ?inscription ?person ?monument_type ?startDate ?endDate
 WHERE { ?inscription epi:hasPerson ?person ;
-      epi:representsTypeOfMonument &lt;http://edh-www.adw.uni-heidelberg.de/edh/type_of_monument/statue_base> ; 
+      epi:representsTypeOfMonument
+           &lt;http://edh-www.adw.uni-heidelberg.de/edh/type_of_monument/statue_base> ; 
       nmo:hasStartDate ?startDate ;
       nmo:hasEndDate ?endDate . 
 filter (?startDate > "0000" && ?endDate &lt; "0150")
