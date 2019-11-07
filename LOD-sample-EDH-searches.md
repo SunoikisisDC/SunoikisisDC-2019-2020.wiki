@@ -11,7 +11,7 @@ WHERE { ?s nmo:hasMaxHeight ?o .
 2. Show me all objects dated 1CE or after:
 
 <pre>
-PREFIX nmo: <http://nomisma.org/ontology#>
+PREFIX nmo: &lt;http://nomisma.org/ontology#>
 
 SELECT ?s ?sd 
 WHERE {
@@ -23,7 +23,7 @@ filter( ?sd > "0000") .
 3. Show me all inscriptions that mention a person name:
 
 <pre>
-PREFIX epi: <http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
+PREFIX epi: &lt;http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
 
 SELECT ?s ?p
 WHERE {
@@ -34,8 +34,8 @@ WHERE {
 4. Show me all insciptions mentioning a person whose name includes "C." (Gaius):
 
 <pre>
-PREFIX epi: <http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
-PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX epi: &lt;http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
+PREFIX foaf: &lt;http://xmlns.com/foaf/0.1/>
 
 SELECT ?inscription ?person ?name
 WHERE { ?inscription epi:hasPerson ?person .
@@ -47,14 +47,14 @@ filter contains(?name, "C.")
 2. Combined query: show me inscriptions mentioning people that are dated between 1-150 CE and are inscribed on statue bases:
 
 <pre>
-PREFIX nmo: <http://nomisma.org/ontology#>
-PREFIX epi: <http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
+PREFIX nmo: &lt;http://nomisma.org/ontology#>
+PREFIX epi: &lt;http://edh-www.adw.uni-heidelberg.de/edh/ontology#>
 
 SELECT ?inscription ?person ?monument_type ?startDate ?endDate
 WHERE { ?inscription epi:hasPerson ?person ;
-      epi:representsTypeOfMonument <http://edh-www.adw.uni-heidelberg.de/edh/type_of_monument/statue_base> ; 
+      epi:representsTypeOfMonument &lt;http://edh-www.adw.uni-heidelberg.de/edh/type_of_monument/statue_base> ; 
       nmo:hasStartDate ?startDate ;
       nmo:hasEndDate ?endDate . 
-filter (?startDate > "0000" && ?endDate < "0150")
+filter (?startDate > "0000" && ?endDate &lt; "0150")
 }
 </pre>
