@@ -1,3 +1,5 @@
+(The example searches below to be used in conjunction with the exercise in [Session 6 Linked Open Data](DCH-Session-6-Linked-Open-Data).)
+
 1. Show me all objects with a maximum height of 37cm:
 <pre>
 PREFIX nmo: &lt;http://nomisma.org/ontology#>
