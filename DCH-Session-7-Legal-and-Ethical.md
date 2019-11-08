@@ -19,7 +19,8 @@ This session will discuss a range of issues related to the publication, dissemin
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+*  Mathilde Pavis & Andrea Wallace (2019). "Response to the 2018 Sarr-Savoy Report: Statement on Intellectual Property Rights and Open Access relevant to the digitization and restitution of African Cultural Heritage and associated materials." Available: <https://zenodo.org/record/2620597>
+* Sarah Powell, Adam Moriarty et al. (2017). "The “Open by Default” Journey of Auckland Museum’s Collections Online." _Society Byte_ Aug 2017. Available: <https://www.societybyte.swiss/2017/08/21/the-open-by-default-journey-of-auckland-museums-collections-online/>
 
 ### Further reading
 
