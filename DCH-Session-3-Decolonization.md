@@ -29,6 +29,7 @@ Slides: 1. [Zena's slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-202
 ### Other resources
 
 * Tristram Hunt (2019). "Should museums return their colonial artefacts?" _The Guardian_. Available: https://www.theguardian.com/culture/2019/jun/29/should-museums-return-their-colonial-artefacts
+   * with response: Sumaya Kassim (2019), "The Museum is the Master’s House: An Open Letter to Tristram Hunt." Available: https://medium.com/@sumayakassim/the-museum-is-the-masters-house-an-open-letter-to-tristram-hunt-e72d75a891c8
 *  Zita Cristina Nunes (2018). "Remembering the Howard University Librarian Who Decolonized the Way Books Were Catalogued." _Smithsonian Magazine_, Nov 26, 2018. Available: https://www.smithsonianmag.com/history/remembering-howard-university-librarian-who-decolonized-way-books-were-catalogued-180970890/
 * Michael Press (2018). "The Colonialist Myth of the Frenchman Who "Saved" the Pyramids" in _Hyperallergic_. Available: https://hyperallergic.com/434377/colonialist-myth-frenchman-saved-pyramids/  
 * Michael Press (2019). "How to See Palestine Whole." _Hyperallergic_. Available: https://hyperallergic.com/514154/how-to-see-palestine-whole/
