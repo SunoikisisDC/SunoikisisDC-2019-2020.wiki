@@ -59,3 +59,5 @@ Select one of the four themes below, and look at the content and context of link
    * [Louis Vuitton Jeff Koons collection](https://eu.louisvuitton.com/eng-e1/articles/masters-a-collaboration-with-jeff-koons) (images of the handbags are available on [Google Images](https://www.google.com/search?q=jeff+koons+louis+vuitton+bag&tbm=isch), the collection has been removed from the website)
    * [Article in NYT](https://www.nytimes.com/2017/04/11/fashion/jeff-koons-louis-vuitton-masters-collection.html)
    * [Article in Guardian](https://www.theguardian.com/artanddesign/jonathanjonesblog/2017/apr/12/jeff-koons-louis-vuitton-bags-fashion-fragonard-rubens-titian)
+
+In addition to thinking about the questions above, please suggest some ways to improve or supplement (a) the digital resource, and (b) a Wikipedia article, to better reflect the issues you think should be addressed relating to this object, project or display.
