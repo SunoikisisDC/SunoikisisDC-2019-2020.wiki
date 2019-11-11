@@ -49,10 +49,10 @@ Select one of the four themes below, and look at the content and context of link
    * [British Museum Act 1963](https://www.britishmuseum.org/PDF/BM1963Act.pdf) (see section on deaccessioning)
 
 1. Considering community voices:
-   * [Hoa Hakananai'a ('lost or stolen friend') / Moai (ancestor figure)][https://www.britishmuseum.org/research/collection_online/collection_object_details.aspx?objectId=512302&partId=1] (British Museum) note both online context and the effects of "© Trustees of the British Museum"
+   * [Hoa Hakananai'a ('lost or stolen friend') / Moai (ancestor figure)](https://www.britishmuseum.org/research/collection_online/collection_object_details.aspx?objectId=512302&partId=1) (British Museum) (note both online context and the effects of "© Trustees of the British Museum")
    * [Hoa Hakananai'a on Sketchfab](https://sketchfab.com/3d-models/hoa-hakananaia-752e69d34933438d8230ac829d22300e) (also recommend listening to the description and questioning the terminology etc. used)
    * [British Museum Act 1963](https://www.britishmuseum.org/PDF/BM1963Act.pdf) (see the section on deaccessioning)
-<!--   * Images of on site exhibition attached-->
+<!--   * [Images of on site exhibition attached]() (what didn't make it into the online description?)-->
    * [Easter Island governor begs British Museum to return Moai (Guardian)](https://www.theguardian.com/world/2018/nov/20/easter-island-british-museum-return-moai-statue)
 
 1. Gender & bargaining power for re-use of cultural heritage:
