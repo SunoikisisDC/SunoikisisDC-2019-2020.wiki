@@ -24,9 +24,9 @@ This session will discuss a range of issues related to the publication, dissemin
 
 ### Further reading and resources
 
+* Felwine Sarr & Bénédicte Savoy (2018). "The Restitution of African Cultural Heritage: Toward a New Relational Ethics." Available: <https://restitutionreport2018.com/sarr_savoy_en.pdf> (**Sarr-Savoy Report**)
 * Indigitization: http://www.indigitization.ca/
 * MCA Chicago’s Coyote initiative  https://mw18.mwconf.org/paper/using-coyote-to-describe-the-world/
-* Felwine Sarr & Bénédicte Savoy (2018). "The Restitution of African Cultural Heritage: Toward a New Relational Ethics." Available: <https://restitutionreport2018.com/sarr_savoy_en.pdf> (**Sarr-Savoy Report**)
 * G. Bodard & J. Garcés (2009). "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland, _Text Editing, Print, and the Digital World_ (Ashgate Press, 2009), pp. 84-98. Available: http://www.stoa.org/wordpress/wp-content/uploads/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
 * Puawai Cairns (2018). "Decolonisation: We aren’t going to save you." _Center for the Future Of Museums_ Dec 17, 2018. Available: <https://www.aam-us.org/2018/12/17/decolonisation-we-arent-going-to-save-you/>
 * Geismar, H. (2018). "Digital object lessons and their precursors." In _Museum Object Lessons for the Digital Age_. UCL Press. Available: https://ucldigitalpress.co.uk/Book/Article/50/75/3704/ (also, as [pdf](https://www.uclpress.co.uk/products/108452))
