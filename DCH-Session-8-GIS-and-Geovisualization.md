@@ -55,6 +55,6 @@ This session will feature:
 
 ### Exercise
 
-For students who have taken the previous seminar on "Digital Gazeteers", we encourage them to use the data produced from the related exercise or project. Students who are only watching this session will be provided with an example dataset(s).
+For students who have taken the previous seminar on "[Digital Gazetteers]()", we encourage them to use the data produced from the related exercise or project. Students who are only watching this session will be provided with an example dataset(s).
 
 * "Using QGIS to Model and Visualize Movement Between Cultural Heritage Sites"
