@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (Institute of Classical Studies), Richard Nevell (Wiki
 
 YouTube link: https://youtu.be/zjsb6Lrep8A
 
-Slides: tba
+Slides: https://tinyurl.com/yzxlvjsw
 
 ### Session outline
 
