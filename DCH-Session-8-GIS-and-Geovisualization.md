@@ -57,7 +57,7 @@ This session will feature:
 
 "Using QGIS to Model and Visualize Movement Between Cultural Heritage Sites"
 
-In this exercise, you will use QGIS to model potential overland routes between sites in a gazetteer. First read these brief instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the GRASS 7 r.walk and r.drain functions in QGIS 3.4 to calculate the least-cost paths between select points, (Franceschetti et al. 2018; Miller et al. 2018), then we will experiment with the map different visualization options.
+In this exercise, you will use QGIS to model potential overland routes between sites in a gazetteer. First read these brief instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the GRASS 7 r.walk and r.drain functions in QGIS 3.4 to calculate the least-cost paths between select points, (Franceschetti et al. 2018; Miller et al. 2018), then we will experiment with different visualization options.
 
 **Software**
 
