@@ -55,6 +55,22 @@ This session will feature:
 
 ### Exercise
 
-For students who have taken the previous seminar on "[Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers)", we encourage them to use the data produced from the related exercise or project. Students who are only watching this session will be provided with an example dataset(s).
+"Using QGIS to Model and Visualize Movement Between Cultural Heritage Sites"
 
-* "Using QGIS to Model and Visualize Movement Between Cultural Heritage Sites"
+In this exercise, you will use QGIS to model potential overland routes between sites in a gazetteer. First read these brief instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the GRASS 7 r.walk and r.drain functions in QGIS 3.4 to calculate the least-cost paths between select points, (Franceschetti et al. 2018; Miller et al. 2018), then we will experiment with the map different visualization options.
+
+**Software**
+
+Download and install QGIS version 3.4 (long-term release) from https://qgis.org/en/site/forusers/download.html. Next, install the QuickMapServices plugin (see video tutorial for instructions on installing the plugin).
+
+**Data**
+
+You will need three datasets for this exercise: (1) a point shapefile containing at least three places you will calculate the routes between, (2) an elevation raster that covers the same extent as your shapefile, and (3) a hillshade computed from the elevation raster.
+* Option 1: Download the example datasets [URL forthcoming]. The example dataset is a list of places that Colonel William Leake visited in the southern Peloponnese in 1805, which is used in the paper by Seifried and Gardner 2019. If you need an application to unzip a compressed file, you can download the free 7-zip tool (https://www.7-zip.org).
+* Option 2: For students who have taken the previous seminar on "[Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers)", you are welcome to use the data produced from the related exercise or project. You will need to export your annotated places as a GeoJSON file, then import the file into QGIS and save it as a shapefile. You will also need to download an elevation raster for the area where you will calculate overland travel, then calculate the hillshade from this dataset. One free source is 30-meter resolution SRTM data, which you can search for using the USGS Earth Explorer Tool (https://earthexplorer.usgs.gov/).
+
+**References**
+
+* Franceschetti, S., Sorrentino, D., Mussi, F., Pasolli, M., Fontanari, S., Napolitano, M., Flor,
+R., 2018. R.walk. Grass GIS 7.4 Reference Manual. https://grass.osgeo.org/grass74/manuals/r.walk.html, Accessed date: 16 December 2018.
+* Miller, R.S., Franchi, M., Flor, R., 2018. R.drain. Grass GIS 7.4 Reference Manual. https://grass.osgeo.org/grass74/manuals/r.drain.html, Accessed date: 16 December 2018.
