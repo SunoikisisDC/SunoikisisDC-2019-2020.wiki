@@ -55,7 +55,7 @@ This session will feature:
 
 ### Exercise
 
-Use QGIS to model potential overland routes between sites in a gazetteer, then export a map (as a .jpg or .pdf) showing your results. First read these brief instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the GRASS 7 r.walk and r.drain functions in QGIS 3.4 to calculate the least-cost paths between select points, then we will experiment with different visualization options for making a map.
+Use QGIS to model potential overland routes between sites in a gazetteer and export a map (as a .jpg or .pdf) showing your results. Read these instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the GRASS 7 r.walk and r.drain functions in QGIS 3.4 to calculate the least-cost paths between select points. We will then experiment with different visualization options for making a map.
 
 **Software**
 
