@@ -18,15 +18,12 @@ This session will feature:
 * Methods, particularly with regard to Cultural Heritage
 * Spatial data formats and encodings
  
-**2. Applications of GIS in Cultural Heritage**
-* Ancient and premodern contexts
-
-**3. Case studies**
+**2. Case studies**
 * Site discovery
 * Tracking damage to cultural heritage sites
 * Phenomenological approaches to studying cultural/archaeological landscapes
 
-**4. Overview of the Exercise**
+**3. Overview of the Exercise**
 
 
 ### Preparatory reading and reference
