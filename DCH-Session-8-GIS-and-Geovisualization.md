@@ -7,7 +7,7 @@ Convenors: Chiara Palladino (Furman University), Rebecca Seifried (University of
 
 YouTube link: https://youtu.be/tnToBmv4WIw
 
-Slides: tba
+Slides: https://tinyurl.com/rfof3jf
 
 ### Session outline
 
