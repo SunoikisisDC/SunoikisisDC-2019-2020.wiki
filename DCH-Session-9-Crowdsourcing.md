@@ -69,7 +69,7 @@ Once the front page has loaded, ask yourself:
 * Notice any other responses or questions that arise. For example, did you feel any friction or barriers to starting, points of anxiety or uncertainty? 
 * At first impressions, does the project appear to be making progress towards its goals? Do public contributions seem valued? Why/why not?
 
-####4. Explore the site
+#### 4. Explore the site
 Try a project for a few minutes, then be prepared to discuss your experience. For example, think about...
 
 * Is the first step toward participating obvious?
