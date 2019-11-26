@@ -34,4 +34,50 @@ In this session we will begin by introducing the concepts behind crowdsourcing, 
 
 ### Exercise
 
-* tba
+The goal of this exercise is to gain practical experience with crowdsourcing projects. This will help you understand why people volunteer their time; give you a sense of common tasks and workflows; and develop your skills and language for describing and critiquing sites.
+
+#### 1. Open Firefox or Chrome
+These browsers tend to work better than Internet Explorer etc.
+
+#### 2. Pick a project
+Depending on your interests, you may want to try:
+
+* Zooniverse's science / history projects (portal)  https://www.zooniverse.org/ 
+* Micropasts's cultural heritage projects (portal) http://crowdsourced.micropasts.org/project/category/featured/ 
+* The British Library's LibCrowds projects https://www.libcrowds.com/
+* The British Library's Georeferencer http://www.bl.uk/georeferencer/ 
+* Biodiversity and historical projects at the Smithsonian (portal)  https://transcription.si.edu/ 
+* Library of Congress 'Crowd' (portal) https://crowd.loc.gov/ 
+* NYPL Transcript Editor (oral histories) http://transcribe.oralhistory.nypl.org/ 
+* Trove (newspapers - find an article then look for text that needs correcting) https://trove.nla.gov.au/newspaper/ 
+* Colored Conventions http://coloredconventions.org/ 
+* DIY History http://diyhistory.lib.uiowa.edu/ 
+* NYPL Building Inspector http://buildinginspector.nypl.org/ 
+* FromThePage projects (manuscript text) https://fromthepage.com/dashboard 
+* Operation War Diary http://operationwardiary.org/ 
+* Transcribe Bentham http://www.transcribe-bentham.da.ulcc.ac.uk/
+* HistoryPin's various types of projects (portal) https://www.historypin.org/en/collections/
+* Flickr Commons https://www.flickr.com/commons/ 
+* Our Marathon, the Boston Bombing Digital Archive https://web.northeastern.edu/nulab/our-marathon/ 
+
+If you have a particular interest, please ask for suggestions. NB: some sites may require registration. Others may not immediately appear to be a crowdsourcing site.
+
+#### 3. Review the front page
+Once the front page has loaded, ask yourself: 
+
+* How effective is the front page at making you want to participate in a project? How does it achieve that?
+* Notice any other responses or questions that arise. For example, did you feel any friction or barriers to starting, points of anxiety or uncertainty? 
+* At first impressions, does the project appear to be making progress towards its goals? Do public contributions seem valued? Why/why not?
+
+####4. Explore the site
+Try a project for a few minutes, then be prepared to discuss your experience. For example, think about...
+
+* Is the first step toward participating obvious?
+* Are the types of task, source material and desired outputs clear to you?
+* Can you tell who the project wants to reach?
+* How does their text and imagery motivate you to start or continue contributing?
+* How are participants rewarded? Does the reward feel appropriate?
+* Would you come back and try this project in your own time? Why, or why not?
+* How are contributions validated or checked?
+* Can you ask questions or get help?
+* How productive, successful does the site seem overall? How might you tweak the design to improve it?
