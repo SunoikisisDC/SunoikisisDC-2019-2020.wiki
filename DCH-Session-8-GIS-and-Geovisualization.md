@@ -63,3 +63,10 @@ Download and install [QGIS version 3.4 (long-term release)](https://qgis.org/en/
 You will need three datasets for this exercise: (1) a point shapefile containing at least three places, (2) an elevation raster that covers the same extent as your shapefile, and (3) a hillshade computed from the elevation raster.
 * Option 1: Download the [example dataset](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/Leake_Itinerary.zip), which contains a list of places that Colonel William Leake visited in the southern Peloponnese in 1805. If you need an application to unzip a compressed file, you can download the free [7-zip tool](https://www.7-zip.org).
 * Option 2: For students who have taken the previous seminar on "[Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DCH-Session-5-Gazetteers)", you are welcome to use the data produced from the related exercise or project. You will need to export your annotated places as a GeoJSON file, then import the file into QGIS and save it as a shapefile. You will also need to download an elevation raster for the area where you will calculate overland travel, then compute the hillshade from this dataset. One free source is 30-meter resolution SRTM data, which you can search for using the [USGS Earth Explorer Tool](https://earthexplorer.usgs.gov/).
+
+**Additional Exercise Material**
+* [Roman Amphitheatres](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/roman-amphitheaters.csv)
+* [European Rivers](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/eu_riv_30s.zip)
+* [European Watersheds](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/eu_bas_30s_beta.zip)
+* [Roman Aqueducts](
+* [European UNESCO Cultural Heritage Sites](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/europe_cultural_world_heritage_sites.zip)
