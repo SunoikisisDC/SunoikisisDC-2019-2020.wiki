@@ -4,7 +4,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 16:00-17:15 UK time** *
 
-(* Except …)
+(* Except Feb 20, 14:30-15:45; Mar 5, tbc)
 
 1. Thurs Jan 16: [Basic tools](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-1-Basic-Tools) (Gabriel Bodard, Monica Berti, …)
 1. Thurs Jan 23: [Wikimedia sites for research](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-2-Wikimedia) (Emma Bridges, Dimitar Dimitrov)
