@@ -18,7 +18,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 
 ***
 
-Individual session pages and bibliographies will be added shortly. For general, introductory readings see the list below:
+Individual session pages list bibliographies on each topic. For general, introductory readings see the list below:
 
 * _"Though much is taken, much abides": Recovering antiquity through innovative digital methodologies_, edited by Gabriel Bodard & Simon Mahony, _Digital Medievalist_ 4 (2008). Available: https://journal.digitalmedievalist.org/4/volume/4/issue/0/
 * _Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure_, edited by Gregory Crane & Melissa Terras. _Digital Humanities Quarterly_ 3.1 (2009). Available: http://www.digitalhumanities.org/dhq/vol/3/1/
