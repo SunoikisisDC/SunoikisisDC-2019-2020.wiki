@@ -6,7 +6,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 
 (* Except Feb 20, 14:30-15:45; Mar 5, tbc)
 
-1. Thurs Jan 16: [Basic tools](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-1-Basic-Tools) (Gabriel Bodard, Barbara McGillivray, …)
+1. Thurs Jan 16: [Basic tools](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-1-Basic-Tools) (Gabriel Bodard, Barbara McGillivray, Katharine Shields)
 1. Thurs Jan 23: [Wikimedia sites for research](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-2-Wikimedia) (Emma Bridges, Dimitar Dimitrov)
 1. Thurs Feb 30: [EpiDoc 1: intro to markup](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1) (Gabriel Bodard, Charlotte Tupman)
 1. Thurs Feb 6: [Introduction to Python](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-4-Python) (Paula Granados García, Matteo Romanello)
