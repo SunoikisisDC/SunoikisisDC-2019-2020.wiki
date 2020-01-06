@@ -11,11 +11,22 @@ Slides: tba
 
 ### Session outline
 
-* tba
+This session will introduce a few basic tools for the digital classicist, which will be invaluable for the rest of this semester. Students should become familiar with the simple use of the commandline on their computer (Windows command and MacOSX/Unix terminal will be covered), the Git version control tool (via commandline or Github or similar interfaces), the use of regular expressions (Regex) for text manipulation, and the principles of open data and licenses.
+
+### Reference materials
+
+* Commandline summary: 
+* Github help: 
+* Git manual: 
+* Regular expressions cheatsheet:
+* Regex Tester: 
+* Journal of Open Humanities Data: 
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+* Brunner, Theodore F. (1993), “Classics and the Computer: The History of a Relationship.” In _Accessing Antiquity_, ed. Jon Solomon, pp. 10-33. Tucson: U. Arizona Press.
+* Crane, Gregory (2004). "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, pp. 46-55. Oxford: Blackwell. Available: http://www.digitalhumanities.org/companion/
+* Terras, Melissa (2010), “The Digital Classicist: Disciplinary Focus and Interdisciplinary Vision.” In _Digital Research in the Study of Classical Antiquity_, eds. Bodard, Mahony, pp. 171-189. Ashgate. Available: http://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf
 
 ### Further reading
 
@@ -27,4 +38,11 @@ Slides: tba
 
 ### Exercise
 
-* tba
+1. Create an account on [Github](http://github.com/) (or an alternative product such as [GitLab](https://about.gitlab.com/) or [BitBucket](https://bitbucket.org/) if you really object to GH), if you don't already have one. Initialise a new Git repository for your work on the SunoikisisDC module, with a clear and simple name. Share the repository with your course tutor, and any other students you may collaborate with this semester.
+1. Using the text file of Murray's Iliad (or any other "messy" text of your choice) practice using Regular Expressions to clean up or otherwise manipulate the text. You may like to try some of:
+   * identify (remove or add tags around) line numbers
+   * identify (remove or add tags around) footnote numbers
+   * add tags around proper names (start with capitalized words)
+   * add paragraph breaks
+   * any other improvements you can think of
+1. Add copies of the text file both before and after your changes, **and** a file briefly describing the regex replacements you have made, to a folder within your Git repository, and push to the repo.
