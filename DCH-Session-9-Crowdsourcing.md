@@ -7,7 +7,7 @@ Convenors: John Pearce (King's College London), Mia Ridge (British Library)
 
 YouTube link: https://youtu.be/X9eRZFrMxNI
 
-Slides: [Ridge](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2019%20Cultural%20Heritage%20slides/SunoikisisDCH_Fall2019_Session9_Ridge.pdf) and [Pearce](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2019%20Cultural%20Heritage%20slides/SunoikisisDCH_Fall2019_Session9_Pearce.pdf)
+Slides: [Ridge](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2019%20Cultural%20Heritage%20slides/SunoikisisDCH_Fall2019_Session9_Ridge.pdf) and [Pearce](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2019%20Cultural%20Heritage%20slides/SunoikisisDCH_Fall2019_Session9_Pearce.pdf)
 
 ### Session outline
 
