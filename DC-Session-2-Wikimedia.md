@@ -3,7 +3,7 @@
 
 Thursday Jan 23, 16:00 UK = 17:00 CET
 
-Convenors: Emma Bridges (Institute of Classical Studies), Dimitar Dimitrov (Wikimedia Foundation), …
+Convenors: Emma Bridges (Institute of Classical Studies), Dimitar Dimitrov (Wikimedia Foundation)
 
 YouTube link: tba
 
