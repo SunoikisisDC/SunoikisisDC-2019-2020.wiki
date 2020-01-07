@@ -19,7 +19,10 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* Tilmar Bayer (2015). "How many women edit Wikipedia?" _Wikimedia Foundation Blog_. Available: https://blog.wikimedia.org/2015/04/30/how-many-women-edit-wikipedia
+* Anon (2016). "Gender by Language" _Wikidata Human Gender Indicators_. Available: http://whgi.wmflabs.org/gender-by-language.html
+* Dunn, S. And Hedges, M. (2013). "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
+* The WCC project page: https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides
 
 ### Essay title
 
