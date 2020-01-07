@@ -19,7 +19,7 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* Martina Filosa & Alessio Sopracasa (2020). "Encoding Byzantine Seals: SigiDoc." In _Proceedings of the 9th Conference of AIUCD (15-17 January, 2020)._ Available: tba
 
 ### Essay title
 
