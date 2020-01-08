@@ -3,7 +3,7 @@
 
 Thursday Jan 30, 16:00 UK = 17:00 CET
 
-Convenors: Gabriel Bodard (Institute of Classical Studies), Charlotte Tupman (Exeter), …
+Convenors: Gabriel Bodard (Institute of Classical Studies), Charlotte Tupman (Exeter)
 
 YouTube link: tba
 
@@ -11,7 +11,9 @@ Slides: tba
 
 ### Session outline
 
-In this session we will introduce the basics of markup—the insertion of semantic or structural information into a digital text—via the example of EpiDoc XML. 
+In this session we will introduce the basics of markup—the insertion of semantic or structural information into a digital text—via the example of EpiDoc XML. EpiDoc is designed for the encoding of ancient texts, especially inscriptions and papyri, and the creation of digital editions. We will give a hands-on demo of the Oxygen XML editor software, and a little more detailed introduction to the EpiDoc Guidelines, in preparation for the student exercise.
+
+In preparation for this session, you should install and activate the 30-day free demo version of the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).
 
 ### Seminar readings
 
@@ -29,10 +31,6 @@ In this session we will introduce the basics of markup—the insertion of semant
 * Roberto Rosselli Del Turco (2016). "The Battle We Forgot to Fight: Should We Make a Case for Digital Editions?" In _Digital Scholarly Editing: Theories and Practices_, M. J. Driscoll and E. Pierazzo (eds.). Pp. 219-238. Available <https://www.openbookpublishers.com/htmlreader/978-1-78374-238-7/ch12.xhtml#_idTextAnchor029>
 * Sahle, Patrick (2016). "What is a Scholarly Digital Edition?" In _Digital Scholarly Editing: Theories and Practices_, M. J. Driscoll and E. Pierazzo (eds.). Available: <https://www.openbookpublishers.com/htmlreader/978-1-78374-238-7/ch2.xhtml#_idTextAnchor009>  
 * There is a good further bibliography on EpiDoc at the Wikipedia article: https://en.wikipedia.org/wiki/EpiDoc#Bibliography
-
-### Essay title
-
-* tba
 
 ### Exercise
 
