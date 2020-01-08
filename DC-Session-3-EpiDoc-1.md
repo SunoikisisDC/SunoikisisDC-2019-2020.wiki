@@ -39,6 +39,6 @@ Using the Oxygen XML editor (or your preferred XML editor, if you use a differen
 Possible sources of Texts:
 
 * Greek inscriptions: [PHI](https://epigraphy.packhum.org/), [Greek Ritual Norms](http://cgrn.ulg.ac.be/), [IOSPE](http://iospe.kcl.ac.uk/)
-* Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home), [Clauss-Slaby](http://db.edcs.eu/), "Vindolanda](http://vindolanda.csad.ox.ac.uk/)
+* Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home), [Clauss-Slaby](http://db.edcs.eu/), [Vindolanda](http://vindolanda.csad.ox.ac.uk/)
 * Greek papyri: [Duka Databank](http://papyri.info/browse/ddbdp/), [Literary Papyri](http://papyri.info/browse/dclp/)
 * English inscriptions: [Download archive](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/gravestones.zip)
