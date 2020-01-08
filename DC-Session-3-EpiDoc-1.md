@@ -13,7 +13,7 @@ Slides: tba
 
 In this session we will introduce the basics of markup—the insertion of semantic or structural information into a digital text—via the example of EpiDoc XML. EpiDoc is designed for the encoding of ancient texts, especially inscriptions and papyri, and the creation of digital editions. We will give a hands-on demo of the Oxygen XML editor software, and a little more detailed introduction to the EpiDoc Guidelines, in preparation for the student exercise.
 
-In preparation for this session, you should install and activate the 30-day free demo version of the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html).
+In preparation for this session, you should install and activate the 30-day free demo version of the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). (You may use another XML editor, but we can not offer technical support if there are difficulties with another platform.)
 
 ### Seminar readings
 
@@ -34,4 +34,11 @@ In preparation for this session, you should install and activate the 30-day free
 
 ### Exercise
 
-* tba
+Using the Oxygen XML editor (or your preferred XML editor, if you use a different one), create EpiDoc files for three inscriptions or papyri of your choice. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies. Make a note of any difficulties you encounter, and be prepared to demonstrate and discuss your texts in class.
+
+Possible sources of Texts:
+
+* Greek inscriptions: [PHI](https://epigraphy.packhum.org/), [Greek Ritual Norms](http://cgrn.ulg.ac.be/), [IOSPE](http://iospe.kcl.ac.uk/)
+* Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home), [Clauss-Slaby](http://db.edcs.eu/), "Vindolanda](http://vindolanda.csad.ox.ac.uk/)
+* Greek papyri: [Duka Databank](http://papyri.info/browse/ddbdp/), [Literary Papyri](http://papyri.info/browse/dclp/)
+* English inscriptions: [Download archive](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/gravestones.zip)
