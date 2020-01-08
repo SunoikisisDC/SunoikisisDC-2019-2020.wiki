@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-* tba
+In this session we will introduce the basics of markup—the insertion of semantic or structural information into a digital text—via the example of EpiDoc XML. 
 
 ### Seminar readings
 
