@@ -36,10 +36,6 @@ In preparation for this session, please install the [Github Desktop tool](https:
 
 * tba
 
-### Essay title
-
-* tba
-
 ### Exercise
 
 1. Create an account on [Github](http://github.com/) (or an alternative product such as [GitLab](https://about.gitlab.com/) or [BitBucket](https://bitbucket.org/) if you really object to GH), if you don't already have one. Initialise a new Git repository for your work on the SunoikisisDC module, with a clear and simple name. Share the repository with your course tutor, and any other students you may collaborate with this semester.
