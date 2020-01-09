@@ -39,7 +39,7 @@ In preparation for this session, please install the [Github Desktop tool](https:
 ### Exercise
 
 1. Create an account on [Github](http://github.com/) (or an alternative product such as [GitLab](https://about.gitlab.com/) or [BitBucket](https://bitbucket.org/) if you really object to GH), if you don't already have one. Initialise a new Git repository for your work on the SunoikisisDC module, with a clear and simple name. Share the repository with your course tutor, and any other students you may collaborate with this semester.
-1. Using the text file of Murray's Iliad (or any other "messy" text of your choice) practice using Regular Expressions to clean up or otherwise manipulate the text. You may like to try some of:
+1. Using the [text file of Murray's Iliad](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Iliad-1-Murray.txt) (or any other "messy" text of your choice) practice using Regular Expressions to clean up or otherwise manipulate the text. You may like to try some of:
    * identify (remove or add tags around) line numbers
    * identify (remove or add tags around) footnote numbers
    * add tags around proper names (start with capitalized words)
