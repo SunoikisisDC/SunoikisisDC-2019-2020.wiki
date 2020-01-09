@@ -34,7 +34,7 @@ In preparation for this session, please install the [Github Desktop tool](https:
 
 ### Further reading
 
-* tba
+* See (general bibliography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Spring-2020-Sunioikisis-DC)
 
 ### Exercise
 
