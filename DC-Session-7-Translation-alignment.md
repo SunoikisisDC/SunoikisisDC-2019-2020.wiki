@@ -19,11 +19,14 @@ Slides: tba
 
 ### Further reading
 
-* tba
-
-### Essay title
-
-* tba
+* Bamman, D., Babeu, A. & Crane, G. (2010). "Transferring Structural Markup Across Translations Using Multilingual Alignment and Projection." Available: http://www.perseus.tufts.edu/publications/jcdl27-bamman.pdf
+* Bizzoni, Y., Boschetti, F. et al. (2014). "The making of Ancient GreekWordNet." Available: http://www.lrec-conf.org/proceedings/lrec2014/pdf/1071_Paper.pdf 
+* Lucia Cocci (2009), "CAT Tools for Beginners." _Translation Journal._ Available: http://translationjournal.net/journal/50caten.htm
+* Philipp Koehn (2009). Statistical Machine Translation, Chapter 4: Word-Based Models. Cambridge University Press
+* Rada Mihalcea & Ted Pedersen (2003). "An Evaluation Exercise for Word Alignment." _Proceedings of the HLT-NAACL 2003 Workshop on Building and Using Parallel Texts,_ 1–10. Available: http://www.aclweb.org/anthology/W03-0301
+* Despoina Panou (2013). Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice. Language Studies, Vol. 3, No. 1, pp. 1-6, January 2013 (http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf)
+* Tamara Pataridze & Bastien Kindt (2018). "Text Alignment in Ancient Greek and Georgian: A Case-Study on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digital Humanities_. Available: https://jdmdh.episciences.org/4182/pdf
+* Raquel de Pedro (1999). "The Translatability of Texts: A Historical Overview." _Meta_ XLIV, 4, 1999 (http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf)
 
 ### Exercise
 
