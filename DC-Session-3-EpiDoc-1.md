@@ -36,6 +36,8 @@ In preparation for this session, you should install and activate the 30-day free
 
 Using the Oxygen XML editor (or your preferred XML editor, if you use a different one), create EpiDoc files for three inscriptions or papyri of your choice. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies. Make a note of any difficulties you encounter, and be prepared to demonstrate and discuss your texts in class.
 
+You may use the XML Template downloadable from the [EpiDoc Structure page](https://www.stoa.org/epidoc/gl/latest/supp-structure.html) to start each new text.
+
 Possible sources of Texts:
 
 * Greek inscriptions: [PHI](https://epigraphy.packhum.org/), [Greek Ritual Norms](http://cgrn.ulg.ac.be/), [IOSPE](http://iospe.kcl.ac.uk/)
