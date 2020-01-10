@@ -26,10 +26,6 @@ Slides: tba
 * Pietro Maria Liuzzo, Andrea Zanni etal. (2014), "The EAGLE Mediawiki." In _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_ (edd. Orlandi, Santucci, et al.). La Sapienza Università Editrice. Available: https://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
 * The WCC project page: https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides
 
-### Essay title
-
-* tba
-
 ### Exercise
 
 * tba
