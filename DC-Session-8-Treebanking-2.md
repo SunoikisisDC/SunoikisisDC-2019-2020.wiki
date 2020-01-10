@@ -3,7 +3,7 @@
 
 Thursday March 5, 16:00 UK = 17:00 CET
 
-Convenors: Toon Van Hal (Leuven), …
+Convenors: Toon Van Hal (KU Leuven), Francesco Mambrini (UCSC Milan)
 
 YouTube link: tba
 
