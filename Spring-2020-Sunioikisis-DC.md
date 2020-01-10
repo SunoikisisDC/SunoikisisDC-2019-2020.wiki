@@ -13,7 +13,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thurs Feb 13: [EpiDoc 2: publishing](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2) (Martina Filosa, Simona Stoyanova)
 1. Thurs Feb 20: [Treebanking 1: morphosyntactic annotation](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) (Vanessa Gorman, Polina Yordanova)
 1. Thurs Feb 27: [Translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-7-Translation-alignment) (Chiara Palladino, Tariq Yousef)
-1. Thurs Mar 5: [Treebanking 2: querying treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-8-Treebanking-2) (Toon Van Hal, Francesco Mambrini)
+1. Thurs Mar 5: [Treebanking 2: querying treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-8-Treebanking-2) (Francesco Mambrini, Toon Van Hal)
 1. Thurs Mar 12: [Data Visualisation](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-9-Visualisation) (Julianne Nyhan, Matteo Romanello)
 
 ***
