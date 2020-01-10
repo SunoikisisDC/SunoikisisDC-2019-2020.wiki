@@ -21,10 +21,6 @@ Slides: tba
 
 * tba
 
-### Essay title
-
-* tba
-
 ### Exercise
 
 * tba
