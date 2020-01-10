@@ -13,6 +13,8 @@ Slides: tba
 
 * tba
 
+In preparation for this session, please [create an account on Wikipedia](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Main+Page), if you do not already have one. Whatever you do, please do not wait to create a new account at the last minute in the classroom!
+
 ### Seminar readings
 
 * tba (two open access articles/chapters please)
