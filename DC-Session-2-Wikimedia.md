@@ -11,9 +11,14 @@ Slides: tba
 
 ### Session outline
 
-* tba
+1. Using Wikipedia in research (EB; 15 min)
+1. The Wikimedia family of projects and Linked Open Data (DD; 25 min)
+1. Editing Wikipedia, discussion (all; 10 min)
+1. Case study: Women's Classical Committee (EB; 10 min)
+1. Case study: Crosscultural Afterlives of Classical Sites (GB; 10 min)
+1. Exercise
 
-In preparation for this session, please [create an account on Wikipedia](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Main+Page), if you do not already have one. Whatever you do, please do not wait to create a new account at the last minute in the classroom!
+In preparation for this session, please [create an account on Wikipedia](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Main+Page), if you do not already have one. Whatever you do, please do not wait to create a new account at the last minute in the classroom, as this is likely to trigger anti-bot software!
 
 ### Seminar readings
 
