@@ -24,8 +24,10 @@ This session will introduce a few basic tools for the digital classicist, which 
 * Regex cheatsheet (simple): https://www.cheatography.com/davechild/cheat-sheets/regular-expressions/
 * Regex cheatsheet (more complete): https://www.rexegg.com/regex-quickstart.html
 * Regex 101: https://regex101.com/
-* Figshare: https://figshare.com/
 * Journal of Open Humanities Data: https://openhumanitiesdata.metajnl.com/
+* Dataverse: http://dataverse.harvard.edu/
+* Figshare: https://figshare.com/
+* Zenodo: http://zenodo.com/
 
 ### Seminar readings
 
