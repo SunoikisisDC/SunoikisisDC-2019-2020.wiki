@@ -27,7 +27,7 @@ This session will introduce a few basic tools for the digital classicist, which 
 * Journal of Open Humanities Data: https://openhumanitiesdata.metajnl.com/
 * Dataverse: http://dataverse.harvard.edu/
 * Figshare: https://figshare.com/
-* Zenodo: http://zenodo.com/
+* Zenodo: http://zenodo.org/
 
 ### Seminar readings
 
