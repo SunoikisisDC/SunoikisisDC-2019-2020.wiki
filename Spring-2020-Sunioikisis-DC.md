@@ -7,10 +7,10 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 (* Except Feb 20, 14:30–15:45; Mar 5, tbc)
 
 1. Thurs Jan 16: [Basic tools](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-1-Basic-Tools) (Gabriel Bodard, Barbara McGillivray, Katharine Shields)
-1. Thurs Jan 23: [Wikimedia sites for research](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-2-Wikimedia) (Emma Bridges, Dimitar Dimitrov)
+1. Thurs Jan 23: [Wikimedia sites for research](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-2-Wikimedia) (Gabriel Bodard, Emma Bridges, Dimitar Dimitrov)
 1. Thurs Jan 30: [EpiDoc 1: intro to markup](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1) (Gabriel Bodard, Charlotte Tupman)
 1. Thurs Feb 6: [Introduction to Python](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-4-Python) (Paula Granados García, Matteo Romanello)
-1. Thurs Feb 13: [EpiDoc 2: publishing](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2) (Martina Filosa, Simona Stoyanova)
+1. Thurs Feb 13: [EpiDoc 2: publishing](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2) (Gabriel Bodard, Martina Filosa, Simona Stoyanova)
 1. Thurs Feb 20: [Treebanking 1: morphosyntactic annotation](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) (Vanessa Gorman, Polina Yordanova)
 1. Thurs Feb 27: [Translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-7-Translation-alignment) (Chiara Palladino, Tariq Yousef)
 1. Thurs Mar 5: [Treebanking 2: querying treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-8-Treebanking-2) (Francesco Mambrini, Toon Van Hal)
