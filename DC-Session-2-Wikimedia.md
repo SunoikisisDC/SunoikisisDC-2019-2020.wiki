@@ -28,6 +28,7 @@ In preparation for this session, please [create an account on Wikipedia](https:/
 
 * Anon (2016). "Gender by Language" _Wikidata Human Gender Indicators_. Available: http://whgi.wmflabs.org/gender-by-language.html
 * Tilmar Bayer (2015). "How many women edit Wikipedia?" _Wikimedia Foundation Blog_. Available: https://blog.wikimedia.org/2015/04/30/how-many-women-edit-wikipedia
+* Bosse, A. (2019). "Standards: Dimensions of Data: Place." In edd. Hotson & Wallnig, _Reassembling the Republic of Letters in the Digital Age_. Göttingen University Press. Pp. 79–96. Available: https://doi.org/10.17875/gup2019-1146 [Discusses aligning gazetteer to Wikidata]
 * Dunn, S. And Hedges, M. (2013). "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
 * Leonard, Victora (2019). "How can historians achieve inclusivity in digital archives?" _Historical Transactions_ 2019-12-16. Available: https://blog.royalhistsoc.org/2019/12/16/how-can-historians-achieve-inclusivity-in-digital-archives/
 * Pietro Maria Liuzzo, Andrea Zanni etal. (2014), "The EAGLE Mediawiki." In _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_ (edd. Orlandi, Santucci, et al.). La Sapienza Università Editrice. Available: https://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
