@@ -20,6 +20,8 @@ Slides: tba
 ### Further reading
 
 * Hawkins, Laura F. 'Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries.' _Digital Humanities Quarterly_ 12.1 (2018). Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html ([Wayback Machine](https://web.archive.org/web/20180629213446/http://digitalhumanities.org/dhq/vol/12/1/000368/000368.html))
+* Kestermont, Mike & Justin A. Stover (2016), "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
+* Büchler, Marco, et al. (2013), "Measuring the Influence of a Work by Text-Reuse." In ed. Dunn/Mahony, _The Digital Classicist 2013._ Bulletin of the Institute of Classical Studies, Supplement 122. Pp. 63–79.
 
 ### Exercise
 
