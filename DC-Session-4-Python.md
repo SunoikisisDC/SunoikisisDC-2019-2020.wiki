@@ -19,7 +19,7 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* Hawkins, Laura F. 'Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries.' _Digital Humanities Quarterly_ 12.1 (2018). Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html ([Wayback Machine](https://web.archive.org/web/20180629213446/http://digitalhumanities.org/dhq/vol/12/1/000368/000368.html))
 
 ### Exercise
 
