@@ -5,7 +5,7 @@ Thursday March 5, 16:00 UK = 17:00 CET
 
 Convenors: Francesco Mambrini (UCSC Milan), Toon Van Hal (KU Leuven)
 
-YouTube link: tba
+YouTube link: https://youtu.be/FiYnT-nnHd8
 
 Slides: tba
 
