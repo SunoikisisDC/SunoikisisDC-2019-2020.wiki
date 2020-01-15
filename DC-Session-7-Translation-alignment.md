@@ -5,7 +5,7 @@ Thursday Feb 27, 16:00 UK = 17:00 CET
 
 Convenors: Chiara Palladino (Furman University), Tariq Yousef (Leipzig)
 
-YouTube link: tba
+YouTube link: https://youtu.be/bEkxR0QUU2E
 
 Slides: tba
 
