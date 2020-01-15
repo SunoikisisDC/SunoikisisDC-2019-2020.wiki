@@ -5,7 +5,7 @@ Thursday Feb 13, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (Institute of Classical Studies), Martina Filosa (Köln), Simona Stoyanova (Nottingham)
 
-YouTube link: tba
+YouTube link: https://youtu.be/w95M9k4PomU
 
 Slides: tba
 
