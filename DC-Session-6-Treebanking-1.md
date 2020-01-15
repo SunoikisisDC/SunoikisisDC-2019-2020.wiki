@@ -5,7 +5,7 @@ Thursday Feb 20, 14:30 UK = 15:30 CET
 
 Convenors: Vanessa Gorman (University of Nebraska–Lincoln), Polina Yordanova (Helsinki)
 
-YouTube link: tba
+YouTube link: https://youtu.be/dVaybNt5Dgw
 
 Slides: tba
 
