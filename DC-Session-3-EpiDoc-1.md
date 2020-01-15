@@ -5,7 +5,7 @@ Thursday Jan 30, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (Institute of Classical Studies), Charlotte Tupman (Exeter)
 
-YouTube link: tba
+YouTube link: https://youtu.be/GXwAlECHAc4
 
 Slides: tba
 
