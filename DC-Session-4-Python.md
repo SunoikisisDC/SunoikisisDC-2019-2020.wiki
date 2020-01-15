@@ -5,7 +5,7 @@ Thursday Feb 6, 16:00 UK = 17:00 CET
 
 Convenors: Paula Granados García (Open University), Matteo Romanello (Lausanne)
 
-YouTube link: tba
+YouTube link: https://youtu.be/JDxRd-RYkXA
 
 Slides: tba
 
