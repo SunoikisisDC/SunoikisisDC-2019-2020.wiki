@@ -5,7 +5,7 @@ Thursday Jan 16, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (Institute of Classical Studies), Barbara McGillivray (The Alan Turing Institute/University of Cambridge), Katharine Shields (UCL)
 
-YouTube link: tba
+YouTube link: https://youtu.be/jho1rVGHcWM
 
 Slides: tba
 
