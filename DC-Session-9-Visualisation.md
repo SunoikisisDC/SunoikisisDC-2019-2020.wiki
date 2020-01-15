@@ -5,7 +5,7 @@ Thursday March 12, 16:00 UK = 17:00 CET
 
 Convenors: Julianne Nyhan (UCL), Matteo Romanello (Lausanne)
 
-YouTube link: tba
+YouTube link: https://youtu.be/KGtFcNQndog
 
 Slides: tba
 
