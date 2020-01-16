@@ -14,7 +14,7 @@ Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-D
 This session will introduce a few basic tools for the digital classicist, which will be invaluable for the rest of this semester. Students should become familiar with the simple use of the commandline on their computer (Windows command and MacOSX/Unix terminal will be covered), the Git version control tool (via commandline or Github or similar interfaces), the use of regular expressions (Regex) for text manipulation, and the principles of open data and licenses.
 
 * In preparation for this session, please install the [Github Desktop tool](https://desktop.github.com/). If you are running a Windows machine, you may also like to install a [Git Bash](https://gitforwindows.org/) emulator.
-* If you do not already have a Regex capable text editor (e.g. BBEdit, Notepad++, etc.) you may to install [Atom](https://atom.io/) which has both Mac and Win versions.
+* If you do not already have a Regex capable text editor (e.g. BBEdit, Notepad++, etc.) you may to install [Atom](https://atom.io/) which is available in both Mac and Win versions.
 
 ### Reference materials
 
