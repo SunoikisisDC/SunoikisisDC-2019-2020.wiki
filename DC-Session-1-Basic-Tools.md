@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (Institute of Classical Studies), Barbara McGillivray 
 
 YouTube link: https://youtu.be/jho1rVGHcWM
 
-Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/Spring-2020-session-1-slides.pdf
+Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-1-slides.pdf
 
 ### Session outline
 
