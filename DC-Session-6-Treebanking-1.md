@@ -26,12 +26,13 @@ This session will introduce students to morpho-syntactic annotation (“treebank
 * Reggiani, Nicola, 2017. "New Trends in Papyrology. Quantitative anaysis of textual data: past and future of computational linguistics applied to papyrology." Chapter 7.1 in _Digital Papyrology I: Methods, Tools and Trends_. De Gruyter. Pp. 178–189. Available: https://doi.org/10.1515/9783110547474-007
 * Smith, Neel, 2016. "Morphological Analysis of Historical Languages." _Bulletin of the Institute of Classical Studies_ 59.2, 89–102. Available: https://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12040.x 
 
-### Treebanking Guidelines
+### Treebanking guidelines and tutorials
 
-* Latin: [https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf](https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf)
-* Ancient Greek: [https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md](https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md)
-* [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs)
-* [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
+* Latin Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf
+* Ancient Greek Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md
+* Videos tutorials: 
+   * [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs) and [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
+   * [Vanessa Gorman's Treebanking playlist](https://www.youtube.com/playlist?list=PLZUQZ95zNNL8S4NrfT7KgdlmtBEgHIq5D)
 
 ### Exercise
 
