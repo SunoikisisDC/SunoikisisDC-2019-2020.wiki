@@ -41,8 +41,10 @@ This session will introduce a few basic tools for the digital classicist, which 
 
 ### Exercise
 
+* Text files: [Murray's Iliad 1](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Iliad-1-Murray.txt); [Terence Hecyra](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Terence%20Hecyra.txt); [Latin inscription](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Latin%20inscriptions%20from%20Sardinia.txt)
+
 1. Create an account on [Github](http://github.com/) (or an alternative product such as [GitLab](https://about.gitlab.com/) or [BitBucket](https://bitbucket.org/) if you really object to GH), if you don't already have one. Initialise a new Git repository for your work on the SunoikisisDC module, with a clear and simple name. Share the repository with your course tutor, and any other students you may collaborate with this semester.
-1. Using the [text file of Murray's Iliad](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Iliad-1-Murray.txt) (or any other "messy" text of your choice) practice using Regular Expressions to clean up or otherwise manipulate the text. You may like to try some of:
+1. Using one or more of the text files provided (or any other "messy" text of your choice) practice using Regular Expressions to clean up or otherwise manipulate the text. You may like to try some of:
    * identify (remove or add tags around) line numbers
    * identify (remove or add tags around) footnote numbers
    * add tags around proper names (start with capitalized words)
