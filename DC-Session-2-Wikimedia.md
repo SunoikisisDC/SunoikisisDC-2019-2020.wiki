@@ -33,6 +33,7 @@ In preparation for this session, please [create an account on Wikipedia](https:/
 *  Heberlein, Regine (2019). "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492 
 * Leonard, Victora (2019). "How can historians achieve inclusivity in digital archives?" _Historical Transactions_ 2019-12-16. Available: https://blog.royalhistsoc.org/2019/12/16/how-can-historians-achieve-inclusivity-in-digital-archives/
 * Pietro Maria Liuzzo, Andrea Zanni etal. (2014), "The EAGLE Mediawiki." In _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_ (edd. Orlandi, Santucci, et al.). La Sapienza Università Editrice. Available: https://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
+* Martin L. Poulter (2017). "Probing Parliament(s) with Wikidata." _Wiki Playtime_ 2017-02-07. Available: https://medium.com/wiki-playtime/probing-parliament-s-with-wikidata-8cdb54e5221b
 * The WCC project page: https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides
 
 ### Exercise
