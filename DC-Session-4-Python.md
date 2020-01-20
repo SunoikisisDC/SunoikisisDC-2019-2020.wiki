@@ -7,7 +7,7 @@ Convenors: Paula Granados García (Open University), Matteo Romanello (Lausanne)
 
 YouTube link: https://youtu.be/JDxRd-RYkXA
 
-Slides: tba
+Presentation: Online Jupyter notebook: 
 
 ### Session outline
 
@@ -19,15 +19,25 @@ Slides: tba
 
 ### Further reading
 
+* Büchler, Marco, et al. (2013), "Measuring the Influence of a Work by Text-Reuse." In ed. Dunn/Mahony, _The Digital Classicist 2013._ Bulletin of the Institute of Classical Studies, Supplement 122. Pp. 63–79.
 * Hawkins, Laura F. 'Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries.' _Digital Humanities Quarterly_ 12.1 (2018). Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html ([Wayback Machine](https://web.archive.org/web/20180629213446/http://digitalhumanities.org/dhq/vol/12/1/000368/000368.html))
 * Kestermont, Mike & Justin A. Stover (2016), "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
-* Büchler, Marco, et al. (2013), "Measuring the Influence of a Work by Text-Reuse." In ed. Dunn/Mahony, _The Digital Classicist 2013._ Bulletin of the Institute of Classical Studies, Supplement 122. Pp. 63–79.
+* McKinney, W. (2011). "pandas: a foundational Python library for data analysis and statistics.@ _Python for High Performance and Scientific Computing_ 14. Available: https://www.dlr.de/sc/portaldata/15/resources/dokumente/pyhpc2011/submissions/pyhpc2011_submission_9.pdf
+* Teodora Petkova (2017). "Semantic Information Extraction: From Data Bits to Knowledge Bytes." _Ontotext blog_, 22 June 2017. Available: https://ontotext.com/semantic-information-extraction-data-bits-knowledge-bytes/
 
 ### Python Resources
 
+* Python Programming for the Humanities http://www.karsdorp.io/python-course/
+* Programming Historian: https://programminghistorian.org/en/lessons/
+* Python for Everybody: https://www.py4e.com/
+* Pandas: https://pandas.pydata.org/pandas-docs/version/0.15/tutorials.html
 * Charlie Harper (2018). "Visualizing Data with Bokeh and Pandas." _Programming Historian_. Available: https://programminghistorian.org/en/lessons/visualizing-with-bokeh
 * Jeri Wieringa (2012), "Intro to Beautiful Soup." _Programming Historian_. Available: https://programminghistorian.org/en/lessons/intro-to-beautiful-soup
 
 ### Exercise
 
+* To set up your own Jupyter Notebook environment:
+   * Install Jupyter on your desktop (easiest as part of the Anaconda package)
+   * Set up a Microsoft Azure Notebooks instance (if you have 365 account)
+   * Set up a Google Collab notebooks instance (if you have Gmail account)
 * tba
