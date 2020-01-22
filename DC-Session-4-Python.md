@@ -7,11 +7,11 @@ Convenors: Paula Granados García (Open University), Matteo Romanello (Lausanne)
 
 YouTube link: https://youtu.be/JDxRd-RYkXA
 
-Presentation: Online Jupyter notebook: 
+Presentation (Jupyter notebook): tba
 
 ### Session outline
 
-* tba
+* This session will begin with a general discussion of programming for the humanities, and then an introduction to the Python programming language. We will then introduce two key Python libraries (collections of code that enhance Python funtionality for specific purposes): **Pandas** (for structuring and analysing data), and **Beautiful Soup** (for parsing HTML and XML). These skills will then be illustrated with specific examples and exercises, all of which are illustrated for your use and adaptation in the Jupyter notebook linked from this session page.
 
 ### Seminar readings
 
@@ -37,7 +37,7 @@ Presentation: Online Jupyter notebook:
 ### Exercise
 
 * To set up your own Jupyter Notebook environment:
-   * Install Jupyter on your desktop (easiest as part of the Anaconda package)
-   * Set up a Microsoft Azure Notebooks instance (if you have 365 account)
-   * Set up a Google Collab notebooks instance (if you have Gmail account)
+   * Install Jupyter on your desktop (easiest as part of the Anaconda package) ([getting started with Jupyter](https://programminghistorian.org/en/lessons/jupyter-notebooks))
+   * Set up a Microsoft Azure Notebooks instance online (if you have 365 account)
+   * Set up a Google Colab notebooks instance online (if you have Gmail account) ([getting started with Colab](https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c))
 * tba
