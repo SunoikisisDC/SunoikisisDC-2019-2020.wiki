@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard, Emma Bridges (Institute of Classical Studies), Pietro
 
 YouTube link: https://youtu.be/PG8mrk1NUnU
 
-Slides: tba
+Slides: [Emma's](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/Spring-2020-session-2-slides.pdf)
 
 ### Session outline
 
