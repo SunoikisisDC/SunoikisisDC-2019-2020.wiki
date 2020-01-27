@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Classics, Spring 2020
 ## Session 8. Treebanking 2: querying treebanks
 
-Thursday March 5, 16:00 UK = 17:00 CET
+Recorded Monday, February 24, 16:00 UK = 17:00 CET (nominally Thursday March 5)
 
 Convenors: Francesco Mambrini (UCSC Milan), Toon Van Hal (KU Leuven)
 
