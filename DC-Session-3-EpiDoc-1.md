@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (Institute of Classical Studies), Charlotte Tupman (Ex
 
 YouTube link: https://youtu.be/GXwAlECHAc4
 
-Slides: tba
+Slides: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-3-slides.pdf)
 
 ### Session outline
 
