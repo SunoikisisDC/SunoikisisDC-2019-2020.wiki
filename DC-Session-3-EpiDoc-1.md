@@ -21,6 +21,7 @@ In preparation for this session, you should install and activate the 30-day free
 
 ### Further reading
 
+* Lisa Anderson and Heidi Wendt (2014). "Ancient Relationships, Modern Intellectual Horizons: The practical challenges and possibilities of encoding Greek and Latin inscriptions." In ed. M.T. Rutz & M.M. Kersel, _Archaeologies of Text: Archaeology, Technology, and Ethics._ Oxbow Books (Joukowsky Institute Publication 6). Pp. 164–175.
 * Alison Babeu (2011), 'Epigraphy', _“Rome Wasn’t Digitized in a Day”: Building a Cyberinfrastructure for Digital Classicists_ Draft Version 1.3—11/18/10, pp. 96–115. CLIR: Washington. Available: http://www.clir.org/pubs/reports/pub150
 * G. Bodard & S. Stoyanova (2016). "Epigraphers and Encoders: Strategies for Teaching and Learning Digital Epigraphy." In Bodard/Romanello (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_. (London: Ubiquity Press). Pp. 51–68. Available: http://dx.doi.org/10.5334/bat.d
 * H. Cayless, C. Roueché et al., "Epigraphy in 2017." _Digital Humanities Quarterly_ 3.1 (2009). Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
