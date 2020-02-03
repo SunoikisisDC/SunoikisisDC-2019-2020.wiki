@@ -11,13 +11,12 @@ Slides: tba
 
 ### Session outline
 
-* Introduction: what is text alignment? (5 mins)
-* Ugarit: a tool for text alignment (10 mins)
-* Live demo of Ugarit (10 mins)
-* Case studies: translation alignment in the classroom (10 mins)
-* Applications: automatic translation alignment, graph databases, dynamic lexicon (15 mins)
-* Presentation of the exercise: low stakes and high stakes (15 mins)
-
+1. Introduction: what is text alignment? (5 mins)
+1. Ugarit: a tool for text alignment (10 mins)
+1. Live demo of Ugarit (10 mins)
+1. Case studies: translation alignment in the classroom (10 mins)
+1. Applications: automatic translation alignment, graph databases, dynamic lexicon (15 mins)
+1. Presentation of the exercise: low stakes and high stakes (15 mins)
 
 ### Seminar readings
 
