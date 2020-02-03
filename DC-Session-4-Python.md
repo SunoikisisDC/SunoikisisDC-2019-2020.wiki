@@ -37,7 +37,7 @@ This session will begin with a general discussion of programming for the humanit
 ### Exercise
 
 * To set up your own Jupyter Notebook environment:
-   * Install Jupyter on your desktop (easiest as part of the Anaconda package) ([getting started with Jupyter](https://programminghistorian.org/en/lessons/jupyter-notebooks))
+   * Install Jupyter on your desktop (easiest as part of the [Anaconda](https://docs.anaconda.com/anaconda/install/) package) ([getting started with Jupyter](https://programminghistorian.org/en/lessons/jupyter-notebooks))
    * Set up a Microsoft Azure Notebooks instance online (if you have 365 account)
    * Set up a Google Colab notebooks instance online (if you have Gmail account) ([getting started with Colab](https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c))
 * tba
