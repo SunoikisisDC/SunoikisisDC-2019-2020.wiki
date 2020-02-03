@@ -33,6 +33,7 @@ Slides: tba
 * Despoina Panou (2013). Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice. Language Studies, Vol. 3, No. 1, pp. 1-6, January 2013 (http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf)
 * Tamara Pataridze & Bastien Kindt (2018). "Text Alignment in Ancient Greek and Georgian: A Case-Study on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digital Humanities_. Available: https://jdmdh.episciences.org/4182/pdf
 * Raquel de Pedro (1999). "The Translatability of Texts: A Historical Overview." _Meta_ XLIV, 4, 1999 (http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf)
+* Véronis, Jean, ed. 2000. Parallel Text Processing: Alignment and Use of Translation Corpora. Text, Speech and Language Technology. Springer Netherlands. https://www.springer.com/la/book/9780792365464.
 
 ### Exercise
 
