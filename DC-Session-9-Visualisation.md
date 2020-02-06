@@ -3,7 +3,7 @@
 
 Thursday March 12, 16:00 UK = 17:00 CET
 
-Convenors: Julianne Nyhan (UCL), Matteo Romanello (Lausanne)
+Convenors: Aurélien Berra (Université Paris Nanterre), Matteo Romanello (École polytechnique fédérale de Lausanne)
 
 YouTube link: https://youtu.be/KGtFcNQndog
 
