@@ -7,7 +7,7 @@ Convenors: Paula Granados García (Open University), Matteo Romanello (École po
 
 YouTube link: https://youtu.be/JDxRd-RYkXA
 
-Presentation (Jupyter notebook): run the notebooks on binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mromanello/SunoikisisDC_2019-2020_intro-to-Python/master)
+Presentation: run the Jupyter notebooks on binder:  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mromanello/SunoikisisDC_2019-2020_intro-to-Python/master)
 
 ### Session outline
 
