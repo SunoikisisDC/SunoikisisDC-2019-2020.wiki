@@ -3,7 +3,7 @@
 
 Thursday Feb 6, 16:00 UK = 17:00 CET
 
-Convenors: Paula Granados García (Open University), Matteo Romanello (École polytechnique fédérale de Lausanne)
+Convenors: Paula Granados García (Open University & Watercolour World), Matteo Romanello (École polytechnique fédérale de Lausanne)
 
 YouTube link: https://youtu.be/JDxRd-RYkXA
 
