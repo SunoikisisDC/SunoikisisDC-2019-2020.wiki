@@ -17,16 +17,15 @@ In preparation for this session, please install or activate a version of **Jupyt
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+* Kestermont, Mike & Justin A. Stover (2016), "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
+* Romanello, Matteo (2016). "Exploring Intertextuality in Classics through Citation Networks" _Digital Humanities Quarterly_ 10.2. Available: http://www.digitalhumanities.org/dhq/vol/10/2/000255/000255.html
 
 ### Further reading
 
 * Büchler, Marco, et al. (2013), "Measuring the Influence of a Work by Text-Reuse." In ed. Dunn/Mahony, _The Digital Classicist 2013._ Bulletin of the Institute of Classical Studies, Supplement 122. Pp. 63–79.
 * Hawkins, Laura F. 'Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries.' _Digital Humanities Quarterly_ 12.1 (2018). Available: http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html ([Wayback Machine](https://web.archive.org/web/20180629213446/http://digitalhumanities.org/dhq/vol/12/1/000368/000368.html))
-* Kestermont, Mike & Justin A. Stover (2016), "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
 * McKinney, W. (2011). "pandas: a foundational Python library for data analysis and statistics.@ _Python for High Performance and Scientific Computing_ 14. Available: https://www.dlr.de/sc/portaldata/15/resources/dokumente/pyhpc2011/submissions/pyhpc2011_submission_9.pdf
 * Teodora Petkova (2017). "Semantic Information Extraction: From Data Bits to Knowledge Bytes." _Ontotext blog_, 22 June 2017. Available: https://ontotext.com/semantic-information-extraction-data-bits-knowledge-bytes/
-* Romanello, Matteo (2016). "Exploring Intertextuality in Classics through Citation Networks" _Digital Humanities Quarterly_ 10.2. Available: http://www.digitalhumanities.org/dhq/vol/10/2/000255/000255.html
 
 ### Python Resources
 
