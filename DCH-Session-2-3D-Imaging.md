@@ -32,6 +32,7 @@ Slides: tba
 * Ryan Baumann, Dorothy Carr Porter and W. Brent Seales (2008), “The Use of MicroCT in the Study of Archaeological Artefacts.” _9th International Art Conference in Jerusalem on Non-destructive Investigation and Analysis_. Available: http://rfbaumann.com/papers/Israel-EDUCE.pdf
 * A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
 * Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://doi.org/10.5334/ai.1705
+* Diana Burton, Zach Challies & Bernard Guy (2019). " Creative expression through tangible narrative: How 3D printing may complement our pedagogical investigation of heritage." _IEEE: Digital Heritage International Congress 2018_. Available: https://doi.org/10.1109/DigitalHeritage.2018.8810121 (Paywalled)
 * H. Geismar, 2018. _Museum Object Lessons for the Digital Age_. UCL Press.
 * Mona Hess & Stuart Robson, 2013. “Re-engineering Watt: a case study and best practice recommendations for 3D colour laser scans and 3D printing in museum artefact documentation.” Archetype Publications. Available: http://discovery.ucl.ac.uk/1411525/1/23-Lacona-IX-Hess.pdf
 * Historic England, 2017. _Photogrammetric Applications for Cultural Heritage_. Historic England. Available: https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/
