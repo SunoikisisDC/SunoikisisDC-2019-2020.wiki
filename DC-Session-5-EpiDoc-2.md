@@ -22,6 +22,8 @@ In preparation for this session you should download (or clone) the [EFES EpiDoc 
 ### Further reading
 
 * Martina Filosa & Alessio Sopracasa (2020). "Encoding Byzantine Seals: SigiDoc." In _Proceedings of the 9th Conference of AIUCD (15-17 January, 2020)._ Available: https://aiucd2020.unicatt.it/aiucd-Sopracasa_Filosa.pdf
+* Julia Flanders & Scott Hamlin (2013). "TAPAS: Building a TEI Publishing and Repository Service." _Journal of the Text Encoding Initiative_ 5. Available: https://doi.org/10.4000/jtei.788
+* Magdalena Turska et al. (2016). "Challenging the Myth of Presentation in Digital Editions." _Journal of the Text Encoding Initiative_ 9. Available: https://doi.org/10.4000/jtei.1453
 
 ### Exercise
 
