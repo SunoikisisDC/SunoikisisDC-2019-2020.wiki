@@ -28,4 +28,5 @@ In preparation for this session you should download (or clone) the [EFES EpiDoc 
 
 ### Exercise
 
-* tba
+1. Install EFES, add your files to the `/content/xml/epidoc/` directory, run the repository creation, harvesting and indexing, and make sure that you can see your files and any relevant contents in the indices and search results. If anything is missing, try to figure out what is wrong, and bring any remaining questions to class next week.
+1. (Optional) Look in the example EpiDoc files and see how indexable terms (e.g. names, places, symbols) are encoded. Encode some examples of one of these features in your own texts, and if necessary add new values to the relevant authority list so that they can be harvested and will appear in the index. See [Alist help](https://github.com/EpiDoc/EFES/wiki/Authority-lists). (NB: you may need to re-harvest and re-index before your changes appear in EFES.) 
