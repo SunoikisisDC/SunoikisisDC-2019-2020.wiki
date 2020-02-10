@@ -42,6 +42,7 @@ In preparation for this session, please install or activate a version of **Jupyt
    * Install Jupyter on your desktop (easiest as part of the [Anaconda](https://docs.anaconda.com/anaconda/install/) package) ([getting started with Jupyter](https://programminghistorian.org/en/lessons/jupyter-notebooks))
    * Set up a [Microsoft Azure Notebooks](https://notebooks.azure.com/) instance online (if you have 365 or Skype account)
    * Set up a [Google Colab notebooks](https://colab.research.google.com/) instance online (if you have Gmail or Google account) ([getting started with Colab](https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c))
+* [The session notebooks can also be downloaded as a bundle](https://github.com/mromanello/SunoikisisDC_2019-2020_intro-to-Python/) and run locally using any of the above tools
 
 **Exercise description**
 
