@@ -9,6 +9,8 @@ YouTube link: https://youtu.be/JDxRd-RYkXA
 
 Presentation: run the Jupyter notebooks on binder:  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mromanello/SunoikisisDC_2019-2020_intro-to-Python/master)
 
+**NB**: for those who want to edit the notebooks on Binder (cloud-based platform) – for example to do the exercise – without losing their edits when the session expires (usually after 15 mins of inactivity), make sure to read [this tutorial](https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268).
+
 ### Session outline
 
 This session will begin with a general discussion of programming for the humanities with an specific focus on how programming languages can be useful to humanists, followed by a general introduction to the Python programming language. We will then look at two key Python libraries (collections of code that enhance Python funtionality for specific purposes): **Pandas** (for structuring and analysing data), and **Beautiful Soup** (for parsing HTML and XML). These skills will then be illustrated with specific examples and exercises, all of which will be available for your use and adaptation in the Jupyter notebook linked from this session page.
