@@ -24,6 +24,7 @@ In preparation for this session you should download (or clone) the [EFES EpiDoc 
 
 * Ryan Baumann (2013). "The Son of Suda On-Line." In ed. Dunn & Mahony _The Digital Classicist 2013_. BICS Supplement 122. Pp. 91–106. Available: https://hdl.handle.net/10161/8414
 * Julia Flanders & Scott Hamlin (2013). "TAPAS: Building a TEI Publishing and Repository Service." _Journal of the Text Encoding Initiative_ 5. Available: https://doi.org/10.4000/jtei.788
+* Roberto Roselli Del Turco (2019). Designing an advanced software tool for Digital Scholarly Editions: The inception and development of EVT (Edition Visualization Technology). Textual Cultures, 12(2), 91-111. Available: https://doi.org/10.14434/textual.v12i2.27690
 
 ### Exercise
 
