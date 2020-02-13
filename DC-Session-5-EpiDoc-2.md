@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (Institute of Classical Studies), Martina Filosa (Köl
 
 YouTube link: https://youtu.be/w95M9k4PomU
 
-Slides: tba
+Slides: [Combined slideshow (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-5-slides.pdf)
 
 ### Session outline
 
