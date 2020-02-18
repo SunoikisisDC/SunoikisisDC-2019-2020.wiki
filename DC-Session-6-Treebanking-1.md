@@ -36,4 +36,4 @@ This session will introduce students to morpho-syntactic annotation (“treebank
 
 ### Exercise
 
-* tba
+* Create an account in Perseids http://sosol.perseids.org/sosol/, log-in and create a new treebank annotation following the Guidelines. Select either the Greek or the Latin text below.
