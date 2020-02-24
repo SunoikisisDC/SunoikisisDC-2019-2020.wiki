@@ -20,7 +20,7 @@ Slides: tba
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+* Crane et al. (2019). "Confronting Complexity of Babel in a Global and Digital Age". DH2019 Book of Abstracts, https://dev.clariah.nl/files/dh2019/boa/0611.html
 
 ### Further reading
 
