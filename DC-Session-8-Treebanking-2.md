@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-* tba
+This sessoion will give an introduction to the use of treebanked/morphosyntactically annotated texts, following on from the introduction to treebanking give two weeks ago. We will begin with an overview of query and other research applications for treebanked text. We will then give a demonstration of the use of treebanks to train machine-learning algorithms to automatically add morphosyntactic annotations to Greek and Latin text. We will then show a case study involving querying treebanked texts using the [Iliados](http://www.iliados.com/) tool. Finally, an exercise involving the correction of automated treebanks will be demonstrated.
 
 ### Seminar readings
 
@@ -22,6 +22,7 @@ Slides: tba
 * Gorman, Robert J. (2019). “Author Identification of Short Texts Using Dependency Treebanks without Vocabulary.”  _Digital Scholarship in the Humanities_. Available: https://doi.org/10.1093/llc/fqz070
 * Gorman, Vanessa B. & Robert J. Gorman (2016). “Approaching Questions of Text Reuse in Ancient Greek Using Computational Syntactic Stylometry.” _Open Linguistics_ 2, 500-510. Available: https://doi.org/10.1515/opli-2016-0026
 * Haug, Dag. 2015. “Treebanks in historical linguistic research.” In Carlotta Viti (ed.), _Perspectives on Historical Syntax_, Benjamins, pp. 188-202. http://folk.uio.no/daghaug/historical-treebanks.pdf
+* Alek Keersmaekers et al. (2019). “Creating, Enriching and Valorising Treebanks of Ancient Greek: the ongoing Pedalion-project.” Paris. Available at: https://syntaxfest.github.io/syntaxfest19/proceedings/papers/paper_68.pdf
 * Mambrini, Francesco, 2019. “Nominal vs Copular Clauses in a Diachronic Corpus of Ancient Greek Historians.” _Journal of Greek Linguistics_ 19, 90-113. Available: https://doi.org/10.1163/15699846-01901003
 * Mambrini, F. and Passarotti, M. (2016). "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." _Journal of Greek Linguistics_ 16 (2016:1), 87–116. Available: http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01601003
 * Passarotti, Marco (2019). "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
