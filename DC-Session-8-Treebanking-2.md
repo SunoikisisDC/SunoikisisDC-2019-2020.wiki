@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-This sessoion will give an introduction to the use of treebanked/morphosyntactically annotated texts, following on from the introduction to treebanking give two weeks ago. We will begin with an overview of query and other research applications for treebanked text. We will then give a demonstration of the use of treebanks to train machine-learning algorithms to automatically add morphosyntactic annotations to Greek and Latin text. We will then show a case study involving querying treebanked texts using the [Iliados](http://www.iliados.com/) tool. Finally, an exercise involving the correction of automated treebanks will be demonstrated.
+This session will give an introduction to the use of treebanked/morphosyntactically annotated texts, following on from the introduction to treebanking give two weeks ago. We will begin with an overview of query and other research applications for treebanked text. We will then give a demonstration of the use of treebanks to train machine-learning algorithms to automatically add morphosyntactic annotations to Greek and Latin text. We will then show a case study involving querying treebanked texts using the [Iliados](http://www.iliados.com/) tool. Finally, an exercise involving the correction of automated treebanks will be demonstrated.
 
 ### Seminar readings
 
