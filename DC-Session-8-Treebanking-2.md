@@ -15,7 +15,7 @@ This sessoion will give an introduction to the use of treebanked/morphosyntactic
 
 ### Seminar readings
 
-* tba (two open access articles/chapters please)
+* Mambrini, Francesco, and Marco Passarotti. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek", *Journal of Greek Linguistics* 16, 1: 87-116, doi: [https://doi.org/10.1163/15699846-01601003](https://doi.org/10.1163/15699846-01601003)
 
 ### Further reading
 
@@ -29,4 +29,7 @@ This sessoion will give an introduction to the use of treebanked/morphosyntactic
 
 ### Exercise
 
-* tba
+1. We know that in Ancient Greek, neuter plural subjects trigger either plural or singular agreement with the verb. This is supposed to be a relic of an old Indo-European collective number. How frequently does this happen in Homer? And in Aeschylus? Which agreement pattern is more frequent? Try to use the [Iliados](http://www.iliados.com/) web app that was shown in class to answer these questions. Remember to:
+   * formulate the problem as clearly as possible
+   * define the features of the TB tokens that you want to consider (number, gender, syntactic relation...)
+   * find out how to build a query that selects these features using the syntax of the query language implemented by Iliados
