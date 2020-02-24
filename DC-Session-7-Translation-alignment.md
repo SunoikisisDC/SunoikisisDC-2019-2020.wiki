@@ -27,6 +27,7 @@ Slides: tba
 * Bamman, D., Babeu, A. & Crane, G. (2010). "Transferring Structural Markup Across Translations Using Multilingual Alignment and Projection." Available: http://www.perseus.tufts.edu/publications/jcdl27-bamman.pdf
 * Bizzoni, Y., Boschetti, F. et al. (2014). "The making of Ancient GreekWordNet." Available: http://www.lrec-conf.org/proceedings/lrec2014/pdf/1071_Paper.pdf 
 * Lucia Cocci (2009), "CAT Tools for Beginners." _Translation Journal._ Available: http://translationjournal.net/journal/50caten.htm
+* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." _Harvard Data Science Review_ 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
 * Philipp Koehn (2009). _Statistical Machine Translation_, Chapter 4: "Word-Based Models." Cambridge University Press
 * Rada Mihalcea & Ted Pedersen (2003). "An Evaluation Exercise for Word Alignment." _Proceedings of the HLT-NAACL 2003 Workshop on Building and Using Parallel Texts,_ 1–10. Available: http://www.aclweb.org/anthology/W03-0301
 * Despoina Panou (2013). Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice. Language Studies, Vol. 3, No. 1, pp. 1-6, January 2013 (http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf)
