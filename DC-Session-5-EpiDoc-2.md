@@ -17,6 +17,7 @@ In preparation for this session you should download (or clone) the [EFES EpiDoc 
 
 1. To start EFES on Windows, double-click on **build.bat**.
 1. To start EFES on Mac/Linux, open your Terminal and navigate to the EFES folder (using "cd"). Then enter: **sh build.sh**
+1. If your computer complains about needed a Java JDK, click on "More info..." and follow the instructions to download and install the correct version of the JDK for your operating system
 
 ### Seminar readings
 
