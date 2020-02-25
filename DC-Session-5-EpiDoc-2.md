@@ -15,6 +15,9 @@ In this session we will introduce the process of publishing XML editions to a we
 
 In preparation for this session you should download (or clone) the [EFES EpiDoc publication platform](https://github.com/EpiDoc/EFES/) from Github, and follow the basic instructions to run the "build" file and view the front page in a browser. The rest will be explained in the session.
 
+1. To start EFES on Windows, double-click on **build.bat**.
+1. To start EFES on Mac/Linux, open your Terminal and navigate to the EFES folder (using "cd"). Then enter: **sh build.sh**
+
 ### Seminar readings
 
 * Martina Filosa & Alessio Sopracasa (2020). "Encoding Byzantine Seals: SigiDoc." In _Proceedings of the 9th Conference of AIUCD (15-17 January, 2020)._ Available: https://aiucd2020.unicatt.it/aiucd-Sopracasa_Filosa.pdf
