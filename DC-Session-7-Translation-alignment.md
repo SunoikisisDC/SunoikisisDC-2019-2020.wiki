@@ -20,19 +20,19 @@ Slides: tba
 
 ### Seminar readings
 
-* Crane et al. (2019). "Confronting Complexity of Babel in a Global and Digital Age". DH2019 Book of Abstracts, https://dev.clariah.nl/files/dh2019/boa/0611.html
+* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." _Harvard Data Science Review_ 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
+* Tamara Pataridze & Bastien Kindt (2018). "Text Alignment in Ancient Greek and Georgian: A Case-Study on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digital Humanities_. Available: https://jdmdh.episciences.org/4182/pdf
 
 ### Further reading
 
 * Bamman, D., Babeu, A. & Crane, G. (2010). "Transferring Structural Markup Across Translations Using Multilingual Alignment and Projection." Available: http://www.perseus.tufts.edu/publications/jcdl27-bamman.pdf
 * Bizzoni, Y., Boschetti, F. et al. (2014). "The making of Ancient GreekWordNet." Available: http://www.lrec-conf.org/proceedings/lrec2014/pdf/1071_Paper.pdf 
 * Lucia Cocci (2009), "CAT Tools for Beginners." _Translation Journal._ Available: http://translationjournal.net/journal/50caten.htm
-* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." _Harvard Data Science Review_ 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
+* Crane et al. (2019). "Confronting Complexity of Babel in a Global and Digital Age". DH2019 Book of Abstracts, https://dev.clariah.nl/files/dh2019/boa/0611.html
 * Graça, João, Joana Paulo Pardal, Luísa Coheur and Diamantino Caseiro (2008). “Building a Golden Collection of Parallel Multi-Language Word Alignment.” _LREC - International Conference on Language Resources and Evaluation_. Available: https://www.aclweb.org/anthology/L08-1185/.
 * Philipp Koehn (2009). _Statistical Machine Translation_, Chapter 4: "Word-Based Models." Cambridge University Press
 * Rada Mihalcea & Ted Pedersen (2003). "An Evaluation Exercise for Word Alignment." _Proceedings of the HLT-NAACL 2003 Workshop on Building and Using Parallel Texts,_ 1–10. Available: http://www.aclweb.org/anthology/W03-0301
 * Despoina Panou (2013). Equivalence in Translation Theories: A Critical Evaluation, Theory and Practice. Language Studies, Vol. 3, No. 1, pp. 1-6, January 2013 (http://www.academypublication.com/issues/past/tpls/vol03/01/01.pdf)
-* Tamara Pataridze & Bastien Kindt (2018). "Text Alignment in Ancient Greek and Georgian: A Case-Study on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digital Humanities_. Available: https://jdmdh.episciences.org/4182/pdf
 * Raquel de Pedro (1999). "The Translatability of Texts: A Historical Overview." _Meta_ XLIV, 4, 1999 (http://www3.uji.es/~aferna/EA0921/4a-Translatability.pdf)
 * Véronis, Jean, ed. 2000. Parallel Text Processing: Alignment and Use of Translation Corpora. Text, Speech and Language Technology. Springer Netherlands. https://www.springer.com/la/book/9780792365464.
 
