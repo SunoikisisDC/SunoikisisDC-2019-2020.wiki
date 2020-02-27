@@ -7,7 +7,7 @@ Convenors: Chiara Palladino (Furman University), Tariq Yousef (Leipzig)
 
 YouTube link: https://youtu.be/bEkxR0QUU2E
 
-Slides: tba
+Slides: tbadd
 
 ### Session outline
 
