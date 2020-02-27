@@ -42,5 +42,6 @@ Slides: tbadd
 * Go on Ugarit and create a bilingual alignment of a parallel corpus of your choice (or feel free to use our suggestion: Bible parallel corpus in different languages: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/Translation%20Alignment/data/txt). Choose two languages that you are familiar with and focus on the differences across translation: what words align perfectly? What words align imperfectly, or not at all? What words are missing across the two texts? What is the overall percentage of matches?
 * After you have completed the bilingual alignment, choose a parallel text in a third language that you do not know and perform a trilingual alignment. See how much of the third language you can align, by using the two other languages as an aid for better understanding.
 
+
 #### Option 2 (high stakes)
-* tba
+* Look at Tariq's [Jupyter notebook](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/Translation%20Alignment/Translation%20Alignment.ipynb) on doing translation alignment with NLTK/Python. Edit the notebook to compare two texts of your choice, and examine the results. Report back to your class any interesting features.
