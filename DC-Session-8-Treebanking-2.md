@@ -15,7 +15,6 @@ This session will give an introduction to the use of treebanked/morphosyntactica
 
 ### Seminar readings
 
-* Mambrini, Francesco, and Marco Passarotti. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek", *Journal of Greek Linguistics* 16, 1: 87-116, doi: [https://doi.org/10.1163/15699846-01601003](https://doi.org/10.1163/15699846-01601003)
 * Passarotti, Marco (2019). "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
 
 ### Further reading
