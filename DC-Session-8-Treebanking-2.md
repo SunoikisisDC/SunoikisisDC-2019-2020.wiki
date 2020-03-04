@@ -32,7 +32,7 @@ This session will give an introduction to the use of treebanked/morphosyntactica
    * formulate the problem as clearly as possible
    * define the features of the TB tokens that you want to consider (number, gender, syntactic relation...)
    * find out how to build a query that selects these features using the syntax of the query language implemented by Iliados
-2. Here are some sentences from Epictetus' Discourses, 4.6, automatically analyzed through the pipeline presented in the session: [Arethusa view](https://sosol.perseids.org/sosol/publications/53981/treebank_cite_identifiers/64836/edit). A translation can be found here: [Perseus](http://perseus.uchicago.edu/perseus-cgi/citequery3.pl?dbname=GreekTexts&query=Epict.%20Disc.%204&getid=1) (starting from "Whenever he prays, he prays").
+2. Here are some sentences from Epictetus' _Discourses_, 4.6, automatically analyzed through the pipeline presented in the session: [Arethusa view](https://sosol.perseids.org/sosol/publications/53981/treebank_cite_identifiers/64836/edit). A translation can be found here: [Perseus](http://perseus.uchicago.edu/perseus-cgi/citequery3.pl?dbname=GreekTexts&query=Epict.%20Disc.%204&getid=1) (starting from "Whenever he prays, he prays").
    * Please have a look at the sentences (some of which have already been corrected in the video).
    * Could you propose any corrections?
    * Are there any persistent errors?
