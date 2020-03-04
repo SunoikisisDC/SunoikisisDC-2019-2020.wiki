@@ -7,7 +7,7 @@ Convenors: Chiara Palladino (Furman University), Tariq Yousef (Leipzig)
 
 YouTube link: https://youtu.be/bEkxR0QUU2E
 
-Slides: tba
+Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-7-slides.pdf
 
 ### Session outline
 
