@@ -7,7 +7,7 @@ Convenors: Francesco Mambrini (UCSC Milan), Toon Van Hal (KU Leuven)
 
 YouTube link: https://youtu.be/FiYnT-nnHd8
 
-Slides: tba
+Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-8-slides.pdf
 
 ### Session outline
 
