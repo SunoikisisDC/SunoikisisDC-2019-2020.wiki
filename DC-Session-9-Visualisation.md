@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Spring 2020
-## Session 8. Text and data visualisation
+## Session 9. Text and data visualisation
 
 Thursday March 12, 16:00 UK = 17:00 CET
 
