@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Spring 2020
-## Session 8. Treebanking 2: querying treebanks
+## Session 9. Treebanking 2: querying treebanks
 
 Recorded Monday, February 24, 16:00 UK = 17:00 CET (nominally Thursday March 5)
 
