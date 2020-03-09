@@ -50,9 +50,9 @@ Slides: tba
 ### Exercise
 
 * Select an Ancient Greek or Latin text to analyse and import it into [Voyant Tools](https://voyant-tools.org/)
-* Explore several visualisations, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides such lists for both languages and you can also customise the lists)
-* Visualise and reflect: What do you observe? Which types of visualisation were most useful to get insights into this corpus? Which visualisation seemed most obscure or least useful?
-* Try to do the same analysis again on a lemmatized text (if you have used the text suggested below, we also provide a lemmatised version): What is the impact of such linguistic annotation on the visualisations produced by Voyant?
+* Explore several visualisations, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides customisable lists for both languages)
+* Visualise and reflect: What do you observe? Which types of visualisation were most useful to get insights into this corpus, and why? Which visualisation seemed most obscure or least useful?
+* Do the same analysis again on a lemmatised text (if you have used one of the texts suggested below, we also provide lemmatised versions): What is the impact of such linguistic annotation on the visualisations produced by Voyant?
 
 Suggested texts (if you have no preferences):
 
@@ -60,14 +60,11 @@ Suggested texts (if you have no preferences):
     * [Monro-Allen 1920 edition in Perseus](https://github.com/PerseusDL/canonical-greekLit/raw/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml) (XML)
     * [Lemmatised version of this edition]( !!! ) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Greek/texts/tlg0012.tlg001.perseus-grc1.tb.xml) (XML)
 * *Odyssey*
-    * [Murray 1919 edition in Perseus](odyssey_perseus.txt) (TXT) and [same edition in one compressed file with separate files for the books](odyssey_perseus_books_01-24.zip) (ZIP, can be loaded into Voyant to get one “document” per book)
-    * [Lemmatised version of Murray edition in Perseus](odyssey_perseus_lemmatised.txt) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Greek/texts/tlg0012.tlg002.perseus-grc1.tb.xml) (XML) – and [lemmatised files for the same edition](odyssey_perseus_lemmatised_books_01-24.zip) (ZIP)
+    * [Murray 1919 edition in Perseus](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus.txt) (TXT) and [same edition in one compressed file with separate files for the books](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus_books_01-24.zip) (ZIP, can be loaded into Voyant to get one “document” per book)
+    * [Lemmatised version of Murray edition in Perseus](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus_lemmatised.txt) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Greek/texts/tlg0012.tlg002.perseus-grc1.tb.xml) (XML) – and [lemmatised files for the same edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus_lemmatised_books_01-24.zip) (ZIP)
 
 * Sallust
-    * [Ahlberg 1919 edition](phi0631.phi001.perseus-lat1.txt) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Latin/texts/phi0631.phi001.perseus-lat1.tb.xml) (XML)
-    * [Lemmatised version of Ahlberg edition](phi0631.phi001.perseus-lat1_lemmatised.txt) (TXT) – extracted from the same source
+    * [Ahlberg 1919 edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/phi0631.phi001.perseus-lat1.txt) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Latin/texts/phi0631.phi001.perseus-lat1.tb.xml) (XML)
+    * [Lemmatised version of Ahlberg edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/phi0631.phi001.perseus-lat1_lemmatised.txt) (TXT) – extracted from the same source
 
-For more texts:
-
-* [Perseus Greek texts](https://github.com/PerseusDL/canonical-greekLit) (TEI/XML)
-* [Perseus Latin texts](https://github.com/PerseusDL/canonical-latinLit) (TEI/XML)
+For more texts, see [Perseus Greek texts](https://github.com/PerseusDL/canonical-greekLit) (XML) and [Perseus Latin texts](https://github.com/PerseusDL/canonical-latinLit) (XML).
