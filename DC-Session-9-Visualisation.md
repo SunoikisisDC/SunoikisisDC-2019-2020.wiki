@@ -20,7 +20,7 @@ Slides: tba
 * Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, Digital Humanities Quarterly 12.1, 2018, http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
 * Rockwell Geoffrey et Sinclair Stéfan, “The Swallow Flies Swiftly Through: An Analysis of Humanist”, in Hermeneutica. Computer-Assisted Interpretation in the Humanities, Cambridge, Massachusetts, MIT Press, 2016, http://hermeneuti.ca/swallow-flies.
 
-## Other resources
+### Other resources
 
 * Data visualisation galleries
     * Holtz, Yan and Healy, Conor, From Data to Viz, https://www.data-to-viz.com, 2018.
