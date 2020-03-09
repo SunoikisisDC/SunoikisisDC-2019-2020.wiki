@@ -64,7 +64,8 @@ Suggested texts (if you have no preferences):
     * [Lemmatised version of Murray edition in Perseus](odyssey_perseus_lemmatised.txt) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Greek/texts/tlg0012.tlg002.perseus-grc1.tb.xml) (XML) – and [lemmatised files for the same edition](odyssey_perseus_lemmatised_books_01-24.zip) (ZIP)
 
 * Sallust
-    * tba
+    * [Ahlberg 1919 edition](phi0631.phi001.perseus-lat1.txt) (TXT) – extracted from the [full morphosyntactic analysis in Perseus treebank data](https://raw.githubusercontent.com/PerseusDL/treebank_data/master/v2.1/Latin/texts/phi0631.phi001.perseus-lat1.tb.xml) (XML)
+    * [Lemmatised version of Ahlberg edition](phi0631.phi001.perseus-lat1_lemmatised.txt) (TXT) – extracted from the same source
 
 For more texts:
 
