@@ -7,7 +7,7 @@ Convenors: Aurélien Berra (Université Paris Nanterre), Matteo Romanello (Écol
 
 YouTube link: https://youtu.be/KGtFcNQndog
 
-Slides: tba
+Slides: [Spring-2020-session-9-slides.pdf](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-9-slides.pdf)
 
 ### Session outline
 
