@@ -44,3 +44,4 @@ Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-D
 
 #### Option 2 (high stakes)
 * Look at Tariq's [Jupyter notebook](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/Translation%20Alignment/Translation%20Alignment.ipynb) on doing translation alignment with NLTK/Python. Edit the notebook to compare two texts of your choice, and examine the results. Report back to your class any interesting features.
+* **Update**: Tariq has very kindly added a [new Jupyter notebook](https://github.com/TariqYousef/TranslationAlignment) that should allow you to (a) visualize the automated IBM alignments from the above exercise directly in the browser; and (b) use Ugarit visualization with already aligned sentences from the NLTK Comtrans corpus. Documentation will be added shortly. Please feel free to get in touch if you have any questions about this process.
