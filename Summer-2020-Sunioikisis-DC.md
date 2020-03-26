@@ -37,4 +37,4 @@ Individual session pages list bibliographies on each topic. For general, introdu
 ***
 ## Other resources
 
-[Teaching Digital Classics in the ICS and Internationally[(https://ics.blogs.sas.ac.uk/2019/08/02/teaching-digital-classics-in-the-ics-and-internationally/)
+[Teaching Digital Classics in the ICS and Internationally](https://ics.blogs.sas.ac.uk/2019/08/02/teaching-digital-classics-in-the-ics-and-internationally/)
