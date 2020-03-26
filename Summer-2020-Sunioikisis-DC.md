@@ -33,3 +33,8 @@ Individual session pages list bibliographies on each topic. For general, introdu
 * _Digital Classics and Ancient History_, edited by Rada Varga. _Studia Universitatis Babeș-Bolyai Digitalia_ 63.2 (2018). Available: http://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/issue/view/5
 * _Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri._ Ed. Nicola Reggiani. De Gruyter Open Access. Available: https://www.degruyter.com/viewbooktoc/product/486983
 * _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. Available: https://www.degruyter.com/view/product/502894
+
+***
+## Other resources
+
+[Teaching Digital Classics in the ICS and Internationally[(https://ics.blogs.sas.ac.uk/2019/08/02/teaching-digital-classics-in-the-ics-and-internationally/)
