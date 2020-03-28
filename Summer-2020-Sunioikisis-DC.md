@@ -4,9 +4,9 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 17:00–18:15 CEST time** *
 
-1. Thurs April 9
-2. Thurs April 16
-3. Thurs April 23
+1. Thurs April 9: E-dictionaries (tba)
+2. Thurs April 16: Text-bearing objects 1 (tba)
+3. Thurs April 23: Text-bearing objects 2 (tba)
 4. Thurs April 30
 5. Thurs May 7
 6. Thurs May 14
