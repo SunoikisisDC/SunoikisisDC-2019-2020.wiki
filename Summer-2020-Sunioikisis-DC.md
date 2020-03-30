@@ -14,7 +14,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 8. Thurs May 28
 9. Thurs June 4: Named Entities Recognition and Annotation for Ancient Greek (Monica Berti)
 10. Thurs June 11: Cylleneus and Latin WordNet 2.0 (William Michael Short)
-11. Thurs June 18: Textual Analysis (Eleni Bozia)
+11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
 12. Thurs June 25: Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)
 13. Thurs July 2
 14. Thurs July 9
