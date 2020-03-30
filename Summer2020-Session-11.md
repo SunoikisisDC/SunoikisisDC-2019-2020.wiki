@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2020
-## Session 11. Text Analysis
+## Session 11. Textual Analysis
 
 Thursday June 18, 16:00 UK = 17:00 CEST
 
