@@ -9,7 +9,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 3. Thurs April 23: [Text-bearing objects 2 (tba)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-3)
 4. Thurs April 30
 5. Thurs May 7
-6. Thurs May 14: Persian Speakers Learning Ancient Greek with Peruses (Farnoosh Shamsian)
+6. Thurs May 14: Persian Speakers Learning Ancient Greek with Perses (Farnoosh Shamsian)
 7. Thurs May 21: NO SESSION (Ascension Thursday)
 8. Thurs May 28
 9. Thurs June 4: [Named Entities Recognition and Annotation for Ancient Greek (Monica Berti)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-9)
