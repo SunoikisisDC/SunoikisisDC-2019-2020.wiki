@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Classics, Summer 2020
-## Session 9. Named Entities Recognition and Annotation for Ancient Greek
+## Session 8. Named Entities Recognition and Annotation for Ancient Greek
 
-Thursday June 4, 17:00-18:15 CEST
+Thursday May 28, 17:00-18:15 CEST
 
 Convenors: Monica Berti (University of Leipzig)
 
