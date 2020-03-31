@@ -8,7 +8,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 2. Thurs April 16: [Text-bearing objects 1 (tba)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer-2020-Session-2)
 3. Thurs April 23: [Text-bearing objects 2 (tba)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-3)
 4. Thurs April 30
-5. Thurs May 7
+5. Thurs May 7: Open Access for Digital Classics (Monica Berti and Rada Varga) 
 6. Thurs May 14: [Persian Speakers Learning Ancient Greek with Perses (Farnoosh Shamsian)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-6)
 7. Thurs May 21: NO SESSION (Ascension Thursday)
 8. Thurs May 28
@@ -16,7 +16,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 10. Thurs June 11: [Cylleneus and Latin WordNet 2.0 (William Michael Short)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-10)
 11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
 12. Thurs June 25: [Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-12)
-13. Thurs July 2
+13. Thurs July 2: Greek and Latin prosopography in inscriptions (Rada Varga)
 14. Thurs July 9
 
 ***
