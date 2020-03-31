@@ -11,7 +11,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 5. Thurs May 7: [Open Access for Digital Classics (Monica Berti and Rada Varga)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-5) 
 6. Thurs May 14: [Persian Speakers Learning Ancient Greek with Perses (Farnoosh Shamsian)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-6)
 7. Thurs May 21: NO SESSION (Ascension Thursday)
-8. Thurs May 28: [Named Entities Recognition and Annotation for Ancient Greek (Monica Berti)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-9)
+8. Thurs May 28: [Named Entities Recognition and Annotation for Ancient Greek (Monica Berti)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-8)
 9. Thurs June 4: 
 10. Thurs June 11: [Cylleneus and Latin WordNet 2.0 (William Michael Short)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-10)
 11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
