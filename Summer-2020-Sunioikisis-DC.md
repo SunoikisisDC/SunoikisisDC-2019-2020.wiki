@@ -16,7 +16,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 10. Thurs June 11: [Cylleneus and Latin WordNet 2.0 (William Michael Short)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-10)
 11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
 12. Thurs June 25: [Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-12)
-13. Thurs July 2: Greek and Latin prosopography in inscriptions (Rada Varga)
+13. Thurs July 2: [Greek and Latin Prosopography in Inscriptions: Romans One by One (Rada Varga)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-13)
 14. Thurs July 9
 
 ***
