@@ -12,7 +12,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 6. Thurs May 14: [Persian Speakers Learning Ancient Greek with Perses (Farnoosh Shamsian)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-6)
 7. Thurs May 21: NO SESSION (Ascension Thursday)
 8. Thurs May 28: [Named Entities Recognition and Annotation for Ancient Greek (Monica Berti)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-8)
-9. Thurs June 4: 
+9. Thurs June 4: Making CTS and its application with Greek, Portuguese, and English alignments on Ducat (Daughter of Ugarit Citation Alignment Tool) (Anise d'Orange Ferreira and Christopher W. Blackwell)
 10. Thurs June 11: [Cylleneus and Latin WordNet 2.0 (William Michael Short)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-10)
 11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
 12. Thurs June 25: [Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-12)
