@@ -5,7 +5,7 @@ Thursday July 9, 17:00-18:15 CEST
 
 Convenors: tba
 
-YouTube link: https://youtu.be/QFmLc1RcFPI
+YouTube link: https://youtu.be/qvUY6cMdJIQ
 
 Slides:
 
