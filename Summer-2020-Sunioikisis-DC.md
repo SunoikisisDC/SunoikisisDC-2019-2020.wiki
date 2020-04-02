@@ -4,7 +4,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 17:00–18:15 CEST time**
 
-1. Thurs April 9: [E-dictionaries (tba)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-1)
+1. Thurs April 9: [Introduction to SunikisisDC (Monica Berti)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-1)
 2. Thurs April 16: [Text-bearing objects 1 (tba)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer-2020-Session-2)
 3. Thurs April 23: [Text-bearing objects 2 (tba)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-3)
 4. Thurs April 30: [tba](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-4)*
