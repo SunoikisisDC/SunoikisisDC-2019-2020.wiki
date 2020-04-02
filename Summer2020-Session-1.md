@@ -5,7 +5,7 @@ Thursday April 9, 17:00-18:15 CEST
 
 Convenors: tba
 
-YouTube link:
+YouTube link: https://youtu.be/TzKFMhTR8o0
 
 Slides:
 
