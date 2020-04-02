@@ -5,7 +5,7 @@ Thursday May 28, 17:00-18:15 CEST
 
 Convenors: Monica Berti (University of Leipzig)
 
-YouTube link:
+YouTube link: https://youtu.be/OSvLNueGXho
 
 Slides:
 
