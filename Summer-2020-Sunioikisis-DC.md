@@ -17,7 +17,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
 12. Thurs June 25: [Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-12)
 13. Thurs July 2: [Greek and Latin Prosopography in Inscriptions: Romans One by One (Rada Varga)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-13)
-14. Thurs July 9
+14. Thurs July 9: [tba](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-14)
 
 ***
 
