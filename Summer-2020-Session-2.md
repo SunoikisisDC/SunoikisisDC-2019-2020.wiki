@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2020
-## Session 2. Text-bearing Objects 1
+## Session 2. tba
 
 Thursday April 16, 17:00-18:15 CEST
 
