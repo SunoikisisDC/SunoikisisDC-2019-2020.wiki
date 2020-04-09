@@ -5,7 +5,7 @@ Thursday April 16, 17:00-18:15 CEST
 
 Convenors: Dimitar Illiev (University of Sofia)
 
-YouTube link: https://youtu.be/VEWOxCn0I9A
+YouTube link: https://youtu.be/h7C7ywZ1unk
 
 Slides:
 
