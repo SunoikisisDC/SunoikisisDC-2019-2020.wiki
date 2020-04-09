@@ -5,7 +5,7 @@ Thursday April 9, 17:00-18:15 CEST
 
 Convenors: Monica Berti (University of Leipzig) and Dimitar Illiev (University of Sofia)
 
-YouTube link: https://www.youtube.com/watch?v=FQ3Xz9hPwQc
+YouTube link: https://youtu.be/FQ3Xz9hPwQc
 
 ### Session outline
 
