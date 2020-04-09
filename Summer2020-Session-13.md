@@ -5,7 +5,7 @@ Thursday July 2, 17:00-18:15 CEST
 
 Convenors: Rada Varga (Babes-Bolyai University)
 
-YouTube link: https://youtu.be/QFmLc1RcFPI
+YouTube link: https://youtu.be/aCpAlfSYEFU
 
 Slides:
 
