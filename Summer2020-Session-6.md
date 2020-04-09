@@ -5,7 +5,7 @@ Thursday May 14, 17:00-18:15 CEST
 
 Convenors: Farnoosh Shamsian (University of Leipzig)
 
-YouTube link: https://youtu.be/Q0ZXEvTLYcE
+YouTube link: https://youtu.be/a5ORoVwVZPc
 
 Slides:
 
