@@ -3,7 +3,7 @@
 
 Thursday April 9, 17:00-18:15 CEST
 
-Convenors: Monica Berti
+Convenors: Monica Berti and Dimitar Illiev
 
 YouTube link: https://youtu.be/DXqSIvWGbF8
 
