@@ -5,9 +5,7 @@ Thursday April 9, 17:00-18:15 CEST
 
 Convenors: Monica Berti
 
-YouTube link: https://youtu.be/TzKFMhTR8o0
-
-Slides:
+YouTube link: https://www.youtube.com/watch?v=DXqSIvWGbF8
 
 ### Session outline
 
