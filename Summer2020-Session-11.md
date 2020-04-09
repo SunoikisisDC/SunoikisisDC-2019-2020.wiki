@@ -5,7 +5,7 @@ Thursday June 18, 17:00-18:15 CEST
 
 Convenors: Eleni Bozia (University of Florida)
 
-YouTube link: https://youtu.be/naxgiPkJbVk
+YouTube link: https://youtu.be/Lc6MTCeeKjk
 
 Slides:
 
