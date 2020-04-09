@@ -5,7 +5,7 @@ Thursday May 7, 17:00-18:15 CEST
 
 Convenors: Monica Berti (University of Leipzig) and Rada Varga (Babes-Bolyai University)
 
-YouTube link: https://youtu.be/TT-giwN-VZk
+YouTube link: https://youtu.be/zHIiT_HqQoo
 
 Slides:
 
