@@ -14,7 +14,7 @@ The session presents, through the experience at the Department of Classics in So
  
 ### Reference materials
 Reference to materials in the presentation slides:
-* Bracey, J., 'Why Students of Color Don’t Take Latin?' _eidolon.pub_, 12/10/2017
+* Bracey, J., 'Why Students of Color Don’t Take Latin?', _eidolon.pub_ , 12/10/2017
 [Link](https://eidolon.pub/why-students-of-color-dont-take-latin-4ddee3144934)
 
 
@@ -23,12 +23,12 @@ Reference to materials in the presentation slides:
 [Link](http://library.oapen.org/handle/20.500.12657/30115)
 * Digital Methods and Classical Studies, _DHQ_ 10.2 (2016)
 [Link](http://www.digitalhumanities.org/dhq/vol/10/2/index.html)
-* Pandey, N. 'Classics after Coronavirus. Prophesying the Future of Our Field',_eidolon.pub_, 13/04/2020
+* Pandey, N. 'Classics after Coronavirus. Prophesying the Future of Our Field', _eidolon.pub_ , 13/04/2020
 [Link](https://eidolon.pub/classics-after-coronavirus-8fca5a6ace00)
   
 ### Further reading 
 * Hauschildt, K., C. Gwosć, N. Netz, S. Mishra, _Social and Economic Conditions
-of Student Life in Europe. Synopsis of Indicators|EUROSTUDENT V 2012–2015_ (WBV: 2015)
+of Student Life in Europe. Synopsis of Indicators_ (WBV: 2015)
 * _EpiDoc Workshops at the Digital Classicist wiki_
 [Link](https://wiki.digitalclassicist.org/EpiDoc_Workshops) 
 
