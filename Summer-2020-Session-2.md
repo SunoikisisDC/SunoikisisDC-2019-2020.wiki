@@ -33,3 +33,7 @@ of Student Life in Europe. Synopsis of Indicators_ (WBV: 2015)
 [Link](https://wiki.digitalclassicist.org/EpiDoc_Workshops) 
 
 ### Exercise
+From a text you're currently reading in Greek or Latin, choose a topic for research. It could be a historical or literary figure (e.g. Seneca, Nero), a period (early principate), a place (Ostia), or an object (papyrus scroll).
+Search for relevant information on the topic:
+* shared presentations (via [Slideshare](https://www.slideshare.net/))
+* in educational videos or academic events (via [Google Video Search](https://www.google.com/videohp))
