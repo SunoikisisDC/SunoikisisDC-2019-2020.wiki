@@ -34,6 +34,14 @@ of Student Life in Europe. Synopsis of Indicators_ (WBV: 2015)
 
 ### Exercise
 From a text you're currently reading in Greek or Latin, choose a topic for research. It could be a historical or literary figure (e.g. Seneca, Nero), a period (early principate), a place (Ostia), or an object (papyrus scroll).
-Search for relevant information on the topic:
+Search for relevant information on the topic in:
 * shared presentations (via [Slideshare](https://www.slideshare.net/))
-* in educational videos or academic events (via [Google Video Search](https://www.google.com/videohp))
+* images and other visual materials (via [Wikimedia Commons ](https://commons.wikimedia.org/wiki/Main_Page), [Pinterest](https://www.pinterest.com/) or [Flickr](https://www.flickr.com/))
+* educational videos or videos from academic events (via [Google Video Search](https://www.google.com/videohp))
+Try to search for information in English as well as in your native language.
+
+What are the types of materials found: strictly scholarly, educational, popular?
+What would be the criteria by which you can estimate the suitability and the reliability of what you found?
+What is the accessibility of the materials you found, which ones can you use and reuse and under what conditions (copyrighted, public domain, [Creative Commons](https://creativecommons.org/) licenses, etc.)?
+Can you create a coherent story - a presentation, a small encyclopedic article, a research case study - out of what you found and what would be its basic structure?
+How do you estimate the availability of sources and materials in your native language on the topic compared with other languages? Consider doing something about it (e.g. writing a Wikipedia article or sharing photos or presentations)!  
