@@ -46,6 +46,6 @@ What would be the criteria by which you can estimate the suitability and the rel
 
 What is the accessibility of the materials you found, which ones can you use and reuse and under what conditions (copyrighted, public domain, [Creative Commons](https://creativecommons.org/) licenses, etc.)?
 
-Can you create a coherent story - a presentation, a small encyclopedic article, a research case study - out of what you found and what would be its basic structure?
+Can you create a coherent story - a presentation, a small encyclopedia article, a research case study - out of what you found and what would be its basic structure?
 
-How do you estimate the availability of sources and materials in your native language on the topic compared with other languages? Consider doing something about it (e.g. writing a Wikipedia article or sharing photos or presentations)!  
+How do you estimate the availability of sources and materials on the topic in your native language? Consider doing something about it (e.g. writing a Wikipedia article or sharing photos or presentations)!  
