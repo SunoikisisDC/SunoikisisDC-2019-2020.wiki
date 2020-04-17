@@ -3,7 +3,7 @@
 
 Thursday April 30, 17:00-18:15 CEST
 
-Convenors: tba
+Convenors: Lily Grozdanova (University of Sofia)
 
 YouTube link: https://youtu.be/FQ3Xz9hPwQc
 
