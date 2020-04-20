@@ -7,7 +7,7 @@ Convenors: Dimitar Illiev (University of Sofia)
 
 YouTube link: https://youtu.be/ato9SkxlvAc
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer/Summer-2020-session-1-slides.pdf)
 
 ### Session outline
 The session presents, through the experience at the Department of Classics in Sofia, the role of teaching Digital Classics (or digitally-aided Classics) in answering the social and economical challenges before higher education in Humanities today. Special attention is dedicated to teaching digital methods in the context of the current health crisis.    
