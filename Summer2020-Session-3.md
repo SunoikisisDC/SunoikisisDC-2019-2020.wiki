@@ -3,7 +3,7 @@
 
 Thursday April 23, 17:00-18:15 CEST
 
-Convenors: Monica Berti (University of Leipzig) and Dimitar Illiev (University of Sofia)
+Convenors: Monica Berti (University of Leipzig), Gabriel Bodard (ICS London), and Dimitar Illiev (University of Sofia)
 
 YouTube link: https://youtu.be/mNoUHRJkI_U
 
