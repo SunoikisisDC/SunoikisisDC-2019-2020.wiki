@@ -13,7 +13,7 @@ Slides:
 
 * The Digital Marmor Parium (http://www.digitalmarmorparium.org)
 * We will discuss one of the epigrams of Julia Balbilla, incised in the second century on the already-ancient statue of Amenhotep III, and see how digital encoding of this unusual relationship between text and monument, can help to capture both archaeological and advanced linguistic features.
-* The Vindolanda tablets
+* The Vindolanda tablets (http://vindolanda.csad.ox.ac.uk/)
 
 ### Reference materials
 
