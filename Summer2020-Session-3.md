@@ -11,6 +11,10 @@ Slides:
 
 ### Session outline
 
+* The Marmor Parium
+* The poem of Julia Balbilla
+* The Vindolanda tablets
+
 ### Reference materials
 
 ### Seminar readings
