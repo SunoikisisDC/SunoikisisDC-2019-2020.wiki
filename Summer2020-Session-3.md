@@ -17,7 +17,13 @@ This session aims at presenting three different text-bearing objects and discuss
 2. We will discuss one of the epigrams of **Julia Balbilla**, incised in the second century on the already-ancient statue of Amenhotep III, and see how digital encoding of this unusual relationship between text and monument, can help to capture both archaeological and advanced linguistic features. (https://github.com/gabrielbodard/Balbilla)
 3. The **Vindolanda tablets** (http://vindolanda.csad.ox.ac.uk/).
 
-### Reference materials
+### Tools materials mentioned in this seminar
+
+* [SNAP:DRGN project](http://snapdrgn.net/) (linked prosopography)
+* [EpiDoc](http://www.stoa.org/epidoc/gl/latest/) (epigraphy in XML)
+* [Treebanking](https://wiki.digitalclassicist.org/Treebanking) (morphosyntactic annotation)
+* [Digital Grammar of Greek Documentary Papyri](https://papygreek.hum.helsinki.fi/) (treebanking corrected texts)
+* [Ugarit](http://ugarit.ialigner.com/) (translation alignment tool)
 
 ### Seminar readings
 
