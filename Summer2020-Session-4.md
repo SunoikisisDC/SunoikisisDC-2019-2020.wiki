@@ -34,8 +34,9 @@ Numismatics is a very traditional field of research that received entirely new p
 
 ### Exercise
 
-1. Download the coin from https://www.corpus-nummorum.eu/coins?id=3108. Study the reverse design and fill in the gaps in the following description:
-Laureate nymph of the Strymon region reclining left, stripped to the waist, the outstretched right on a mountain ridge with a cave entrance, resting left arm on upturned ........., from which flows water, embracing vine with grapes and leafs leaning over her head. On the mountain small naked genius climbing up right picking ............... from the vine, next to him, ΒΟΤΡV; in front of the cave entrance a second naked genius to left with .......................on the back, above him, ΑΡΓΥΡΟϹ; under the water spring leaning to left third naked Genius ........................ from the water, above ΧΡΥϹΟϹ. In exergue, in a cornfield forth naked genius advancing and ......................., next to him ϹΤΡΑΧΥ. Ground line. Border of dots.
+1. Download the coin from https://www.corpus-nummorum.eu/coins?id=3108. Study the reverse design and fill in the gaps in the following description:  
+
+Laureate nymph of the Strymon region reclining left, stripped to the waist, the outstretched right on a mountain ridge with a cave entrance, resting left arm on upturned ........., from which flows water, embracing vine with grapes and leafs leaning over her head. On the mountain small naked genius climbing up right picking ............... from the vine, next to him, ΒΟΤΡV; in front of the cave entrance a second naked genius to left with .......................on the back, above him, ΑΡΓΥΡΟϹ; under the water spring leaning to left third naked Genius ........................ from the water, above ΧΡΥϹΟϹ. In exergue, in a cornfield forth naked genius advancing and ......................., next to him ϹΤΡΑΧΥ. Ground line. Border of dots.  
 
 Suggestions: water-urn; grapes; bag full of ore; collecting corn ears; scooping with hands rocks; scooping with hands gold; collecting flowers
 
