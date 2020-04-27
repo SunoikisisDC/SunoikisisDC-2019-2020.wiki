@@ -41,6 +41,6 @@ Laureate nymph of the Strymon region reclining left, stripped to the waist, the 
 
 Suggestions: water-urn; grapes; bag full of ore; collecting corn ears; scooping with hands rocks; scooping with hands gold; collecting flowers
 
-2. Date the coin:    How did you do it?
+2. Date the coin: ![Image description](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/Summer-2020-session-4-exercise2.png) How did you do it?
 
 3. Find the geographic coordinates of Byzantion starting the search in https://www.corpus-nummorum.eu/.
