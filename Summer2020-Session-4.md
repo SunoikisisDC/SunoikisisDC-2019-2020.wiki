@@ -17,6 +17,8 @@ Numismatics is a very traditional field of research that received entirely new p
 
 https://www.corpus-nummorum.eu/resources/links
 
+http://numid-verbund.de/index.php?lang=de
+
 ### Seminar readings
 
 * Glenn 2018: Glenn, S. et al. (eds.): _Alexander the Great. A Linked Open World_, 2018.
