@@ -13,10 +13,13 @@ Slides:
 
 Numismatics is a very traditional field of research that received entirely new perspective and development potential due to the implementation of the digital technologies. As the numismatic material is highly suitable for computer-based analyses the digital numismatics presents the researchers with new concept of studying, gathering and perceiving the materials. The current talk will focus on the influence and possibilities that the digital numismatic products and platforms present to the students being educated in the field of numismatics. The CN (https://www.corpus-nummorum.eu/) will be presented as functional education and research online space.
 
+The session will also cover an introduction to _Nosmima_ and the work in the _Corpus Nummorum_ with focus on NLP for data quality and iconographic search.
+
 ### Reference materials (online resources)
 
 * https://www.corpus-nummorum.eu/resources/links
 * http://numid-verbund.de/index.php?lang=de
+* http://nomisma.org/
 
 ### Seminar readings
 
