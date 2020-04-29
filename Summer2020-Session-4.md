@@ -19,7 +19,7 @@ The session will also cover an introduction to _Nosmima_ and the work in the _Co
 
 * https://www.corpus-nummorum.eu/resources/links
 * http://numid-verbund.de/index.php?lang=de
-* http://nomisma.org/
+* http://nomisma.org
 
 ### Seminar readings
 
