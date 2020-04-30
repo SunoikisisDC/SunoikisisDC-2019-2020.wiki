@@ -23,6 +23,7 @@ The session will also cover an introduction to _Nosmima_ and the work in the _Co
 * http://digisig.org
 * http://www.sigilla.org
 * https://www.doaks.org/resources/seals
+* http://sigidoc.wikidot.com
 
 ### Seminar readings
 
