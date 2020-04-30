@@ -21,6 +21,7 @@ The session will also cover an introduction to _Nosmima_ and the work in the _Co
 * http://numid-verbund.de/index.php?lang=de
 * http://nomisma.org
 * http://digisig.org
+* http://www.sigilla.org
 
 ### Seminar readings
 
