@@ -5,15 +5,23 @@ Thursday May 7, 17:00-18:15 CEST
 
 Convenors: Monica Berti (University of Leipzig) and Rada Varga (Babes-Bolyai University)
 
-YouTube link:
+YouTube link: https://youtu.be/87iXeml7dB4
 
 Slides:
 
 ### Session outline
 
+The aim of this session is to present the current state of the art about Open Access and Digital Classics. The session will present and discuss open access resources that are now available in fields of Digital Classical Philology and Digital Classical History.
+
 ### Reference materials
 
 ### Seminar readings
+
+* P. Suber. _Open Access_. Cambridge, MA: The MIT Press Essential Knowledge series 2012. Available: https://mitpress.mit.edu/books/open-access ([PDF](https://www.dropbox.com/s/5cxsyzs58a5yx5q/9286.pdf?dl=1))
+
+* M.P. Eve. _Open Access and the Humanities. Contexts, Controversies and the Future_. Cambridge: Cambridge University Press 2014. Available: https://www.cambridge.org/core/books/open-access-and-the-humanities/02BD7DB4A5172A864C432DBFD86E5FB4 
+
+* M. Berti (ed.). _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter 2019. Available: https://www.degruyter.com/view/product/502894 and http://www.oapen.org/record/1006690
 
 ### Further reading
 
