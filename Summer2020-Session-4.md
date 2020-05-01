@@ -7,7 +7,7 @@ Convenors: Lily Grozdanova (University of Sofia), Alessio Sopracasa (Université
 
 YouTube link: https://youtu.be/piIXjOezm_A
 
-Slides: [Nomisma and Corpus Nummorum](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-4-slides3.pdf), [Digital Numismatics](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-4-slides1.pdf), [Digital (Byzantine) Sigillography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-4-slides2.pdf).
+Slides: [Nomisma and Corpus Nummorum](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-4-slides1.pdf), [Digital Numismatics](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-4-slides2.pdf), [Digital (Byzantine) Sigillography](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-4-slides3.pdf).
 
 ### Session outline
 
