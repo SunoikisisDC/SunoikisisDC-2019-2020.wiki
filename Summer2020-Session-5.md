@@ -24,6 +24,8 @@ The aim of this session is to present the current state of the art about Open Ac
 
 * M.P. Eve. _Open Access and the Humanities. Contexts, Controversies and the Future_. Cambridge: Cambridge University Press 2014. Available: https://www.cambridge.org/core/books/open-access-and-the-humanities/02BD7DB4A5172A864C432DBFD86E5FB4 
 
+* R. Varga (ed.) _Digital Classics and Ancient History_. Studia Universitatis Babeș-Bolyai Digitalia 63.2 (2018). Available: http://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/issue/view/5
+
 * M. Berti (ed.). _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter 2019. Available: https://www.degruyter.com/view/product/502894 and http://www.oapen.org/record/1006690
 
 ### Further reading
