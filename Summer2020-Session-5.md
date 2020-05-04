@@ -11,7 +11,7 @@ Slides:
 
 ### Session outline
 
-The aim of this session is to present the current state of the art about Open Access and Digital Classics. The session will present and discuss open access resources that are now available in fields of Digital Classical Philology and Digital Classical History.
+The aim of this session is to present the current state of the art about Open Access and Digital Classics. The session will present and discuss open access resources that are now available in fields of Digital Classical Philology and Digital Classical History, which can be employed in research, as well as in teaching.
 
 ### Reference materials
 
@@ -32,7 +32,7 @@ The aim of this session is to present the current state of the art about Open Ac
 
 * E. Meeks, K. Grossner. _ORBIS: An Interactive Scholarly Work on the Roman World_. Journal of Digital Humanities, Vol. 1, No. 3, Summer 2012.
 
-* . _Modeling Networks and Scholarship with ORBIS_. Journal of Digital Humanities, Vol. 1, No. 3, Summer 2012.
+*  _Modeling Networks and Scholarship with ORBIS_. Journal of Digital Humanities, Vol. 1, No. 3, Summer 2012.
 
 ### Exercise
 
