@@ -11,7 +11,7 @@ Slides:
 
 ### Session outline
 
-The aim of this session is to present the current state of the art about Open Access and Digital Classics. The session will present and discuss open access resources that are now available in fields of Digital Classical Philology and Digital Classical History, which can be employed in research, as well as in teaching.
+The aim of this session is to present the current state of the art about Open Access and Digital Classics. The session will present and discuss open access resources that are now available in fields of Digital Classical Philology and Digital Classical History and which can be and are currently employed in research, as well as in teaching.
 
 ### Reference materials
 
