@@ -17,6 +17,9 @@ The aim of this session is to present the current state of the art about Open Ac
 
 * [The Digital Classicist Wiki](https://wiki.digitalclassicist.org/Main_Page)
 * [Open Greek and Latin](http://www.opengreekandlatin.org/)
+* [Digital Latin Library](https://digitallatin.org/)
+* [Perseus Catalog](https://catalog.perseus.org/)
+* [The Classical Language Toolkit](http://cltk.org/)
 
 ### Seminar readings
 
