@@ -32,7 +32,9 @@ The aim of this session is to present the current state of the art about Open Ac
 
 * E. Meeks, K. Grossner. _ORBIS: An Interactive Scholarly Work on the Roman World_. Journal of Digital Humanities, Vol. 1, No. 3, Summer 2012.
 
-*  _Modeling Networks and Scholarship with ORBIS_. Journal of Digital Humanities, Vol. 1, No. 3, Summer 2012.
+* _Modeling Networks and Scholarship with ORBIS_. Journal of Digital Humanities, Vol. 1, No. 3, Summer 2012.
+
+* Trismegistos Online Publications: https://www.trismegistos.org/top/. 
 
 ### Exercise
 
