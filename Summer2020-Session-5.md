@@ -41,4 +41,4 @@ The aim of this session is to present the current state of the art about Open Ac
 
 ### Exercise
 
-...
+1. Browse the [Perseus Catalog](https://catalog.perseus.org/) and the [Digital Latin Library's Catalog](https://catalog.digitallatin.org/), select an author, and compare records and metadata in both catalogs.
