@@ -42,3 +42,5 @@ The aim of this session is to present the current state of the art of Open Acces
 ### Exercise
 
 1. Browse the [Perseus Catalog](https://catalog.perseus.org/) and the [Digital Latin Library's Catalog](https://catalog.digitallatin.org/), select an author, and compare records and metadata in both catalogs.
+2. Imagine a trading enterprise and reconstruct its endeavors in ORBIS (http://orbis.stanford.edu/). Estimate the costs, the best route, the optimal transportation.
+3. Choose a Roman emperor and browse for entries connected to him in EDH (https://edh-www.adw.uni-heidelberg.de/home?&lang=de), Arachne (https://arachne.dainst.org/) and Portable Antiquities Scheme (https://finds.org.uk/database). Compare what you find in terms of nature of the artefacts, quantity and spacial distribution. 
