@@ -7,7 +7,7 @@ Convenors: Monica Berti (University of Leipzig) and Rada Varga (Babes-Bolyai Uni
 
 YouTube link: https://youtu.be/87iXeml7dB4
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-5-slides.pdf)
 
 ### Session outline
 
