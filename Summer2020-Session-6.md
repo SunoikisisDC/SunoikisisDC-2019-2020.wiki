@@ -25,10 +25,14 @@ Students' midterm alignments in Ugarit:
 * http://www.ugarit.ialigner.com/text.php?id=27417
 * http://www.ugarit.ialigner.com/text.php?id=27242
 * http://www.ugarit.ialigner.com/text.php?id=27249  
-* http://www.ugarit.ialigner.com/text.php?id=27318
+* http://www.ugarit.ialigner.com/text.php?id=27318  
+
+Prof. Gorman’s treebanks for Thucydides
+* https://perseids-publications.github.io/gorman-trees/thuc-1-1-20-bu5/1
 
 ### Seminar readings  
-* tba
+Reading Ancient Greek in the Digital Age: An online, open-access course in Attic Greek
+* https://vgorman1.github.io/Greek-Language-Class/  
 
 ### Further reading
 * Crane et al. (2019). "Confronting Complexity of Babel in a Global and Digital Age". DH2019 Book of Abstracts, https://dev.clariah.nl/files/dh2019/boa/0611.html
