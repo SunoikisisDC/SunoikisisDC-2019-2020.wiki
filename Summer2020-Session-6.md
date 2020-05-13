@@ -19,19 +19,28 @@ Slides: https://docs.google.com/presentation/d/1BZUXvxQqD8SCmlteZGJOuGCFfpskfSTM
 
 ### Reference materials
 Students' midterm alignments in Ugarit:
-http://www.ugarit.ialigner.com/text.php?id=27416
-http://www.ugarit.ialigner.com/text.php?id=27421
-http://www.ugarit.ialigner.com/text.php?id=27420
-http://www.ugarit.ialigner.com/text.php?id=27417
-http://www.ugarit.ialigner.com/text.php?id=27242
-http://www.ugarit.ialigner.com/text.php?id=27249  
-http://www.ugarit.ialigner.com/text.php?id=27318
+* http://www.ugarit.ialigner.com/text.php?id=27416
+* http://www.ugarit.ialigner.com/text.php?id=27421
+* http://www.ugarit.ialigner.com/text.php?id=27420
+* http://www.ugarit.ialigner.com/text.php?id=27417
+* http://www.ugarit.ialigner.com/text.php?id=27242
+* http://www.ugarit.ialigner.com/text.php?id=27249  
+* http://www.ugarit.ialigner.com/text.php?id=27318
 
-### Seminar readings
+### Seminar readings  
+* tba
 
 ### Further reading
-Crane et al. (2019). "Confronting Complexity of Babel in a Global and Digital Age". DH2019 Book of Abstracts, https://dev.clariah.nl/files/dh2019/boa/0611.html
+* Crane et al. (2019). "Confronting Complexity of Babel in a Global and Digital Age". DH2019 Book of Abstracts, https://dev.clariah.nl/files/dh2019/boa/0611.html
 
-Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." Harvard Data Science Review 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
+* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." Harvard Data Science Review 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
 
 ### Exercise
+
+Align Thuc.1.1 with one or two of the translations available on Perseus using http://www.ugarit.ialigner.com/  
+Compare your final alignment with the other alignments linked on this page.   
+How different are they? Which words are the most controversial for aligning?  
+Try to find patterns in the differences.
+
+You can find the Greek text of Thuc.1.1 with different translations on Scaife viewer:  
+https://scaife.perseus.org/library/urn:cts:greekLit:tlg0003/
