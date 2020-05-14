@@ -9,7 +9,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 3. Thurs April 23: [Text-Bearing Objects 1 (Monica Berti, Gabriel Bodard, and Dimitar Illiev)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-3)
 4. Thurs April 30: [Text-Bearing Objects 2 (Lily Grozdanova, Alessio Sopracasa, and Karsten Tolle)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-4)
 5. Thurs May 7: [Open Access for Digital Classics (Monica Berti and Rada Varga)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-5) 
-6. Thurs May 14: [Persian Speakers Learning Ancient Greek with Perses (Farnoosh Shamsian)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-6)
+6. Thurs May 14: [Digital classics and learning Greek in Iran (Farnoosh Shamsian)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-6)
 7. Thurs May 21: NO SESSION (Ascension Thursday)
 8. Thurs May 28: [Named Entities Recognition and Annotation for Ancient Greek (Monica Berti)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-8)
 9. Thurs June 4: [Making CTS and its application with Greek, Portuguese, and English alignments on Ducat (Daughter of Ugarit Citation Alignment Tool) (Anise d'Orange Ferreira and Christopher W. Blackwell)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-9)
