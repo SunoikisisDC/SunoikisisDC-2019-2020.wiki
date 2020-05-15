@@ -7,7 +7,7 @@ Convenors: Farnoosh Shamsian (University of Leipzig)
 
 YouTube link: https://youtu.be/ernL2sRGJ-U
 
-Slides: https://docs.google.com/presentation/d/1BZUXvxQqD8SCmlteZGJOuGCFfpskfSTM5T6Jyw-ZDMk/edit?usp=sharing
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-6-slides.pdf)
 
 ### Session outline
 * A short introduction on the importance of learning Greek for Persian speakers
