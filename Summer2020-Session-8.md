@@ -15,8 +15,8 @@ The goal of this session is to focus on Named Entity Recognition and Annotation 
 
 ### Reference materials
 
-[Digital Athenaeus](http://www.digitalathenaeus.org/)
-[INCEpTION - Digital Athenaeus](https://inception-project.github.io//use-cases/digital-athenaeus/)
+* [Digital Athenaeus](http://www.digitalathenaeus.org/)
+* [INCEpTION - Digital Athenaeus](https://inception-project.github.io//use-cases/digital-athenaeus/)
 
 ### Seminar readings
 
@@ -31,3 +31,5 @@ The goal of this session is to focus on Named Entity Recognition and Annotation 
 * S. Bird, E. Klein, E. Loper. _Natural Language Processing with Python. Analyzing Text with the Natural Language Toolkit_. O'Reilly 2009. Available https://www.nltk.org/book/ and http://www.nltk.org/book_1ed/
 
 ### Exercise
+
+Search lemmata and inflected forms of ancient Greek NEs in the [Named Entities Digger](http://www.digitalathenaeus.org/tools/KaibelText/named_entities_digger.php) and in the [Named Entities Concordance](http://www.digitalathenaeus.org/tools/KaibelText/named_entities_concordance.php) of the _Digital Athenaeus_ project. Explore how they are annotated and the kind of data displayed in the output.
