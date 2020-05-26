@@ -13,6 +13,8 @@ YouTube link: https://youtu.be/Pv1WDKcEVNg
 
 ### Reference materials
 
+[Digital Athenaeus](http://www.digitalathenaeus.org/)
+
 ### Seminar readings
 
 * M. Berti et al. “Documenting Homeric Text-Reuse in the _Deipnosophistae_ of Athenaeus of Naucratis”. In _Digital Approaches and the Ancient World_. Ed. by G. Bodard, Y. Broux, and S. Tarte. BICS Themed Issue 59(2), 2016, pp. 121-139. DOI: https://doi.org/10.1111/j.2041-5370.2016.12042.x 
