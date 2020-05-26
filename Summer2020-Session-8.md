@@ -24,7 +24,7 @@ The goal of this session is to focus on Named Entity Recognition and Annotation 
 * M. Berti. “Historical Fragmentary Texts in the Digital Age”. In _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Ed. by M. Berti. Series “Age of Access? Grundfragen der Informationsgesellschaft” 10. Berlin and Boston: De Gruyter, 2019, pp. 257-276. DOI: https://doi.org/10.1515/9783110599572-015
 * M. Berti. “Named Entity Annotation for Ancient Greek with INCEpTION”. In _Proceedings of CLARIN Annual Conference 2019_. Ed. by K. Simov and M. Eskevich. Leipzig, Germany: CLARIN 2019, pp. 1-4. Available https://office.clarin.eu/v/CE-2019-1512_CLARIN2019_ConferenceProceedings.pdf
 
-### Further reading
+### Further readings
 
 * D. Nouvel, M. Ehrmann, S. Rosset. _Named Entities for Computational Linguistics_. Wiley 2016. DOI: [10.1002/9781119268567](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119268567)
 
