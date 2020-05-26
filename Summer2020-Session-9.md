@@ -5,7 +5,7 @@ Thursday June 4, 17:00-18:15 CEST
 
 Convenors: Anise d'Orange Ferreira (UNESP, Araraquara) and Christopher W. Blackwell (Furman University)
 
-YouTube link: https://youtu.be/3cf0cIsDWfc
+YouTube link:
 
 Slides:
 
