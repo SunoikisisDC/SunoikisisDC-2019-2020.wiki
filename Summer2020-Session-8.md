@@ -11,7 +11,7 @@ YouTube link: https://youtu.be/Pv1WDKcEVNg
 
 ### Session outline
 
-The goal of this session is to focus on Named Entity Recognition and Annotation for ancient Greek. After a general introduction about NER and available authority lists, the session will describe examples for extracting and annotating names of ancient Greek authors and titles/descriptions of ancient Greek works. Examples will be drawn from the _Deipnosophists_ of Athenaues of Naucratis and the _Digital Athenaeus_ project. 
+The goal of this session is to focus on Named Entity Recognition and Annotation for ancient Greek. After a general introduction about NER and available authority lists, the session will describe examples for extracting and annotating names of ancient Greek authors and titles/descriptions of ancient Greek works. Examples will be drawn from the _Deipnosophists_ of Athenaeus of Naucratis and the _Digital Athenaeus_ project. 
 
 ### Reference materials
 
