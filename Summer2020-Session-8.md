@@ -5,7 +5,7 @@ Thursday May 28, 17:00-18:15 CEST
 
 Convenors: Monica Berti (University of Leipzig)
 
-YouTube link: https://youtu.be/Pv1WDKcEVNg
+YouTube link: https://youtu.be/U8HQ2jaOGHQ
 
 [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-8-slides.pdf)
 
