@@ -31,7 +31,7 @@ http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 
 ### Seminar readings
 
-* Blackwell, Christopher W.and Smith, Neel. 2019. The CITE Architecture: a Conceptual and Practical Overview.In Monica Berti (Ed.) _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. (pp.73-93) Berlin/Boston: De Gruyter. 
+* Blackwell, Christopher W.and Smith, Neel. 2019. The CITE Architecture: a Conceptual and Practical Overview.In Monica Berti (Ed.) _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. (pp.73-93) Berlin/Boston: De Gruyter. https://doi.org/10.1515/9783110599572
 
 ### Further reading 
 * Tiepmar, J. and Heyer, G. 2019. The Canonical Text Services in Classics and Beyond. In Monica Berti (Ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_ (pp. 95–114). Berlin, Boston: De Gruyter
