@@ -3,18 +3,36 @@
 
 Thursday June 4, 17:00-18:15 CEST
 
-Convenors: Anise d'Orange Ferreira (UNESP, Araraquara) and Christopher W. Blackwell (Furman University)
+Convenors: Christopher W. Blackwell (Furman University) and Anise d'Orange Ferreira (UNESP, Araraquara)
 
 YouTube link:
 
-Slides:
+Slides: tba.
 
 ### Session outline
+This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
+ 
+* Introduction 
+* CTS concepts. CTS and/or XML
+* What the Cite-app is;  demonstrating browsing and analysis with CTS-URNs (Greek and Portuguese transl.)
+* Ducat alignments: Iliad (Greek and English: Pope's transl.) and Odyssey (Greek, English, and Portuguese transl.)
+* Other Ducat moves: how to save, share, and return to your Ducat work.
+* Integrated, open-ended views of HMT data. What CEX looks like
 
 ### Reference materials
+*  The Canonical Text Services protocol 
+*  Cite-app <!--https://github.com/cite-architecture/CITE-App-->
+*  CEX-Maker <!--https://github.com/cite-architecture/cex-maker-->
+*  Portuguese texts https://github.com/Furman-Editions-In-Progress/UNESP_FU
+*  Greek texts 
 
 ### Seminar readings
 
-### Further reading
+* Blackwell, Christopher W.and Smith, Neel. 2019. The CITE Architecture: a Conceptual and Practical Overview.In Monica Berti (Ed.) _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. (pp.73-93) Berlin/Boston: De Gruyter. 
+
+### Further reading 
+* Tiepmar, J. and Heyer, G. 2019. The Canonical Text Services in Classics and Beyond. In Monica Berti (Ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_ (pp. 95–114). Berlin, Boston: De Gruyter
+* Smith, N. 2009. “Citation in Classical Studies”, Digital Humanities Quarterly Winter 2009 Volume 3 Number 1. http://digitalhumanities.org/dhq/vol/3/1/000028/000028.htm
 
 ### Exercise
+* tba
