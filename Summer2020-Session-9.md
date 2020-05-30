@@ -23,7 +23,7 @@ This session will focus on the CITE architecture through specific applications d
 *  An overview of the CTS URN notation- http://cite-architecture.org/ctsurn/overview/
 *  Cite-app <!--https://github.com/cite-architecture/CITE-App or--> https://github.com/cite-architecture/CITE-App/tree/master/downloads
 *  DUCAT https://github.com/Eumaeus/ducat
-*  Portuguese texts https://github.com/Furman-Editions-In-Progress/UNESP_FU
+*  Portuguese texts and Cite-app https://github.com/Furman-Editions-In-Progress/UNESP_FU
 *  Greek texts 
 *  Liddell-Scott Lexicon in the CITE Architecture <!--https://eumaeus.github.io/2018/10/30/lsj.html-->
 http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
