@@ -21,7 +21,7 @@ This session will focus on the CITE architecture through specific applications d
 
 ### Reference materials
 *  An overview of the CTS URN notation- http://cite-architecture.org/ctsurn/overview/
-*  Cite-app <!--https://github.com/cite-architecture/CITE-App or--> https://github.com/cite-architecture/CITE-App/tree/master/downloads
+*  Cite-app <!--https://github.com/cite-architecture/CITE-App or https://github.com/cite-architecture/CITE-App/tree/master/downloads --> https://github.com/cite-architecture/CITE-App/wiki
 *  DUCAT https://github.com/Eumaeus/ducat
 *  Portuguese texts and Cite-app https://github.com/Furman-Editions-In-Progress/UNESP_FU
 *  Greek texts 
