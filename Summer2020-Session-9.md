@@ -7,7 +7,7 @@ Convenors: Christopher W. Blackwell (Furman University) and Anise d'Orange Ferre
 
 YouTube link:
 
-Slides: tba.
+Slides: TBA.
 
 ### Session outline
 This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
@@ -20,11 +20,14 @@ This session will focus on the CITE architecture through specific applications d
 * Integrated, open-ended views of HMT data. What CEX looks like
 
 ### Reference materials
-*  The Canonical Text Services protocol 
+*  An overview of the CTS URN notation- http://cite-architecture.org/ctsurn/overview/
 *  Cite-app <!--https://github.com/cite-architecture/CITE-App-->
 *  CEX-Maker <!--https://github.com/cite-architecture/cex-maker-->
+*  DUCAT https://github.com/Eumaeus/ducat
 *  Portuguese texts https://github.com/Furman-Editions-In-Progress/UNESP_FU
 *  Greek texts 
+*  Liddell-Scott Lexicon in the CITE Architecture <!--https://eumaeus.github.io/2018/10/30/lsj.html-->
+http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 
 ### Seminar readings
 
