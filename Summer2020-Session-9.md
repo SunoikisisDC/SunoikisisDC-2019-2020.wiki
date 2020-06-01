@@ -11,28 +11,14 @@ Slides: tba.
 
 ### Session outline
 This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
- 
-<!--
-1. CiteApp, Artemidorus, Greek + Portuguese: Demonstrating browsing and analysis with CTS-URNs 
 
-2. CTS concepts. CTS and/or XML 
+1. CiteApp, Artemidorus, Greek + Portuguese: Demonstrating browsing and analysis with CTS-URNs
+1. CTS concepts. CEX and/or XML.
+1. Exercise 1: Ducat alignment of the Iliad (Greek and Pope, by line).
+1. Exercise 2: Ducat alignment of the Odyssey: Greek, English, Portuguese, translation alignment.
+1. How to save, share, and return to your Ducat work.
+1. Bigger picture. Integrated, open-ended views of HMT data. What CEX looks like. Future plans.
 
-3. Exercise 1: Ducat alignment of the Iliad (Greek and Pope, by line). 
-
-4. Exercise 2: Ducat alignment of the Odyssey: Greek, English, Portuguese, translation alignment.
-
-5. How to save, share, and return to your Ducat work. 
-
-6. Bigger picture. Integrated, open-ended views of HMT data. What CEX looks like. Future plans.
--->
-
-<!--
-* Introduction 
-* CTS concepts. CTS and/or XML
-* What the Cite-app is;  demonstrating browsing and analysis with CTS-URNs (Greek and Portuguese transl.)
-* Ducat alignments: Iliad (Greek and English: Pope's transl.) and Odyssey (Greek, English, and Portuguese transl.)
-* Other Ducat moves: how to save, share, and return to your Ducat work.
-* Integrated, open-ended views of HMT data. What CEX looks like -->
 
 ### Reference materials
 *  An overview of the CTS URN notation- http://cite-architecture.org/ctsurn/overview/
