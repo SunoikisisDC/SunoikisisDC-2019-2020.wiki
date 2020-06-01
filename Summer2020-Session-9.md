@@ -12,8 +12,8 @@ Slides: tba.
 ### Session outline
 This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
 
-1. CiteApp, Artemidorus, Greek + Portuguese: Demonstrating browsing and analysis with CTS-URNs
-1. CTS concepts. CEX and/or XML.
+1. Overview: The Project, Artemidorus, Aesop, Greek + Portuguese.
+1. CTS concepts. CTS is for identification and retrieval of passages of text using canonical citation. Only. But you can get a lot done with that, or by wrapping other tools around that.
 1. Exercise 1: Ducat alignment of the Iliad (Greek and Pope, by line).
 1. Exercise 2: Ducat alignment of the Odyssey: Greek, English, Portuguese, translation alignment.
 1. How to save, share, and return to your Ducat work.
