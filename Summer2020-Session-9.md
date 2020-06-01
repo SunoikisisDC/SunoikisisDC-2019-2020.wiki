@@ -7,17 +7,32 @@ Convenors: Christopher W. Blackwell (Furman University) and Anise d'Orange Ferre
 
 YouTube link:
 
-Slides: TBA.
+Slides: tba.
 
 ### Session outline
 This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
  
+<!--
+1. CiteApp, Artemidorus, Greek + Portuguese: Demonstrating browsing and analysis with CTS-URNs 
+
+2. CTS concepts. CTS and/or XML 
+
+3. Exercise 1: Ducat alignment of the Iliad (Greek and Pope, by line). 
+
+4. Exercise 2: Ducat alignment of the Odyssey: Greek, English, Portuguese, translation alignment.
+
+5. How to save, share, and return to your Ducat work. 
+
+6. Bigger picture. Integrated, open-ended views of HMT data. What CEX looks like. Future plans.
+-->
+
+<!--
 * Introduction 
 * CTS concepts. CTS and/or XML
 * What the Cite-app is;  demonstrating browsing and analysis with CTS-URNs (Greek and Portuguese transl.)
 * Ducat alignments: Iliad (Greek and English: Pope's transl.) and Odyssey (Greek, English, and Portuguese transl.)
 * Other Ducat moves: how to save, share, and return to your Ducat work.
-* Integrated, open-ended views of HMT data. What CEX looks like
+* Integrated, open-ended views of HMT data. What CEX looks like -->
 
 ### Reference materials
 *  An overview of the CTS URN notation- http://cite-architecture.org/ctsurn/overview/
@@ -37,5 +52,17 @@ http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 * Tiepmar, J. and Heyer, G. 2019. The Canonical Text Services in Classics and Beyond. In Monica Berti (Ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_ (pp. 95–114). Berlin, Boston: De Gruyter
 * Smith, N. 2009. “Citation in Classical Studies”, Digital Humanities Quarterly Winter 2009 Volume 3 Number 1. http://digitalhumanities.org/dhq/vol/3/1/000028/000028.htm
 
-### Exercise
-* tba
+### Exercises
+<!--
+1. 
+a. Choose and upload to CiteAapp the .cex files containing at least two works in different languages
+b. Go to a passage by URN
+c. Choose a range of passages by editing a URN
+d. Get all versions of a text by editing a URN
+e. N-gram searching in either or both languages
+f. Explore the frequencies and patterns in your results
+
+2. 
+a. Choose and upload the .cex files to DUCAT tool for the translation alignments
+b. Describe the differences and problems you can find through translations.
+-->
