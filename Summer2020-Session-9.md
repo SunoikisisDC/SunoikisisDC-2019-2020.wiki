@@ -44,18 +44,19 @@ http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 
 This looks great!
 
-To make things easier, let's not bother with them downloading their own CEX files. I'll set up a Cite-app and two Ducats so they can just click a link and get down to it.
+To make things easier, let's not bother with them downloading their own CEX files. I'll set up a Cite-app and two Ducats so they can just click a link and get down to it. -->
 
-1. 
-a. Choose and upload to CiteAapp the .cex files containing at least two works in different languages
-b. Go to a passage by URN
-c. Choose a range of passages by editing a URN
-d. Get all versions of a text by editing a URN
-e. N-gram searching in either or both languages
-f. Explore the frequencies and patterns in your results
-g. [You might find Google translate helpful, if your Portuguese is rusty.](https://translate.google.com/#view=home&op=translate&sl=pt&tl=en)
+### Exercise 1. Browsing and Analysis with CTS
+ 
+a. Open [CITE-app](), preconfigured with two versions of the *Odyssey*.
+a. Go to a passage by URN
+a. Choose a range of passages by editing a URN
+a. Get all versions of a text by editing a URN
+a. N-gram searching in either or both languages
+a. Explore the frequencies and patterns in your results
+a. [You might find Google translate helpful, if your Portuguese is rusty.](https://translate.google.com/#view=home&op=translate&sl=pt&tl=en)
 
-2. 
-a. Choose and upload the .cex files to DUCAT tool for the translation alignments
-b. Describe the differences and problems you can find through translations.
--->
+### Exercise 2. Alignment with CTS
+a. Do a *passage* alignment of the beginning of the *Iliad*.
+a. Do a *translation* alignment of the beginning of the *Odyssey*.
+a. Describe the differences and problems you can find through translations.
