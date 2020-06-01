@@ -39,9 +39,12 @@ http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 * Smith, N. 2009. “Citation in Classical Studies”, Digital Humanities Quarterly Winter 2009 Volume 3 Number 1. http://digitalhumanities.org/dhq/vol/3/1/000028/000028.htm
 
 ### Exercises
+
 <!--
 
 This looks great!
+
+To make things easier, let's not bother with them downloading their own CEX files. I'll set up a Cite-app and two Ducats so they can just click a link and get down to it.
 
 1. 
 a. Choose and upload to CiteAapp the .cex files containing at least two works in different languages
