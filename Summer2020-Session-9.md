@@ -36,7 +36,7 @@ This session will focus on the CITE architecture through specific applications d
 
 ### Reference materials
 *  An overview of the CTS URN notation- http://cite-architecture.org/ctsurn/overview/
-*  Cite-app <!--https://github.com/cite-architecture/CITE-App or https://github.com/cite-architecture/CITE-App/tree/master/downloads or https://github.com/cite-architecture/CITE-App/wiki? -->
+*  [Cite-app with default UNESP-FU data.](https://furman-editions-in-progress.github.io/UNESP_FU/cite-1.16.0.html)
 *  DUCAT https://github.com/Eumaeus/ducat
 *  [A Video Tutorial on Ducat](https://www.dropbox.com/s/9o6dmcgu7qsr4tf/Ducat_Tutorial_1_hd.m4v?dl=0)
 *  Cite-app, and translation alignments: Greek-Portuguese files - https://furman-editions-in-progress.github.io/UNESP_FU/
