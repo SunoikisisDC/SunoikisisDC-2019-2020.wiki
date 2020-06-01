@@ -48,15 +48,16 @@ To make things easier, let's not bother with them downloading their own CEX file
 
 ### Exercise 1. Browsing and Analysis with CTS
  
-a. Open [CITE-app](), preconfigured with two versions of the *Odyssey*.
-a. Go to a passage by URN
-a. Choose a range of passages by editing a URN
-a. Get all versions of a text by editing a URN
-a. N-gram searching in either or both languages
-a. Explore the frequencies and patterns in your results
-a. [You might find Google translate helpful, if your Portuguese is rusty.](https://translate.google.com/#view=home&op=translate&sl=pt&tl=en)
+1. Open [CITE-app](), preconfigured with two versions of the *Odyssey*.
+1. Go to a passage by URN
+1. Choose a range of passages by editing a URN
+1. Get all versions of a text by editing a URN
+1. N-gram searching in either or both languages
+1. Explore the frequencies and patterns in your results
+1. [You might find Google translate helpful, if your Portuguese is rusty.](https://translate.google.com/#view=home&op=translate&sl=pt&tl=en)
 
 ### Exercise 2. Alignment with CTS
-a. Do a *passage* alignment of the beginning of the *Iliad*.
-a. Do a *translation* alignment of the beginning of the *Odyssey*.
-a. Describe the differences and problems you can find through translations.
+
+1. Do a *passage* alignment of the beginning of the *Iliad*.
+1. Do a *translation* alignment of the beginning of the *Odyssey*.
+1. Describe the differences and problems you can find through translations.
