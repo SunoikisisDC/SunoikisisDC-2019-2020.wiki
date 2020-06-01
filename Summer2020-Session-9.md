@@ -42,7 +42,7 @@ This session will focus on the CITE architecture through specific applications d
 *  Cite-app, and translation alignments: Greek-Portuguese files - https://furman-editions-in-progress.github.io/UNESP_FU/
 *  Liddell-Scott Lexicon in the CITE Architecture <!--https://eumaeus.github.io/2018/10/30/lsj.html-->
 http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
-*  CEX-Maker <!--https://github.com/cite-architecture/cex-maker-->
+
 
 ### Seminar readings
 
