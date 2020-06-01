@@ -40,6 +40,9 @@ http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 
 ### Exercises
 <!--
+
+This looks great!
+
 1. 
 a. Choose and upload to CiteAapp the .cex files containing at least two works in different languages
 b. Go to a passage by URN
@@ -47,6 +50,7 @@ c. Choose a range of passages by editing a URN
 d. Get all versions of a text by editing a URN
 e. N-gram searching in either or both languages
 f. Explore the frequencies and patterns in your results
+g. [You might find Google translate helpful, if your Portuguese is rusty.](https://translate.google.com/#view=home&op=translate&sl=pt&tl=en)
 
 2. 
 a. Choose and upload the .cex files to DUCAT tool for the translation alignments
