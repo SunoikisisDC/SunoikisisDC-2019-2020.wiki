@@ -10,6 +10,12 @@ YouTube link:
 Slides: tba.
 
 ### Session outline
+
+- Overview (Anise)
+- [Introduction to CTS by example](https://furman-editions-in-progress.github.io/UNESP_FU/) (Chris)
+- 
+   
+
 This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
 
 1. Overview: The Project, Artemidorus, Aesop, Greek + Portuguese.
