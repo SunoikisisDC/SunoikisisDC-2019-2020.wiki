@@ -13,7 +13,7 @@ Slides: tba.
 
 - Overview (Anise)
 - [Introduction to CTS by example](https://furman-editions-in-progress.github.io/UNESP_FU/) (Chris)
-- 
+
    
 
 This session will focus on the CITE architecture through specific applications designed for translation alignment and n-gram search, also considering other possibilities in digital editions and classroom activities.
