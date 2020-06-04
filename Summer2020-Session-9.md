@@ -12,9 +12,9 @@ Slides: tba.
 ### Session outline
 
 - Overview (Anise)
-- [Introduction to CTS with examples from the Furman/UNESP project](https://furman-editions-in-progress.github.io/UNESP_FU/)
-- [The CITE App for browsing and searching texts with canonical citation.](https://furman-editions-in-progress.github.io/UNESP_FU/cite-1.16.0.html)
-- [Translation Alignment Demo for Sunoikisis](https://furman-editions-in-progress.github.io/UNESP_FU/Alignment_Files/ducat_odyssey_demo.html?urn=urn:cts:greekLit:tlg0012.tlg002.cwb.token:&urn=urn:cts:greekLit:tlg0012.tlg002.murray.token:&urn=urn:cts:greekLit:tlg0012.tlg002.werner.token:&urn=)
+- [Introduction to CTS with examples from the Furman/UNESP project](https://furman-editions-in-progress.github.io/UNESP_FU/) (Chris)
+- [The CITE App for browsing and searching texts with canonical citation.](https://furman-editions-in-progress.github.io/UNESP_FU/cite-1.16.0.html) (Chris)
+- [Translation Alignment Demo for Sunoikisis](https://furman-editions-in-progress.github.io/UNESP_FU/Alignment_Files/ducat_odyssey_demo.html?urn=urn:cts:greekLit:tlg0012.tlg002.cwb.token:&urn=urn:cts:greekLit:tlg0012.tlg002.murray.token:&urn=urn:cts:greekLit:tlg0012.tlg002.werner.token:&urn=) (Chris)
 - A brief introduction to the exercises (below).
 
 
