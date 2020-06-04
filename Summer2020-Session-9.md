@@ -45,8 +45,28 @@ http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj
 * Blackwell, Christopher W.and Smith, Neel. 2019. The CITE Architecture: a Conceptual and Practical Overview.In Monica Berti (Ed.) _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. (pp.73-93) Berlin/Boston: De Gruyter. https://doi.org/10.1515/9783110599572
 
 ### Further reading 
+
 * Tiepmar, J. and Heyer, G. 2019. The Canonical Text Services in Classics and Beyond. In Monica Berti (Ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_ (pp. 95–114). Berlin, Boston: De Gruyter
 * Smith, N. 2009. “Citation in Classical Studies”, Digital Humanities Quarterly Winter 2009 Volume 3 Number 1. http://digitalhumanities.org/dhq/vol/3/1/000028/000028.htm
+
+### Links to some HMT Examples
+
+These links aim to demonstrate that a single data-source (saved as a plain-text file in the CITE Architecture's CEX format) can serve many different kinds of services and applications.
+
+- [HMT Data Release `hmt-2020i`](https://github.com/homermultitext/hmt-archive/tree/master/releases-cex)
+- [The data-release in raw CEX\* form](https://raw.githubusercontent.com/homermultitext/hmt-archive/master/releases-cex/hmt-2020i.cex)
+- [An integrated web-view of one manuscript folio and its contents](https://www.homermultitext.org/facsimiles/venetus-a-2020/pages/urn_cite2_hmt_msA-v1_126r.html)
+- [A “region of interest” identifying *Iliad* 10.1 on an image](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1451,0.1833,0.4474,0.0654)
+- [*Iliad* 10.1 in an online app, with tools for exploring the larget dataset](http://www.homermultitext.org/hmt-digital/index.html?urn=urn:cts:greekLit:tlg0012.tlg001.msA:10.1)
+- [A request to a *microservice* that returns *Iliad* 10.1, data locating it on a manuscript image, and any ancient commentaries that comment on it](http://beta.hpcc.uh.edu/scs/texts/urn:cts:greekLit:tlg0012.tlg001.msA:10.1?dse=true&commentary=true)
+- [The opening of *Iliad* 10 with Greek aligned to English, and links to manuscript images](http://www.homermultitext.org/iliad10/pages/urn_cts_greekLit_tlg0012_tlg001_10_1_10_50.html)
+
+### Links to Non-HMT CITE Architecture Things
+
+- [Reader pages](https://furman-university-editions.github.io/Readers/)
+- [*LSJ* Lexicon](http://folio2.furman.edu/lsj/)
+- [*Lewis & Short* Dictionary](http://folio2.furman.edu/lewis-short/index.html)
+- [*Oedipus Tyrannos*](http://folio2.furman.edu/ot/pages/index.html)
 
 ### Exercises
 
