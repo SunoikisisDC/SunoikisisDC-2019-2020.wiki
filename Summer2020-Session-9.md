@@ -78,7 +78,7 @@ To make things easier, let's not bother with them downloading their own CEX file
 
 ### Exercise 1. Browsing and Analysis with CTS
  
-1. Open [CITE-app](), preconfigured with two versions of the *Odyssey*.
+1. Open [CITE-app](https://furman-editions-in-progress.github.io/UNESP_FU/cite-1.16.0.html), preconfigured with two versions of the *Odyssey*.
 1. Go to a passage by URN
 1. Choose a range of passages by editing a URN
 1. Get all versions of a text by editing a URN
