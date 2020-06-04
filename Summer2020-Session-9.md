@@ -76,18 +76,6 @@ This looks great!
 
 To make things easier, let's not bother with them downloading their own CEX files. I'll set up a Cite-app and two Ducats so they can just click a link and get down to it. -->
 
-### Exercise 1. Browsing and Analysis with CTS
- 
-1. Open [CITE-app](https://furman-editions-in-progress.github.io/UNESP_FU/cite-1.16.0.html), preconfigured with two versions of the *Odyssey*.
-1. Go to a passage by URN
-1. Choose a range of passages by editing a URN
-1. Get all versions of a text by editing a URN
-1. N-gram searching in either or both languages
-1. Explore the frequencies and patterns in your results
-1. [You might find Google translate helpful, if your Portuguese is rusty.](https://translate.google.com/#view=home&op=translate&sl=pt&tl=en)
+### Exercise
 
-### Exercise 2. Alignment with CTS
-
-1. Do a *passage* alignment of the beginning of the *Iliad*.
-1. Do a *translation* alignment of the beginning of the *Odyssey*.
-1. Describe the differences and problems you can find through translations.
+To practice some of the things we talked about, there is an [Exercise PDF here](https://www.dropbox.com/s/icie4gvas0u6pn5/exercise.pdf?dl=0) that walks through, with text and pictures, the steps for basic browsing, analysis, and translation-alignment.
