@@ -66,14 +66,6 @@ These links aim to demonstrate that a single data-source (saved as a plain-text 
 - [*Lewis & Short* Dictionary](http://folio2.furman.edu/lewis-short/index.html)
 - [*Oedipus Tyrannos*](http://folio2.furman.edu/ot/pages/index.html)
 
-### Exercises
-
-<!--
-
-This looks great!
-
-To make things easier, let's not bother with them downloading their own CEX files. I'll set up a Cite-app and two Ducats so they can just click a link and get down to it. -->
-
 ### Exercise
 
 To practice some of the things we talked about, there is an [Exercise PDF here](https://www.dropbox.com/s/icie4gvas0u6pn5/exercise.pdf?dl=0) that walks through, with text and pictures, the steps for basic browsing, analysis, and translation-alignment.
