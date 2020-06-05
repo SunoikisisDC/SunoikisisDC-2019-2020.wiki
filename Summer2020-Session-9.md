@@ -7,7 +7,7 @@ Convenors: Christopher W. Blackwell (Furman University) and Anise d'Orange Ferre
 
 YouTube link: https://youtu.be/WWeFVAsbNbE
 
-Slides: tba.
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-9-slides.pdf)
 
 ### Session outline
 
