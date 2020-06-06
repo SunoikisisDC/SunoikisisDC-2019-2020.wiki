@@ -5,7 +5,7 @@ Thursday June 11, 17:00-18:15 CEST
 
 Convenors: William Michael Short (University of Exeter)
 
-YouTube link: https://youtu.be/9vxfm-TnMeM
+YouTube link: https://youtu.be/Vw7AQqn70N0
 
 [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-SunoikisisDC_Summer_slides/Summer-2020-session-10-slides.pdf)
 
