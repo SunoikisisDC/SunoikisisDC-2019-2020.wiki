@@ -23,8 +23,7 @@ http://textexture.com/index.php
 
 http://voyant-tools.org/tool/Bubbles/ 
 
-Stylo with R (https://docs.google.com/viewer?
-a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb21wdXRhdGlvbmFsc3R5bGlzdGljc3xneDpmM2U3OGUzZTM2YjkyYzM)
+Stylo with R (https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb21wdXRhdGlvbmFsc3R5bGlzdGljc3xneDpmM2U3OGUzZTM2YjkyYzM)
 
 www.metreex.org
 
