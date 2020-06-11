@@ -15,6 +15,8 @@ This seminar introduces Cylleneus, an open-source extensible software library wr
 ### Reference materials
 https://github.com/cylleneus/cylleneus
 https://mybinder.org/v2/gh/cylleneus/cylleneus/master?filepath=notebooks/quick_search.ipynb
+https://mybinder.org/v2/gh/cylleneus/cylleneus/master?filepath=notebooks/translation_alignments.ipynb
+https://mybinder.org/v2/gh/cylleneus/cylleneus/master?filepath=notebooks/intertexuality_demo.ipynb
 
 ### Seminar readings
 
