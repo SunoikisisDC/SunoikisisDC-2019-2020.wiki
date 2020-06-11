@@ -10,7 +10,7 @@ YouTube link: https://youtu.be/Lc6MTCeeKjk
 Slides:
 
 ### Session outline
-This module will present text analysis and visualization tools. We will discuss the significance of such tools, focusing on three key components of language—vocabulary, grammar, and syntax, and consider the significance of such studies on various levels. Starting from simple word clouds to network analysis, stylometry, and customized metrics, the students will get to see different approaches to the text that constitute methodological advantages towards more profound understanding of language construction and authorial styles. Finally, the module will consider how such methods/methodologies can help us share opinions and scholarly work with the broader community.
+This module will present text analysis and visualization tools. We will discuss the significance of such tools, focusing on three key components of language—vocabulary, grammar, and syntax, and consider the significance of such studies on various levels. Starting from simple word clouds to network analysis, stylometry, and customized metrics, the students will get to see different approaches to the text that constitute methodological advantages towards more profound understanding of language construction and authorial styles. Finally, the module will consider how such methods/methodologies can help us share opinions and shape opinions with the academic community and beyond.
 
 ### Reference materials
 http://www.online-utility.org/text/analyzer.jsp
