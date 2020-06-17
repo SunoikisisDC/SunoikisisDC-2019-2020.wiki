@@ -7,6 +7,8 @@ Convenors: Angelos Barmpoutis and Eleni Bozia (University of Florida)
 
 YouTube link: https://youtu.be/wZTC8eJaD44
 
+![Emoticoding example in various natural languages from Barmpoutis, Koli 2018.](https://research.dwi.ufl.edu/people/angelos/wp-content/uploads/2018/11/koli2018.png)
+
 ### Session outline
 
 Basic knowledge of computer coding is no longer only a requirement for computer engineers; it has become an essential component of the general computer literacy that students and scholars, such as digital humanists, may also have. Questions that have been raised by Humanities scholars include the following: How can computer literacy be embedded into existing Liberal Arts curricula? What are the best practices for teaching computer programming in the Humanities? How can computer literacy enhance the Humanities?
