@@ -22,17 +22,17 @@ The experimental tool that will be discussed in this session is available at: ht
 
 ### Seminar readings
 
-Angelos Barmpoutis “Learning Programming Languages as Shortcuts to Natural Language Token Replacements”, Association for Computing Machinery Conference Proceedings Series, 2018, pp. 1-10. ACM ISBN 978-1-4503-6535-2/18/11 https://research.dwi.ufl.edu/people/angelos/page/learning-programming-languages-as-shortcuts-to-natural-language-token-replacements/
+Angelos Barmpoutis (2018) “Learning Programming Languages as Shortcuts to Natural Language Token Replacements”, Association for Computing Machinery Conference Proceedings Series, 2018, pp. 1-10. ACM ISBN 978-1-4503-6535-2/18/11 https://research.dwi.ufl.edu/people/angelos/page/learning-programming-languages-as-shortcuts-to-natural-language-token-replacements/
 
 ### Further reading
 
 Barmpoutis A., Huynh K., Ariet P., Saunders N. (2018) “Assessing the Effectiveness of Emoticon-Like Scripting in Computer Programming”. In: Ahram T., Karwowski W. (eds) Advances in Human Factors, Software, and Systems Engineering. AHFE 2017. Advances in Intelligent Systems and Computing, vol 598. Springer, Cham. https://research.dwi.ufl.edu/people/angelos/page/assessing-the-effectiveness-of-emoticon-like-scripting-in-computer-programming/
 
-Angelos Barmpoutis and Kim Huynh “Name Tags and Pipes: Assessing the Role of Metaphors in Students’ Early Exposure to Computer Programming Using Emoticoding”, Advances in Human Factors in Training, Education, and Learning Sciences, 2019, Springer, pp. 194-202. https://research.dwi.ufl.edu/people/angelos/page/name-tags-and-pipes-assessing-the-role-of-metaphors-in-students-early-exposure-to-computer-programming-using-emoticoding/
+Barmpoutis A., Huynh K. (2019) “Name Tags and Pipes: Assessing the Role of Metaphors in Students’ Early Exposure to Computer Programming Using Emoticoding”. In: Nazir S., Teperi AM., Polak-Sopińska A. (eds) Advances in Human Factors in Training, Education, and Learning Sciences. AHFE 2018. Advances in Intelligent Systems and Computing, vol 785. Springer, Cham. https://research.dwi.ufl.edu/people/angelos/page/name-tags-and-pipes-assessing-the-role-of-metaphors-in-students-early-exposure-to-computer-programming-using-emoticoding/
 
-Angelos Barmpoutis “Integrating algebra, geometry, music, 3D art, and technology using emoticoding”. In: Proceedings of the 8th IEEE Integrated STEM Education Conference (ISEC), March 10, 2018, IEEE, pp. 30-33. https://research.dwi.ufl.edu/people/angelos/page/integrating-algebra-geometry-music-3d-art-and-technology-using-emoticoding/
+Angelos Barmpoutis (2018) “Integrating algebra, geometry, music, 3D art, and technology using emoticoding”. In: Proceedings of the 8th IEEE Integrated STEM Education Conference (ISEC), March 10, 2018, IEEE, pp. 30-33. https://research.dwi.ufl.edu/people/angelos/page/integrating-algebra-geometry-music-3d-art-and-technology-using-emoticoding/
 
-### Exercise
+### Exercises
 
 1. Transcribe a small part of a dialog from a theatrical play (for example an ancient Greek drama or a Shakespearean play) using the example presented in this seminar. This exercise can also work as a class activity by asking the students to complete this task using different sections of the same play or different plays of their preference.
 
