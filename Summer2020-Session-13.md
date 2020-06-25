@@ -33,4 +33,5 @@ This session presents the multitude of research possibilities opened by the inge
 ### Exercise
 
 Using Romans1by1 (http://romans1by1.com/) and Intergraph (https://blizaar-lab.recherche.cergy.eisti.fr/), take one of the three cases presented (Herculanus, Aurelius Aquila and Andueia Batonis) and write a short prosopographical essay on it, based on the data from the epigraphic sources and the network visualized in Intergraph. 
+
 Do the same for a person of your own choosing from Romans 1by1 (suggestions: Lucius Vasidius Victor, Caius Antonius Rufus, Marcus Opellius Adiutor, etc.)
