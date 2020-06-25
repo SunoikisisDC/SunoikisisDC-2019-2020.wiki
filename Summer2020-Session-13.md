@@ -24,7 +24,7 @@ This session presents the multitude of research possibilities opened by the inge
 
 * R. Varga, Romans 1 by 1 v.1.1. New developments in the study of Roman population, Digital Classics Online 3 (2), 2017 (https://journals.ub.uni-heidelberg.de/index.php/dco/article/view/35822/35967)
 
-* S. Bornhofen, M. Düring Exploring Dynamic Multilayer Graphs for Digital Humanities Marami conference, Dijon 2019
+* S. Bornhofen, M. Düring Exploring Dynamic Multilayer Graphs for Digital Humanities Marami conference, Dijon 2019, Applied Network Science, in print.
 
 ### Further reading
 
