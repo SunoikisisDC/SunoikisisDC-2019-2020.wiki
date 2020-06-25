@@ -16,7 +16,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 10. Thurs June 11: [Cylleneus: Next-gen corpus search for ancient languages (William Michael Short)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-10)
 11. Thurs June 18: [Textual Analysis (Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-11)
 12. Thurs June 25: [Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-12)
-13. Thurs July 2: [Classical Prosopography in Inscriptions: Romans 1 by 1 (Rada Varga and Stefan Bornhofen) ](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-13)
+13. Thurs July 2: [Romans 1 by 1: Classical Prosopography using relational and graph based approaches (Rada Varga and Stefan Bornhofen) ](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-13)
 14. Thurs July 9: [tba](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-14)*
 
 ***
