@@ -5,7 +5,7 @@ Thursday July 2, 17:00-18:15 CEST
 
 Convenors: Rada Varga (Babes-Bolyai University), Stefan Bornhofen (CY Tech, Université Paris-Seine)
 
-YouTube link: https://youtu.be/aCpAlfSYEFU
+YouTube link: https://youtu.be/hS9nb8y1AmI
 
 Slides:
 
