@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Classics, Summer 2020
 ## Session 14. Virtual Rome: A Digital Model of the Ancient City
 
-Wednesday July 8, 17:00-18:15 CEST
+Wednesday July 8, 19:30-20:30 CEST
 
 Convenors: Matthew Nicholls (Oxford; University of Reading)
 
