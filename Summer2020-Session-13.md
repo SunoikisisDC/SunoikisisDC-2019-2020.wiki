@@ -7,7 +7,9 @@ Convenors: Rada Varga (Babes-Bolyai University), Stefan Bornhofen (CY Tech, Univ
 
 YouTube link: https://youtu.be/hS9nb8y1AmI
 
-Slides: Varga, R1by1: https://online.flippingbook.com/view/698239/ 
+Slides:
+Varga, R1by1: https://online.flippingbook.com/view/698239/ 
+
 Bornhofen, Intergraph: https://online.flippingbook.com/view/30155/
 
 ### Session outline
