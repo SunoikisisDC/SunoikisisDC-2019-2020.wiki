@@ -18,6 +18,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 12. Thurs June 25: [Programming for Humanists (Angelos Barmpoutis and Eleni Bozia)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-12)
 13. Thurs July 2: [Romans 1 by 1: Classical Prosopography using relational and graph based approaches (Rada Varga and Stefan Bornhofen) ](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-13)
 14. Wed July 8: [Virtual Rome: A Digital Model of the Ancient City (Matthew Nicholls)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-14)
+15. Wed July 22: [Digitisation, Intellectual Property, and Restitution: Exploring (more) equitable approaches to [digital] cultural heritage management (Andrea Wallace)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-15)
 
 ***
 
