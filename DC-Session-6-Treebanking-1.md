@@ -30,7 +30,7 @@ This session will introduce students to morpho-syntactic annotation (“treebank
 
 * Latin Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf
 * Ancient Greek Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md
-* Videos tutorials: 
+* Video tutorials: 
    * [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs) and [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
    * [Vanessa Gorman's Treebanking playlist](https://www.youtube.com/playlist?list=PLZUQZ95zNNL8S4NrfT7KgdlmtBEgHIq5D)
 
