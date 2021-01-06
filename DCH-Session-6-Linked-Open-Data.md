@@ -33,10 +33,6 @@ Slides: http://tinyurl.com/yxjbldun
 * Matteo Romanello & Michele Pasin (2017). "Using Linked Open Data to Bootstrap a Knowledge Base of Classical Texts." _2nd Workshop on Humanities in the Semantic Web (WHiSe 2017)_. Available: http://ceur-ws.org/Vol-2014/paper-01.pdf
 * Keir Winesmith (2017), "Against Linked Open Data." _Medium_. Available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7
 
-### Essay title
-
-* tba
-
 ### Exercise
 
 1. Go to the [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/home/) (EDH) and look at the RDF behind two or three inscriptions from different provinces. How much of the RDF can you understand (or guess at)?
