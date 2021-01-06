@@ -35,7 +35,7 @@ This session will discuss a range of issues related to the publication, dissemin
 * Sara Perry & Nicole Beale (2015). "The Social Web and Archaeology’s Restructuring: Impact, Exploitation, Disciplinary Change." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0009
 * G. Petri (2014). "The Public Domain vs. the Museum: The Limits of Copyright and Reproductions of Two-dimensional Works of Art." _Journal of Conservation and Museum Studies_ 12(1), Art. 8. Available: http://doi.org/10.5334/jcms.1021217
 * Claudio Ruiz & Scann (2019). "Reproductions of Public Domain Works Should Remain in the Public Domain." _Creative Commons_. Available: <https://creativecommons.org/2019/11/20/reproductions-of-public-domain-works/>
-* Eve Tuck and K. Wayne Yang (2012). “Decolonization is not a metaphor.” _Decolonization: Indigeneity, Education & Society  1.1 (2012), 1–40. Available: <https://www.latrobe.edu.au/staff-profiles/data/docs/fjcollins.pdf>
+* Eve Tuck and K. Wayne Yang (2012). “Decolonization is not a metaphor.” _Decolonization: Indigeneity, Education & Society_ 1.1 (2012), 1–40. Available: <https://www.latrobe.edu.au/staff-profiles/data/docs/fjcollins.pdf>
 * A. Wallace & R. Deazley, “Introduction” and “Exhibition Methodology” (27 pp.), _Display At Your Own Risk: An experimental exhibition of digital cultural heritage_, 2016. https://displayatyourownrisk.org/publications/ 
 
 ### Exercise
