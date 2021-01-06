@@ -38,10 +38,6 @@ Slides: 1. [Zena's slides](https://github.com/SunoikisisDC/SunoikisisDC-2019-202
 * David Shariatmadari (2019). "‘They’re not property’: the people who want their ancestors back from British museums." _The Guardian_. Available: https://www.theguardian.com/culture/2019/apr/23/theyre-not-property-the-people-who-want-their-ancestors-back-from-british-museums
 * Elisa Shoenberger (2019). "What does it mean to decolonize a museum?" _MuseumNext_. Available: https://www.museumnext.com/article/what-does-it-mean-to-decolonize-a-museum/
 
-### Essay title
-
-* tba
-
 ### Exercise
 
 * Search online for news coverage about repatriation (material and digital), decolonisation of museums and exhibitions, controversial displays of artefacts related specifically to colonial issues. Use the articles and blogposts in "Other resources" as a guide and inspiration. Choose a case study and be prepared to present it briefly to the rest of the class.
