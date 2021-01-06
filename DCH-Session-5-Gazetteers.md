@@ -24,7 +24,7 @@ This session will give a general introduction to historical gazetteers: collecti
 * Tom Elliott and Sean Gillies (2009). "Digital Geography and Classics." _Digital Humanities Quarterly_ 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html
 * Goodchild, M.F., & Hill, L.L. (2008). "Introduction to digital gazetteer research." _International Journal of Geographical Information Science_ 22(10), 1039-1044. Available: https://www.tandfonline.com/doi/pdf/10.1080/13658810701850497
 * Patricia Murrieta-Flores & Ian Gregory (2015). "Further Frontiers in GIS: Extending Spatial Analysis to Textual Sources in Archaeology." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0010
-* Southall, H., Mostern, R., & Berman, M.L. (2011). On historical gazetteers. International Journal of Humanities and Arts Computing, 5(2), 127-145. Available: https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028
+* Southall, H., Mostern, R., & Berman, M.L. (2011). "On historical gazetteers." _International Journal of Humanities and Arts Computing_ 5(2), 127-145. Available: https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028
 
 ### Essay title
 
