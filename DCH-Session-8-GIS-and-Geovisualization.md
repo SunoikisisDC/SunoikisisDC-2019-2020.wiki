@@ -39,16 +39,12 @@ This session will feature:
 ### Further reading
 
 * Bodenhamer, D.J., J. Corrigan, and T.M. Harris (eds.). 2010. _The Spatial Humanities: GIS and the Future of Humanities Scholarship_. Indiana University Press. [not open access]
-* Donati, J. C. 2015. “Cities and Satellites: Discovering Ancient Urban Landscapes Through Remote Sensing Applications.” In: _Best Practices of GeoInformatic Technologies for the Mapping of Archaeolandscapes_, edited by A. Sarris, 127–136. Oxford: Archaeopress. Available: https://www.archaeopress.com/ArchaeopressShop/Public/displayProductDetail.asp?id={423BA2A6-E642-4BC3-B57C-9E899EE1DAAD}
+* Donati, J. C. 2015. “Cities and Satellites: Discovering Ancient Urban Landscapes Through Remote Sensing Applications.” In: _Best Practices of GeoInformatic Technologies for the Mapping of Archaeolandscapes_, edited by A. Sarris, 127–136. Oxford: Archaeopress. [not open access]
 * Donaldson, C., I.N. Gregory, and J.E. Taylor. 2017. "Locating the beautiful, picturesque, sublime and majestic: spatially analysing the application of aesthetic terminology in descriptions of the English Lake District." _Journal of Historical Geography_ 56:43-60. Available: https://www.sciencedirect.com/science/article/pii/S0305748817300178
 * Knippers, R. 2009. "Introduction: Geometric Aspects of Mapping". Available: https://kartoweb.itc.nl/geometrics/Introduction/introduction.html
 * Poluschny, A.G. 2010. "Over the Hills and Far Away? Cost Surface Based Models of Prehistoric Settlement Hinterlands." In: Frischer, B., J. Webb Crawford and D. Koller (eds.) _Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009_. Archaeopress, Oxford, pp. 313-319. Available: http://proceedings.caaconference.org/files/2009/38_Posluschny_CAA2009.pdf
 * Seifried, R.M. and C.A.M. Gardner. 2019. "Reconstructing historical journeys with least-cost analysis: Colonel William Leake in the Mani Peninsula, Greece." _Journal of Archaeological Science: Reports_ 24:391-411. Available: https://www.sciencedirect.com/science/article/pii/S2352409X18305893 [not open access]
 * Weiss, C. 2010. "Determining Function of Pompeian Sidewalk Features through GIS Analysis." In: Frischer, B., J. Webb Crawford and D. Koller (eds.) _Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009_. Archaeopress, Oxford, pp. 363-372. Available: http://proceedings.caaconference.org/files/2009/43_Weiss_CAA2009.pdf
-
-### Essay title
-
-* tba
 
 ### Exercise
 
