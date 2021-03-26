@@ -25,10 +25,6 @@ This class will discuss the creation of architectural 3D models, and their role 
 * Vitale, Valeria (2016). "Transparent, Multivocal, Cross-disciplinary: The Use of Linked Open Data and a Community-developed RDF Ontology to Document and Enrich 3D Visualisation for Cultural Heritage." In: Bodard/Romanello, Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement, Pp. 147–168. London: Ubiquity Press. Available: http://dx.doi.org/10.5334/bat.i
 * Watterson, Alice (2015). "Beyond Digital Dwelling: Re-thinking Interpretive Visualisation in Archaeology." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0006
 
-### Essay title
-
-* tba
-
 ### Exercise
 Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached. 
 
