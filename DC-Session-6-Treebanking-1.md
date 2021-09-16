@@ -7,7 +7,7 @@ Convenors: Vanessa Gorman (University of Nebraska–Lincoln), Polina Yordanova (
 
 YouTube link: https://youtu.be/dVaybNt5Dgw
 
-Slides: https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-6-slides.pdf
+Slides: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/Spring-2020-session-6-slides.pdf)
 
 ### Session outline
 
