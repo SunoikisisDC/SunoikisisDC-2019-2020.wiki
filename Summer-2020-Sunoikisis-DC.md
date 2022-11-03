@@ -4,7 +4,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 17:00–18:15 CEST time** (except for Wednesday, July 8)
 
-1. Thurs April 9: [Introduction to SunikisisDC (Monica Berti and Dimitar Illiev)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-1)
+1. Thurs April 9: [Introduction to SunoikisisDC (Monica Berti and Dimitar Illiev)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-1)
 2. Thurs April 16: [Digital Classics in Teaching: Before and Now (Dimitar Illiev)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer-2020-Session-2)
 3. Thurs April 23: [Text-Bearing Objects 1 (Monica Berti, Gabriel Bodard, and Dimitar Illiev)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-3)
 4. Thurs April 30: [Text-Bearing Objects 2 (Lily Grozdanova, Alessio Sopracasa, and Karsten Tolle)](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/Summer2020-Session-4)
